@@ -20,7 +20,6 @@
    :chapter/start-page
    :chapter/last-page])
 
-;; xform fn
 (defn pages-in-chapter
   "Assoc the set of pages in chapter (for later comparison)"
   [{:chapter/keys [start-page last-page] :as chapter}]
@@ -32,7 +31,8 @@
            :in [$ pattern]
            :where [[?c :chapter/position]]}
          {:args [chapter-pattern]
-          :xform (map first)}))
+          :xform (map first)
+          :process-fn #(sort-by :chapter/position %)}))
 
 (defn get-chapter [chap-num]
   (query '{:find [(pull ?c pattern)]
@@ -95,14 +95,29 @@
           :xform (map first)
           :to #{}}))
 
+(defn find-races
+  "Names of the race entries a character belongs to (empty for non-characters)."
+  [entry-name]
+  (query '{:find [?race]
+           :in [$ ?name]
+           :where [[?e :entry/name ?name]
+                   [?e :character/race ?r]
+                   [?r :entry/name ?race]]}
+         {:args [entry-name]
+          :xform (map first)
+          :to (sorted-set)}))
+
 ;;xform fn
 (defn build-entry-map [[entry-name desc entry-type & [page]]]
-  (let [aliases (find-other-names entry-name)]
+  (let [aliases (find-other-names entry-name)
+        races (find-races entry-name)]
     (cond-> {:name entry-name
              :description desc
              :entry-type (name entry-type)}
       (seq aliases)
       (assoc :aliases aliases)
+      (seq races)
+      (assoc :races races)
       page
       (assoc :lowest-page page))))
 

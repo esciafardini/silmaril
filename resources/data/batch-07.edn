@@ -1,6 +1,7 @@
 ;; Glossary batch 07 of 12 (Handir – Laiquendi)
 [{:entry/name        "Handir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Haldir_ and _Glóredhel_, father of _Brandir the Lame_; lord of the _Haladin_ after _Haldir_’s death; slain in _Brethil_ in battle with _Orcs_."
   :entry/page        [185 202 206]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -14,18 +15,21 @@
 
  {:entry/name        "Hareth"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Daughter of _Halmir_ of _Brethil_; wedded _Galdor_ of _Dor-lómin_; mother of _Húrin_ and _Huor_."
   :entry/page        [149 151]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
  {:entry/name        "Hathaldir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
  {:entry/name        "Hathol"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Hador_ _Lórindol_."
   :entry/page        [139]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -102,6 +106,7 @@
 
  {:entry/name        "Herumor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A renegade _Númenórean_ who became mighty among the _Haradrim_ at the end of the Second Age."
   :entry/page        [281]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -170,12 +175,14 @@
 
  {:entry/name        "Hunthor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A Man of the _Haladin_ in _Brethil_ who accompanied _Túrin_ in his attack on _Glaurung_ at _Cabed-en-Aras_ and was killed there by a falling stone."
   :entry/page        [210 211]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name        "Huor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Galdor_ of _Dor-lómin_, husband of _Rían_ and father of _Tuor_; went to _Gondolin_ with _Húrin_ his brother; slain in the _Nirnaeth Arnoediad_."
   :entry/page        [117 139 149 150 180 184 185 188 227 229 230 232 241]
   :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
@@ -188,6 +195,7 @@
 
  {:entry/name        "Húrin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Galdor_ of _Dor-lómin_, husband of _Morwen_ and father of _Túrin_ and _Nienor_; lord of _Dor-lómin_, vassal of _Fingon_. Went with _Huor_ his brother to _Gondolin_; captured by _Morgoth_ in the _Nirnaeth Arnoediad_ and set upon _Thangorodrim_ for many years; after his release slew _Mîm_ in _Nargothrond_ and brought the _Nauglamír_ to King _Thingol_."
   :entry/page        [117 139 149 150 151 180 181 182 183 184 185 187 188 189 190 191 195 196 198 199 200 201 202 203 204 205 206 207 210 212 213 214 215 216 217 218 219 220 221 222 227 230 241]
   :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
@@ -213,12 +221,14 @@
 
  {:entry/name        "Ibun"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "One of the sons of _Mîm_ the Petty-dwarf."
   :entry/page        [193 195 196]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name        "Idril"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The daughter (and only child) of _Turgon_ and _Elenwë_; wife of _Tuor_, mother of _Eärendil_, with whom she escaped from _Gondolin_ to the Mouths of _Sirion_; departed thence with _Tuor_ into the West."
   :entry/page        [117 125 127 129 130 229 230 231 232 233 234 235 238 244 249]
   :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
@@ -237,6 +247,7 @@
 
  {:entry/name        "Ilmarë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia, the handmaid of _Varda_."
   :entry/page        [18]
   :entry/appears-in  [[:chapter/name "Valaquenta"]]}
@@ -250,6 +261,7 @@
 
  {:entry/name        "Imlach"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Amlach_."
   :entry/page        [136]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -262,6 +274,7 @@
 
  {:entry/name        "Indis"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Vanyarin Elf, close kin of _Ingwë_; second wife of _Finwë_, mother of _Fingolfin_ and _Finarfin_."
   :entry/page        [50 55 59]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -270,6 +283,7 @@
 
  {:entry/name        "Ingwë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Leader of the _Vanyar_, the first of the three hosts of the _Eldar_ on the westward journey from _Cuiviénen_. In _Aman_ he dwelt upon _Taniquetil_, and was held High King of all the _Elves_."
   :entry/page        [41 42 48 49 52 55 92 240]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -280,13 +294,15 @@
 
  {:entry/name        "Inzilbêth"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Queen of _Ar-Gimilzôr_; of the house of the lords of _Andúnië_."
   :entry/page        [256]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
 
  {:entry/name        "Irmo"
   :entry/type        :entry.type/character
-  :entry/description "A Vala, whose dwelling was in the gardens of _Lórien_. Irmo means Desirer or Master of Desire."
+  :character/race    [{:entry/name "Ainur"}]
+  :entry/description "A _Vala_, whose dwelling was in the gardens of _Lórien_. Irmo means Desirer or Master of Desire."
   :entry/page        [16 18 54]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
                       [:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
@@ -300,6 +316,7 @@
 
  {:entry/name        "Isildur"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Elder son of _Elendil_, who with his father and his brother _Anárion_ escaped from the Drowning of _Númenor_ and founded in _Middle-earth_ the _Númenórean_ realms in exile; lord of _Minas Ithil_; cut the Ruling Ring from _Sauron_’s hand; slain by _Orcs_ in the _Anduin_ when the Ring slipped from his finger."
   :entry/page        [260 261 264 267 278 279 281 282 283 284 288 289 291]
   :entry/appears-in  [[:chapter/name "Akallabêth"]
@@ -345,6 +362,7 @@
 
  {:entry/name        "Khîm"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "Son of _Mîm_ the Petty-dwarf, slain by one of _Túrin_’s outlaw band."
   :entry/page        [193]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}

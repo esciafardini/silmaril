@@ -28,6 +28,7 @@
 
  {:entry/name        "Mîm"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "The Petty-dwarf, in whose house (_Bar-en-Danwedh_) on _Amon Rûdh_ _Túrin_ dwelt with the outlaw band, and by whom their lair was betrayed to the _Orcs_; slain by _Húrin_ in _Nargothrond_."
   :entry/page        [192 193 194 195 196 219 220]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]
@@ -77,6 +78,7 @@
 
  {:entry/name           "Míriel (mother of Fëanor)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Elves"}]
   :entry/glossary-label "Míriel (1)"
   :entry/description    "The first wife of _Finwë_, mother of _Fëanor_; died after _Fëanor_’s birth."
   :entry/page           [50 53 54 55 59]
@@ -86,6 +88,7 @@
 
  {:entry/name           "Tar-Míriel"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Men"}]
   :entry/glossary-label "Míriel (2)"
   :entry/description    "Daughter of _Tar-Palantir_, forced into marriage by _Ar-Pharazôn_."
   :entry/page           [257 267]
@@ -99,6 +102,7 @@
 
  {:entry/name        "Mithrandir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "The Grey Pilgrim; one of the _Istari_ (_Wizards_)."
   :entry/page        [19 287 288 289 290 291 292]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -129,6 +133,7 @@
 
  {:entry/name        "Morwen"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Daughter of _Baragund_ (nephew of _Barahir_, the father of _Beren_); wife of _Húrin_ and mother of _Túrin_ and _Nienor_."
   :entry/page        [139 146 151 187 188 189 200 201 204 205 207 208 214 216 218 219 220]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -139,7 +144,7 @@
 
  {:entry/name        "Nahar"
   :entry/type        :entry.type/animal
-  :entry/description "The horse of the Vala _Oromë_, said by the _Eldar_ to be so named on account of his voice."
+  :entry/description "The horse of the _Vala_ _Oromë_, said by the _Eldar_ to be so named on account of his voice."
   :entry/page        [17 29 38 39 42 67 85]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
                       [:chapter/name "Of the Beginning of Days"]
@@ -282,6 +287,7 @@
 
  {:entry/name        "Nerdanel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Daughter of _Mahtan_ the smith, wife of _Fëanor_."
   :entry/page        [54 56 59]
   :entry/appears-in  [[:chapter/name "Of Fëanor and the Unchaining of Melkor"]
@@ -289,6 +295,7 @@
 
  {:entry/name        "Nessa"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "One of the _Valier_, the sister of _Oromë_ and spouse of _Tulkas_."
   :entry/page        [14 17 24]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -307,6 +314,7 @@
 
  {:entry/name        "Nienna"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "One of the _Valier_, numbered among the _Aratar_; Lady of pity and mourning, the sister of _Mandos_ and _Lórien_."
   :entry/page        [14 16 17 19 26 55 69 89]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -317,6 +325,7 @@
 
  {:entry/name        "Nienor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Mourning; the daughter of _Húrin_ and _Morwen_ and sister of _Túrin_; spell-bound by _Glaurung_ at _Nargothrond_ and in ignorance of her past wedded _Túrin_ in _Brethil_; cast herself into the _Teiglin_."
   :entry/page        [189 201 204 205 207 208 209 210 211 212 213 214 215]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
@@ -338,6 +347,7 @@
 
  {:entry/name           "Nimloth (elf)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Elves"}]
   :entry/glossary-label "Nimloth (2)"
   :entry/description    "Elf of _Doriath_ who wedded _Dior_ _Thingol_’s Heir; mother of _Elwing_; slain in _Menegroth_ in the attack by the sons of _Fëanor_."
   :entry/page           [224 225]

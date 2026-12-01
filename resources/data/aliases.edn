@@ -26,7 +26,7 @@
  {:alias/key         "Aldaron → Oromë"
   :alias/name        "Aldaron"
   :alias/of          [:entry/name "Oromë"]
-  :alias/description "Lord of Trees; a _Quenya_ name of the Vala _Oromë_; cf. _Tauron_."
+  :alias/description "Lord of Trees; a _Quenya_ name of the _Vala_ _Oromë_; cf. _Tauron_."
   :alias/page        [17]
   :alias/appears-in  [[:chapter/name "Valaquenta"]]}
 
@@ -122,7 +122,7 @@
  {:alias/key         "Astaldo → Tulkas"
   :alias/name        "Astaldo"
   :alias/of          [:entry/name "Tulkas"]
-  :alias/description "The Valiant; name of the Vala _Tulkas_."
+  :alias/description "The Valiant; name of the _Vala_ _Tulkas_."
   :alias/page        [17]
   :alias/appears-in  [[:chapter/name "Valaquenta"]]}
 
@@ -863,7 +863,7 @@
  {:alias/key         "Námo → Mandos"
   :alias/name        "Námo"
   :alias/of          [:entry/name "Mandos"]
-  :alias/description "A Vala, one of the _Aratar_; usually named _Mandos_, the place of his dwelling. Námo means Ordainer, Judge."
+  :alias/description "A _Vala_, one of the _Aratar_; usually named _Mandos_, the place of his dwelling. Námo means Ordainer, Judge."
   :alias/page        [16]
   :alias/appears-in  [[:chapter/name "Valaquenta"]]}
 
@@ -2193,4 +2193,9 @@
  ;; added by hand; not a glossary headword
  {:alias/key  "War of Wrath → Great Battle"
   :alias/name "War of Wrath"
-  :alias/of   [:entry/name "Great Battle"]}]
+  :alias/of   [:entry/name "Great Battle"]}
+
+ ;; added by hand; not a glossary headword (singular)
+ {:alias/key  "Vala → Valar"
+  :alias/name "Vala"
+  :alias/of   [:entry/name "Valar"]}]

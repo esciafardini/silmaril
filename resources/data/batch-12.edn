@@ -35,7 +35,8 @@
 
  {:entry/name        "Tulkas"
   :entry/type        :entry.type/character
-  :entry/description "A Vala, the greatest in strength and deeds of prowess, who came last to _Arda_."
+  :character/race    [{:entry/name "Ainur"}]
+  :entry/description "A _Vala_, the greatest in strength and deeds of prowess, who came last to _Arda_."
   :entry/page        [14 17 23 24 25 37 40 56 61 62 63 67 68 73]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
                       [:chapter/name "Of the Beginning of Days"]
@@ -77,6 +78,7 @@
 
  {:entry/name        "Tuor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Huor_ and _Rían_, fostered by the _Grey-elves_ of _Mithrim_; entered _Gondolin_ bearing the message of _Ulmo_; wedded _Idril_ _Turgon_’s daughter, and with her and their son _Eärendil_ escaped from the destruction of the city; in his ship _Eärrámë_ set sail into the West."
   :entry/page        [139 188 227 228 229 230 231 232 233 234 235 238]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -86,6 +88,7 @@
 
  {:entry/name        "Turgon"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The second son of _Fingolfin_; dwelt at _Vinyamar_ in _Nevrast_ before he departed in secret to _Gondolin_, which he ruled until his death in the sack of the city; father of _Idril_ the mother of _Eärendil_."
   :entry/page        [51 74 79 80 104 105 109 110 116 117 118 121 122 123 125 127 128 129 145 149 150 151 172 180 181 182 183 184 186 192 217 218 227 228 229 230 232 233 238 244]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -104,6 +107,7 @@
 
  {:entry/name        "Túrin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Húrin_ and _Morwen_; chief subject of the lay named _Narn i Hîn Húrin_ from which Chapter 21 was derived."
   :entry/page        [139 160 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 209 210 211 212 213 214 215 216 219 220]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -144,6 +148,7 @@
 
  {:entry/name        "Uinen"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia, the Lady of the Seas, spouse of _Ossë_."
   :entry/page        [18 28 48 77]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -153,6 +158,7 @@
 
  {:entry/name        "Uldor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Ulfang the Black_; slain by _Maglor_ in the _Nirnaeth Arnoediad_."
   :entry/page        [148 180 183 184 241]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -161,6 +167,7 @@
 
  {:entry/name        "Ulfang"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A chieftain of the _Easterlings_, who with his three sons followed _Caranthir_, and proved faithless in the _Nirnaeth Arnoediad_."
   :entry/page        [148 179 183]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -168,6 +175,7 @@
 
  {:entry/name        "Ulfast"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Ulfang the Black_, slain by the sons of _Bór_ in the _Nirnaeth Arnoediad_."
   :entry/page        [148 183]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -175,7 +183,8 @@
 
  {:entry/name        "Ulmo"
   :entry/type        :entry.type/character
-  :entry/description "A Vala, one of the _Aratar_. The name was interpreted by the _Eldar_ to mean The Pourer or The Rainer."
+  :character/race    [{:entry/name "Ainur"}]
+  :entry/description "A _Vala_, one of the _Aratar_. The name was interpreted by the _Eldar_ to mean The Pourer or The Rainer."
   :entry/page        [7 8 14 15 16 17 18 28 34 40 41 47 48 49 51 56 76 91 93 94 104 105 109 113 114 116 117 118 147 149 186 199 201 227 228 229 230 233 236 238 258]
   :entry/appears-in  [[:chapter/name "Ainulindalë"]
                       [:chapter/name "Valaquenta"]
@@ -205,6 +214,7 @@
 
  {:entry/name        "Ulwarth"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Ulfang the Black_, slain by the sons of _Bór_ in the _Nirnaeth Arnoediad_."
   :entry/page        [148 183]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -251,6 +261,7 @@
 
  {:entry/name        "Urthel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
@@ -275,6 +286,7 @@
 
  {:entry/name        "Vairë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "The Weaver; one of the _Valier_, the spouse of _Námo_ _Mandos_."
   :entry/page        [14 16]
   :entry/appears-in  [[:chapter/name "Valaquenta"]]}
@@ -288,6 +300,7 @@
 
  {:entry/name        "Valandil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Youngest son of _Isildur_; third King of _Arnor_."
   :entry/page        [283]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -302,7 +315,7 @@
 
  {:entry/name        "Valaróma"
   :entry/type        :entry.type/thing
-  :entry/description "The horn of the Vala _Oromë_."
+  :entry/description "The horn of the _Vala_ _Oromë_."
   :entry/page        [17 29 67 85]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
                       [:chapter/name "Of the Beginning of Days"]
@@ -343,6 +356,7 @@
 
  {:entry/name        "Vána"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "One of the _Valier_, the sister of _Yavanna_ and spouse of _Oromë_."
   :entry/page        [14 17 18 90]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -365,6 +379,7 @@
 
  {:entry/name        "Varda"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "The Exalted; The Lofty. Greatest of the _Valier_, the spouse of _Manwë_, dwelling with him on _Taniquetil_."
   :entry/page        [14 16 17 18 23 25 27 28 37 38 42 50 57 58 65 66 68 73 89 90 91 164 242 244]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -402,6 +417,7 @@
 
  {:entry/name        "Voronwë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The Steadfast; Elf of _Gondolin_, the only mariner to survive from the seven ships sent into the West after the _Nirnaeth Arnoediad_; met with _Tuor_ at _Vinyamar_ and guided him to _Gondolin_."
   :entry/page        [186 228]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -428,6 +444,7 @@
 
  {:entry/name        "Yavanna"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "Giver of fruits; one of the _Valier_, numbered among the _Aratar_; the spouse of _Aulë_."
   :entry/page        [14 16 17 23 24 26 27 29 33 34 35 36 37 45 50 64 65 68 70 71 81 89 90 94 248 251 279]
   :entry/appears-in  [[:chapter/name "Valaquenta"]

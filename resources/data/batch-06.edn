@@ -1,6 +1,7 @@
 ;; Glossary batch 06 of 12 (Finwë – Halmir)
 [{:entry/name        "Finwë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Leader of the _Noldor_ on the westward journey from _Cuiviénen_; King of the _Noldor_ in _Aman_; father of _Fëanor_, _Fingolfin_, and _Finarfin_; slain by _Morgoth_ at _Formenos_. Other references are to his sons or his house."
   :entry/page        [41 44 45 48 49 50 52 53 54 55 59 60 61 62 65 69 72 118 119]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -56,12 +57,14 @@
 
  {:entry/name        "Fuinur"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A renegade _Númenórean_ who became mighty among the _Haradrim_ at the end of the Second Age."
   :entry/page        [281]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Galadriel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Daughter of _Finarfin_ and sister of _Finrod_ _Felagund_; one of the leaders of the _Noldor_in rebellion against the _Valar_; wedded Celeborn of _Doriath_ and with him remained in _Middle-earth_ after the end of the _First Age_; keeper of _Nenya_, the Ring of Water, in _Lothlórien_."
   :entry/page        [51 74 80 104 105 118 119 121 135 159 224 243 286 287 288]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -84,6 +87,7 @@
 
  {:entry/name        "Galdor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Hador_ _Lórindol_ and lord of _Dor-lómin_ after him; father of _Húrin_ and _Huor_; slain at _Eithel Sirion_."
   :entry/page        [139 143 146 149 150 151 188 199 219 241]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -120,6 +124,7 @@
 
  {:entry/name           "Gelmir (son of Guilin)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Elves"}]
   :entry/glossary-label "Gelmir (1)"
   :entry/description    "Elf of _Nargothrond_, brother of _Gwindor_, captured in the _Dagor Bragollach_ and afterwards put to death in front of _Eithel Sirion_, as a provocation to its defenders, before the _Nirnaeth Arnoediad_."
   :entry/page           [179 181]
@@ -127,6 +132,7 @@
 
  {:entry/name           "Gelmir (messenger)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Elves"}]
   :entry/glossary-label "Gelmir (2)"
   :entry/description    "Elf of the people of _Angrod_, who with _Arminas_ came to _Nargothrond_ to warn _Orodreth_ of its peril."
   :entry/page           [201]
@@ -134,12 +140,14 @@
 
  {:entry/name        "Gildor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
  {:entry/name        "Gil-galad"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Star of Radiance; son of _Fingon_. After the death of _Turgon_ he became the last High King of the _Noldor_ in _Middle-earth_, and remained in _Lindon_ after the end of the _First Age_; leader with _Elendil_ of the _Last Alliance_ of _Men_ and _Elves_ and slain with him in combat with _Sauron_."
   :entry/page        [146 186 233 236 243 255 256 274 275 277 278 280 281 282 285 286]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -151,6 +159,7 @@
 
  {:entry/name        "Gimilkhâd"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Younger son of _Ar-Gimilzôr_ and _Inzilbêth_ and father of _Ar-Pharazôn_, the last King of _Númenor_."
   :entry/page        [256 257]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -188,18 +197,21 @@
 
  {:entry/name        "Glirhuin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A minstrel of _Brethil_."
   :entry/page        [219]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Doriath"]]}
 
  {:entry/name        "Glóredhel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Daughter of _Hador_ _Lórindol_ of _Dor-lómin_ and sister of _Galdor_; wedded _Haldir_ of _Brethil_."
   :entry/page        [149]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
  {:entry/name        "Glorfindel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Elf of _Gondolin_, who fell to his death in _Cirith Thoronath_ in combat with a _Balrog_ after the escape from the sack of the city. The name means Golden-haired."
   :entry/page        [184 232 233]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -244,6 +256,7 @@
 
  {:entry/name        "Gorlim"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_, who was ensnared by a phantom of his wife _Eilinel_ and revealed to _Sauron_ the hiding-place of _Barahir_."
   :entry/page        [146 152 153]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -251,6 +264,7 @@
 
  {:entry/name        "Gothmog"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "Lord of Balrogs, high-captain of _Angband_, slayer of _Fëanor_, _Fingon_, and _Ecthelion_. (The same name was borne in the Third Age by the Lieutenant of _Minas Morgul_; The Return of the King V 6.)"
   :entry/page        [97 183 184 185 232]
   :entry/appears-in  [[:chapter/name "Of the Return of the Noldor"]
@@ -286,6 +300,7 @@
 
  {:entry/name        "Guilin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Father of Gelmir and _Gwindor_, _Elves_ of _Nargothrond_."
   :entry/page        [179 181 197 199 202]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -293,6 +308,7 @@
 
  {:entry/name        "Gundor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Younger son of _Hador_ _Lórindol_, lord of _Dor-lómin_, slain with his father at _Eithel Sirion_ in the _Dagor Bragollach_."
   :entry/page        [139 143 241]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -307,6 +323,7 @@
 
  {:entry/name        "Gwindor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Elf of _Nargothrond_, brother of Gelmir; enslaved in _Angband_, but escaped and aided _Beleg_ in the rescue of _Túrin_; brought _Túrin_ to _Nargothrond_; loved _Finduilas_ _Orodreth_’s daughter; slain in the Battle of _Tumhalad_."
   :entry/page        [179 180 181 182 197 198 199 200 201 202]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -314,6 +331,7 @@
 
  {:entry/name        "Hador"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Lord of _Dor-lómin_, vassal of _Fingolfin_; father of _Galdor_ father of _Húrin_; slain at _Eithel Sirion_ in the _Dagor Bragollach_."
   :entry/page        [139 143 146 149 151]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -342,24 +360,28 @@
 
  {:entry/name        "Haldad"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Leader of the _Haladin_ in their defence against the attack on them by _Orcs_ in _Thargelion_, and slain there; father of the _Lady Haleth_."
   :entry/page        [137 138]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name        "Haldan"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Haldar_; leader of the _Haladin_ after the death of the _Lady Haleth_."
   :entry/page        [138]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name        "Haldar"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Haldad_ of the _Haladin_, and brother of the _Lady Haleth_; slain with his father in the Orc-raid on _Thargelion_."
   :entry/page        [137 138]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name        "Haldir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Halmir_ of _Brethil_; wedded _Glóredhel_, daughter of _Hador_ of _Dor-lómin_; slain in the _Nirnaeth Arnoediad_."
   :entry/page        [149 179 180 182 185]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -367,6 +389,7 @@
 
  {:entry/name        "Haleth"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Leader of the _Haladin_ from _Thargelion_ to the lands west of _Sirion_."
   :entry/page        [137 138]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -411,6 +434,7 @@
 
  {:entry/name        "Halmir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Lord of the _Haladin_, son of _Haldan_; with _Beleg_ of _Doriath_ defeated the _Orcs_ that came south from the _Pass of Sirion_ after the _Dagor Bragollach_."
   :entry/page        [148 149 179]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]

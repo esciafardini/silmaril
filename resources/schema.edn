@@ -80,6 +80,10 @@
   :db/valueType   :db.type/ref
   :db/cardinality :db.cardinality/one
   :db/doc         "The character the house descends from, e.g. Bëor for the House of Bëor."}
+ {:db/ident       :character/race
+  :db/valueType   :db.type/ref
+  :db/cardinality :db.cardinality/many
+  :db/doc         "Broad race entries (Elves, Men, Dwarves, Ainur) a character belongs to; several for mixed ancestry, e.g. Lúthien."}
 
  ;; ---- alias (another name for a main entry: Anar for the Sun) ----
  ;; One entity per (alias name, main entry): "The Dark Lord" has one for Melkor and one for Sauron.

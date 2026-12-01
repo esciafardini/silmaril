@@ -1,7 +1,8 @@
 (ns silmaril.cljs.app
-  (:require [silmaril.cljs.http :as http]
+  (:require [clojure.string :as str]
             [reagent.core :as r]
-            [reagent.dom.client :as rdc]))
+            [reagent.dom.client :as rdc]
+            [silmaril.cljs.http :as http]))
 
 (defonce state (r/atom {:status :idle :chapters [] :entries [] :entry {} :chapter nil :page nil}))
 
@@ -33,15 +34,66 @@
       (#{:idle :loading} status) [:p "Loading…"]
       (= :error status) [:p "Failed to load: " error])))
 
+(defn make-links [description]
+  (->> (str/split description #"_")
+       (map-indexed (fn [idx e] (if (odd? idx)
+                                  {:link e}
+                                  e)))
+       vec))
+
+;; Fetch a linked entry (name or alias) and append it to the block it was clicked in.
+;; A ref already shown in that block is not fetched again.
+(defn load-linked-entry! [block-name ref-name]
+  (when-not (some #(= ref-name (:ref %)) (get-in @state [:expanded block-name]))
+    (http/fetch (str "/api/entry?name=" (js/encodeURIComponent ref-name))
+                #(swap! state update-in [:expanded block-name] (fnil conj []) {:ref ref-name :entry %})
+                #(swap! state update-in [:expanded block-name] (fnil conj []) {:ref ref-name :error %}))))
+
+(defn description-with-links [block-name description]
+  (let [links (make-links description)]
+    [:p (map-indexed
+         (fn [idx s]
+           (if (:link s)
+             [:span {:key idx
+                     :style {:color "purple"}
+                     :on-click (fn [_e] (load-linked-entry! block-name (:link s)))} (:link s)]
+             [:span {:key idx} s]))
+         links)]))
+
+;; Race(s) of a character, shown after its type; nothing for other entries.
+(defn races-line [races]
+  (when (seq races)
+    [:span " · " (str/join ", " races)]))
+
+;; A linked entry shown inside a block; its own links append more entries to the same block.
+(defn linked-entry [block-name {:keys [ref entry error]}]
+  [:div {:style {:margin "0 0 20px 20px"
+                 :padding-left "10px"
+                 :border-left "3px solid purple"}}
+   (cond
+     error [:p "Failed to load " ref ": " (str error)]
+     (seq entry) [:<>
+                  [:h3 (:name entry)]
+                  [:i (:entry-type entry)]
+                  [races-line (:races entry)]
+                  (description-with-links block-name (:description entry))]
+     :else [:p "No entry for " ref])])
+
 (defn entries-list []
-  (let [{:keys [entries]} @state]
+  (let [{:keys [entries expanded]} @state]
     [:div
      (map (fn [entry]
-            (print entry)
-            [:div {:style {:border "2px solid #333333;"}}
+            [:div {:key (:name entry)
+                   :style {:padding "0 100px 40px 100px"
+                           :border "1px solid #333333"}}
              [:h2 (:name entry)]
              [:i (:entry-type entry)]
-             [:p (:description entry)]
+             [races-line (:races entry)]
+             [description-with-links (:name entry) (:description entry)]
+             (when (seq (:aliases entry))
+               [:p (str "aka " (str/join ", " (:aliases entry)))])
+             (for [linked (get expanded (:name entry))]
+               ^{:key (:ref linked)} [linked-entry (:name entry) linked])
              [:small (str "First appearance in chapter: p. " (:lowest-page entry))]])
           (rest entries))]))
 

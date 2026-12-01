@@ -10,12 +10,14 @@
 
  {:entry/name        "Bereg"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Grandson of _Baran_ son of _Bëor the Old_ (this is not stated in the text); a leader of dissension among the _Men_ of _Estolad_; went back over the mountains into _Eriador_."
   :entry/page        [135 136]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name        "Beren"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Barahir_; cut a _Silmaril_ from _Morgoth_’s crown to be the bride-price of _Lúthien_ _Thingol_’s daughter, and was slain by _Carcharoth_ the wolf of _Angband_; but returning from the dead, alone of mortal _Men_, lived afterwards with _Lúthien_ on _Tol Galen_ in _Ossiriand_, and fought with the _Dwarves_ at _Sarn Athrad_. Great-grandfather of _Elrond_ and _Elros_ and ancestor of the _Númenórean_ Kings."
   :entry/page        [95 114 139 146 151 152 153 154 155 156 157 158 159 160 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 188 189 200 220 223 224 225 236]
   :entry/appears-in  [[:chapter/name "Of Men"]
@@ -37,6 +39,7 @@
 
  {:entry/name        "Bór"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A chieftain of the _Easterlings_, follower with his three sons of _Maedhros_ and _Maglor_."
   :entry/page        [148 179 183]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -44,6 +47,7 @@
 
  {:entry/name        "Borlach"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the three sons of _Bór_; slain with his brothers in the _Nirnaeth Arnoediad_."
   :entry/page        [148]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
@@ -51,16 +55,19 @@
  ;; no page refs in the glossary
  {:entry/name        "Borlad"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the three sons of _Bór_; see _Borlach_."}
 
  {:entry/name        "Boromir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Great-grandson of _Bëor the Old_, grandfather of _Barahir_ father of _Beren_; first lord of _Ladros_."
   :entry/page        [139]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name        "Boron"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Boromir_."
   :entry/page        [139]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -68,16 +75,19 @@
  ;; no page refs in the glossary
  {:entry/name        "Borthand"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the three sons of _Bór_; see _Borlach_."}
 
  {:entry/name        "Brandir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Ruler of the _People of Haleth_ after the death of _Handir_ his father; enamoured of _Nienor_; slain by _Túrin_."
   :entry/page        [206 209 210 211 212 213 214 215]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name        "Bregolas"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Baragund_ and _Belegund_; slain in the _Dagor Bragollach_."
   :entry/page        [139 143 146]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -85,6 +95,7 @@
 
  {:entry/name        "Bregor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Barahir_ and _Bregolas_."
   :entry/page        [139]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -135,6 +146,7 @@
 
  {:entry/name        "Brodda"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "An _Easterling_ in _Hithlum_ after the _Nirnaeth Arnoediad_ who took as wife _Aerin_, kinswoman of _Húrin_; slain by _Túrin_."
   :entry/page        [188 205]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
@@ -179,6 +191,7 @@
 
  {:entry/name        "Caranthir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The fourth son of _Fëanor_; the harshest of the brothers and the most quick to anger; ruled in _Thargelion_; slain in the assault on _Doriath_."
   :entry/page        [50 73 102 103 115 120 123 134 137 144 148 225]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -199,7 +212,7 @@
 
  {:entry/name        "Cardolan"
   :entry/type        :entry.type/place
-  :entry/description "_Region_ in the south of _Eriador_, a part of the Kingdom of _Arnor_."
+  :entry/description "Region in the south of _Eriador_, a part of the Kingdom of _Arnor_."
   :entry/page        [278]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
@@ -219,6 +232,7 @@
 
  {:entry/name           "Celeborn (elf)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Elves"}]
   :entry/glossary-label "Celeborn (2)"
   :entry/description    "Elf of _Doriath_, kinsman of _Thingol_; wedded _Galadriel_ and with her remained in _Middle-earth_ after the end of the _First Age_."
   :entry/page           [105 224 243 286]
@@ -235,6 +249,7 @@
 
  {:entry/name        "Celebrimbor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Hand of Silver; son of _Curufin_, who remained in _Nargothrond_ when his father was expelled. In the Second Age greatest of the smiths of _Eregion_; maker of the _Three Rings of the Elves_; slain by _Sauron_."
   :entry/page        [166 274 276]
   :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]
@@ -248,6 +263,7 @@
 
  {:entry/name        "Celegorm"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The third son of _Fëanor_; until the _Dagor Bragollach_ lord of the region of _Himlad_ with _Curufin_ his brother; dwelt in _Nargothrond_ and imprisoned _Lúthien_; master of _Huan_ the wolfhound; slain by _Dior_ in _Menegroth_."
   :entry/page        [50 52 73 97 115 123 126 143 159 160 162 163 166 167 173 179 225 274]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -280,6 +296,7 @@
 
  {:entry/name        "Círdan"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The Shipwright; _Teleri_n Elf, lord of the _Falas_ (coasts of West _Beleriand_); at the destruction of the Havens after the _Nirnaeth Arnoediad_ escaped with _Gil-galad_ to the _Isle of Balar_; during the Second and Third Ages keeper of the _Grey Havens_ in the Gulf of _Lhûn_; at the coming of _Mithrandir_ entrusted to him _Narya_, the _Ring of Fire_."
   :entry/page        [48 81 83 86 87 97 103 110 119 151 186 201 202 233 235 236 243 282 286 287 288 292]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -314,6 +331,7 @@
 
  {:entry/name        "Ciryon"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Third son of _Isildur_, slain with him at the _Gladden Fields_."
   :entry/page        [283]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -348,6 +366,7 @@
 
  {:entry/name        "Curufin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The fifth son of _Fëanor_; father of _Celebrimbor_. For the origin of his name see _Fëanor_; and for his history see _Celegorm_."
   :entry/page        [50 113 115 123 126 127 143 159 160 162 163 166 167 168 172 173 179 225 274]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -361,12 +380,14 @@
 
  {:entry/name        "Curunír"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "The one of cunning devices; one of the _Istari_ (_Wizards_)."
   :entry/page        [287 288 289 290 291]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Daeron"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Minstrel and chief loremaster of King _Thingol_; deviser of the _Cirth_ (Runes); enamoured of _Lúthien_ and twice betrayed her."
   :entry/page        [85 103 156 162 173 243]
   :entry/appears-in  [[:chapter/name "Of the Sindar"]
@@ -376,6 +397,7 @@
 
  {:entry/name        "Dagnir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}

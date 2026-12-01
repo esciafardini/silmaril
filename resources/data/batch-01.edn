@@ -1,6 +1,7 @@
 ;; Glossary batch 01 of 12 (Adûnakhôr – Annúminas)
 [{:entry/name        "Adûnakhôr"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Lord of the West; name taken by the twentieth King of _Númenor_, the first to do so in the Adûnaic (_Númenórean_) tongue."
   :entry/page        [255]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -22,6 +23,7 @@
 
  {:entry/name        "Aegnor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The fourth son of _Finarfin_, who with his brother _Angrod_ held the northern slopes of _Dorthonion_; slain in the _Dagor Bragollach_. The name means Fell Fire."
   :entry/page        [51 74 110 141 143]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -41,12 +43,14 @@
 
  {:entry/name        "Aerandir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Sea-wanderer; one of the three mariners who accompanied _Eärendil_ on his voyages."
   :entry/page        [237]
   :entry/appears-in  [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
  {:entry/name        "Aerin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A kinswoman of _Húrin_ in _Dor-lómin_; taken as wife by _Brodda_ the _Easterling_; aided _Morwen_ after the _Nirnaeth Arnoediad_."
   :entry/page        [188 205]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
@@ -148,6 +152,7 @@
 
  {:entry/name        "Amandil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Lover of _Aman_; the last lord of _Andúnië_ in _Númenor_, descendant of _Elros_ and father of _Elendil_; set out on a voyage to _Valinor_ and did not return."
   :entry/page        [259 260 261 263 264 267 280]
   :entry/appears-in  [[:chapter/name "Akallabêth"]
@@ -155,12 +160,14 @@
 
  {:entry/name        "Amarië"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Vanyarin Elf, beloved of _Finrod_ _Felagund_, who remained in _Valinor_."
   :entry/page        [121]
   :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]]}
 
  {:entry/name        "Amlach"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Imlach_ son of _Marach_; a leader of dissension among the _Men_ of _Estolad_ who, repenting, took service with _Maedhros_."
   :entry/page        [135 136]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -208,6 +215,7 @@
 
  {:entry/name        "Amras"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Twin-brother of _Amrod_, youngest of the sons of _Fëanor_; slain with _Amrod_ in the attack on _Eärendil_’s people at the Mouths of _Sirion_."
   :entry/page        [50 73 115 133 144 236]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -219,6 +227,7 @@
 
  {:entry/name        "Amrod"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Twin-brother of _Amras_, youngest of the sons of _Fëanor_; slain with _Amras_ in the attack on _Eärendil_’s people at the Mouths of _Sirion_."
   :entry/page        [50 73 115 133 144 236]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -237,6 +246,7 @@
 
  {:entry/name        "Anárion"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Younger son of _Elendil_, who with his father and his brother _Isildur_ escaped from the Drowning of _Númenor_ and founded in _Middle-earth_ the _Númenórean_ realms in exile; lord of _Minas Anor_; slain in the siege of _Barad-dûr_."
   :entry/page        [260 267 278 279 281 282 283 284]
   :entry/appears-in  [[:chapter/name "Akallabêth"]
@@ -299,7 +309,7 @@
  {:entry/name        "Angband"
   :entry/type        :entry.type/place
   :entry/description "Iron Prison, Hell of Iron; the great dungeon-fortress of _Morgoth_ in the Northwest of _Middle-earth_."
-  :entry/page        [37 71 86 97 98 99 109 169]
+  :entry/page        [37 71 86 97 98 99 109 169 190]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
                       [:chapter/name "Of the Flight of the Noldor"]
                       [:chapter/name "Of the Sindar"]
@@ -332,6 +342,7 @@
 
  {:entry/name        "Angrim"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Angrim was a man of the _House of Bëor_. Lived around the fifth century of the _First Age_. He had at least one son, _Gorlim_."
   :entry/page        [152]
   :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
@@ -344,6 +355,7 @@
 
  {:entry/name        "Angrod"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The third son of _Finarfin_, who with his brother _Aegnor_ held the northern slopes of _Dorthonion_; slain in the _Dagor Bragollach_."
   :entry/page        [51 74 101 102 110 120 141 143 201]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -362,6 +374,7 @@
 
  {:entry/name        "Annael"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Grey-elf of _Mithrim_, foster father of _Tuor_."
   :entry/page        [227]
   :entry/appears-in  [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}

@@ -13,18 +13,21 @@
 
  {:entry/name        "Rúmil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "A _Noldor_in sage of _Tirion_, the first deviser of written characters (cf. The Lord of the Rings Appendix E II); to him is attributed the _Ainulindalë_."
   :entry/page        [53 54]
   :entry/appears-in  [[:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
 
  {:entry/name        "Saeros"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Nandorin Elf, one of the chief counsellors of _Thingol_ in _Doriath_; insulted _Túrin_ in _Menegroth_, and by him pursued to his death."
   :entry/page        [189 190]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name        "Salmar"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia who entered _Arda_ with _Ulmo_; maker of _Ulmo_’s great horns, the _Ulumúri_."
   :entry/page        [28]
   :entry/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
@@ -39,6 +42,7 @@
 
  {:entry/name        "Sauron"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "The Abhorred; greatest of the servants of _Melkor_, in his origin a Maia of _Aulë_."
   :entry/page        [19 20 37 41 133 147 152 153 154 160 161 162 164 165 166 168 255 258 259 260 261 262 263 265 267 268 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -88,6 +92,7 @@
 
  {:entry/name        "Silmarien"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Daughter of _Tar-Elendil_, the fourth King of _Númenor_; mother of the first lord of _Andúnië_ and ancestress of _Elendil_ and his sons _Isildur_ and _Anárion_."
   :entry/page        [256]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -239,6 +244,7 @@
 
  {:entry/name        "Tar-Ancalimon"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Fourteenth King of _Númenor_, in whose time the _Númenóreans_ became divided into opposed parties."
   :entry/page        [254]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -252,24 +258,28 @@
 
  {:entry/name        "Tar-Atanamir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Thirteenth King of _Númenor_, to whom the Messengers of the _Valar_ came."
   :entry/page        [253]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
 
  {:entry/name        "Tar-Ciryatan"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Twelfth King of _Númenor_, the Shipbuilder."
   :entry/page        [253]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
 
  {:entry/name        "Tar-Elendil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Fourth King of _Númenor_, father of _Silmarien_, from whom _Elendil_ was descended."
   :entry/page        [256]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
 
  {:entry/name        "Tar-Minastir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Eleventh King of _Númenor_, who aided _Gil-galad_ against _Sauron_."
   :entry/page        [255 257]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -282,6 +292,7 @@
 
  {:entry/name        "Tar-Palantir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Twenty-fourth King of _Númenor_, who repented of the ways of the Kings, and took his name in _Quenya_: He who looks afar."
   :entry/page        [257 260]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -313,6 +324,7 @@
 
  {:entry/name        "Telchar"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "The most renowned of the smiths of _Nogrod_, the maker of _Angrist_ and (according to _Aragorn_ in The Two Towers III 6) of _Narsil_."
   :entry/page        [84 167]
   :entry/appears-in  [[:chapter/name "Of the Sindar"]
@@ -320,6 +332,7 @@
 
  {:entry/name        "Telemnar"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Twenty-sixth King of _Gondor_."
   :entry/page        [284]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -395,6 +408,7 @@
 
  {:entry/name        "Thingol"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Leader with his brother _Olwë_ of the host of the _Teleri_ from _Cuiviénen_, and afterwards King of _Doriath_."
   :entry/page        [41 42 44 45 46 48 49 81 82 83 84 85 86 87 98 101 102 104 105 113 114 118 119 120 123 124 135 138 139 143 148 155 156 157 158 159 162 163 169 173 174 175 176 178 179 189 190 191 192 201 206 207 208 216 220 221 222 223 225 230 244]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -434,6 +448,7 @@
 
  {:entry/name        "Thranduil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "_Sindarin_ Elf, King of the _Silvan Elves_ in the north of _Greenwood the Great_ (_Mirkwood_); father of Legolas, who was of the Fellowship of the Ring."
   :entry/page        [287]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -446,6 +461,7 @@
 
  {:entry/name        "Tilion"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia, steersman of the _Moon_."
   :entry/page        [90 91 92]
   :entry/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}

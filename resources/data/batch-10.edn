@@ -55,6 +55,7 @@
 
  {:entry/name        "Ohtar"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Warrior; esquire of _Isildur_, who brought the shards of _Elendil_’s sword to _Imladris_."
   :entry/page        [283]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -73,6 +74,7 @@
 
  {:entry/name        "Olwë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Leader together with his brother _Elwë_ (_Thingol_) of the hosts of the _Teleri_ on the westward journey from _Cuiviénen_; lord of the _Teleri_ of _Alqualondë_ in _Aman_."
   :entry/page        [42 43 46 48 49 50 51 52 76 77 78 84 101 118]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -110,6 +112,7 @@
 
  {:entry/name        "Orodreth"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "The second son of _Finarfin_; warden of the tower of _Minas Tirith_ on _Tol Sirion_; King of _Nargothrond_ after the death of _Finrod_ his brother; father of _Finduilas_; slain in the Battle of _Tumhalad_."
   :entry/page        [51 74 110 147 160 163 166 179 199 200 201 202 206]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -128,7 +131,8 @@
 
  {:entry/name        "Oromë"
   :entry/type        :entry.type/character
-  :entry/description "A Vala, one of the _Aratar_; the great hunter, leader of the _Elves_ from _Cuiviénen_, spouse of _Vána_. The name means Horn-blowing or Sound of Horns, cf. _Valaróma_."
+  :character/race    [{:entry/name "Ainur"}]
+  :entry/description "A _Vala_, one of the _Aratar_; the great hunter, leader of the _Elves_ from _Cuiviénen_, spouse of _Vána_. The name means Horn-blowing or Sound of Horns, cf. _Valaróma_."
   :entry/page        [14 17 24 29 36 37 38 39 40 41 42 43 47 50 52 62 63 64 67 73 83 85 90 144 162 175]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
                       [:chapter/name "Of the Beginning of Days"]
@@ -162,6 +166,7 @@
 
  {:entry/name        "Ossë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia, vassal of _Ulmo_, with whom he entered the waters of _Arda_; lover and instructor of the _Teleri_."
   :entry/page        [18 28 48 49 51 77 109 186 248]
   :entry/appears-in  [[:chapter/name "Valaquenta"]
@@ -243,18 +248,21 @@
 
  {:entry/name        "Radagast"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "One of the _Istari_ (_Wizards_)."
   :entry/page        [287 289]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Radhruin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
  {:entry/name        "Ragnor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
@@ -298,12 +306,13 @@
 
  {:entry/name        "Rhudaur"
   :entry/type        :entry.type/place
-  :entry/description "_Region_ in the north-east of _Eriador_."
+  :entry/description "Region in the north-east of _Eriador_."
   :entry/page        [278]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Rían"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Daughter of _Belegund_ (nephew of _Barahir_, the father of _Beren_); wife of _Huor_ and mother of _Tuor_; after _Huor_’s death died of grief on the _Haudh-en-Ndengin_."
   :entry/page        [139 146 151 188 227]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]

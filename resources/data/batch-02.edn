@@ -1,6 +1,7 @@
 ;; Glossary batch 02 of 12 (Aragorn – Bëor)
 [{:entry/name        "Aragorn"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "The thirty-ninth _Heir of Isildur_ in the direct line; King of the reunited realms of _Arnor_ and _Gondor_ after the War of the Ring; wedded Arwen, daughter of _Elrond_."
   :entry/page        [291 292]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -23,12 +24,14 @@
 
  {:entry/name        "Aranwë"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Elf of _Gondolin_, father of _Voronwë_."
   :entry/page        [228]
   :entry/appears-in  [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
  {:entry/name        "Aratan"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Second son of _Isildur_, slain with him at the _Gladden Fields_."
   :entry/page        [283]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -41,6 +44,7 @@
 
  {:entry/name        "Arathorn"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Aragorn_."
   :entry/page        [291]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -66,6 +70,7 @@
 
  {:entry/name        "Aredhel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Noble Elf; the sister of _Turgon_ of _Gondolin_, who was ensnared by _Eöl_ in _Nan Elmoth_ and bore to him _Maeglin_."
   :entry/page        [51 122 123 124 125 126 127 128 129 192]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -74,6 +79,7 @@
 
  {:entry/name        "Ar-Gimilzôr"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Twenty-third King of _Númenor_, persecutor of the _Elendili_."
   :entry/page        [256 257]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
@@ -86,6 +92,7 @@
 
  {:entry/name        "Arien"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Ainur"}]
   :entry/description "A Maia, chosen by the _Valar_ to guide the vessel of the _Sun_."
   :entry/page        [90 91 92]
   :entry/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
@@ -99,6 +106,7 @@
 
  {:entry/name        "Arminas"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "_Noldor_in Elf of the House of _Finarfin_, of the people of _Angrod_. Wandered with _Gelmir (messenger)_"
   :entry/page        [201]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
@@ -129,6 +137,7 @@
 
  {:entry/name        "Ar-Pharazôn"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "The Golden; twenty-fifth and last King of _Númenor_; captor of _Sauron_, by whom he was seduced; commander of the great fleet that went against _Aman_."
   :entry/page        [257 258 259 260 261 262 263 264 265 266 267 268 278]
   :entry/appears-in  [[:chapter/name "Akallabêth"]
@@ -136,12 +145,14 @@
 
  {:entry/name        "Ar-Sakalthôr"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Ar-Gimilzôr_."
   :entry/page        [256]
   :entry/appears-in  [[:chapter/name "Akallabêth"]]}
 
  {:entry/name        "Arthad"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
@@ -184,7 +195,8 @@
 
  {:entry/name        "Aulë"
   :entry/type        :entry.type/character
-  :entry/description "A Vala, one of the _Aratar_, the smith and master of crafts, spouse of _Yavanna_."
+  :character/race    [{:entry/name "Ainur"}]
+  :entry/description "A _Vala_, one of the _Aratar_, the smith and master of crafts, spouse of _Yavanna_."
   :entry/page        [7 8 14 15 17 18 19 20 23 24 27 29 31 32 33 34 35 40 41 42 50 52 54 59 69 75 82 89 248]
   :entry/appears-in  [[:chapter/name "Ainulindalë"]
                       [:chapter/name "Valaquenta"]
@@ -225,6 +237,7 @@
 
  {:entry/name        "Azaghâl"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "Lord of the _Dwarves_ of _Belegost_; wounded _Glaurung_ in the _Nirnaeth Arnoediad_, and was killed by him."
   :entry/page        [183]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
@@ -279,6 +292,7 @@
 
  {:entry/name        "Baragund"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Morwen_ the wife of _Húrin_; nephew of _Barahir_ and one of his twelve companions on _Dorthonion_."
   :entry/page        [139 146 151 188 241]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -288,6 +302,7 @@
 
  {:entry/name        "Barahir"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Beren_; rescued _Finrod_ _Felagund_ in the _Dagor Bragollach_, and received from him his ring; slain on _Dorthonion_."
   :entry/page        [95 139 143 146 151 152 153 154 156 157 158 159 176 178 189 220 241]
   :entry/appears-in  [[:chapter/name "Of Men"]
@@ -301,6 +316,7 @@
 
  {:entry/name        "Baran"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Elder son of _Bëor the Old_."
   :entry/page        [134]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -328,6 +344,7 @@
 
  {:entry/name        "Beleg"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "A great archer and chief of the marchwardens of _Doriath_; friend and companion of _Túrin_, by whom he was slain."
   :entry/page        [148 174 175 179 189 190 191 192 194 195 196 197 198 199 215]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
@@ -356,6 +373,7 @@
 
  {:entry/name        "Belegund"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Father of _Rían_ the wife of _Huor_; nephew of _Barahir_ and one of his twelve companions on _Dorthonion_."
   :entry/page        [139 146 151 188]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
@@ -372,7 +390,7 @@
 
  {:entry/name        "Belfalas"
   :entry/type        :entry.type/place
-  :entry/description "_Region_ on the southern coast of _Gondor_ looking on to the great bay of the same name."
+  :entry/description "Region on the southern coast of _Gondor_ looking on to the great bay of the same name."
   :entry/page        [279]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
@@ -390,6 +408,7 @@
 
  {:entry/name        "Bëor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Leader of the first _Men_ to enter _Beleriand_; vassal of _Finrod_ _Felagund_; progenitor of the _House of Bëor_."
   :entry/page        [131 132 133 134 135 136 139 140 141 159]
   :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]

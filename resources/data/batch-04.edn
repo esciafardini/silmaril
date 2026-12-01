@@ -13,6 +13,7 @@
 
  {:entry/name        "Dairuin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
   :entry/page        [146]
   :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
@@ -40,6 +41,7 @@
 
  {:entry/name        "Denethor"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Son of _Lenwë_; leader of the Nandorin _Elves_ that came at last over the _Blue Mountains_ and dwelt in _Ossiriand_; slain on _Amon Ereb_ in the _First Battle of Beleriand_."
   :entry/page        [43 85 86 114]
   :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -65,6 +67,7 @@
 
  {:entry/name        "Dior"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"} {:entry/name "Men"} {:entry/name "Ainur"}]
   :entry/description "Son of _Beren_ and _Lúthien_ and father of _Elwing_, _Elrond_’s mother; came to _Doriath_ from _Ossiriand_ after the death of _Thingol_, and received the _Silmaril_ after the death of _Beren_ and _Lúthien_; slain in _Menegroth_ by the sons of _Fëanor_."
   :entry/page        [178 224 225 226 230 233 236 240 242 243]
   :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -123,13 +126,14 @@
 
  {:entry/name        "Dorlas"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "A Man of the _Haladin_ in _Brethil_; went with _Túrin_ and _Hunthor_ to the attack on _Glaurung_, but withdrew in fear; slain by _Brandir the Lame_."
   :entry/page        [206 210 211 213 214]
   :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name        "Dor-lómin"
   :entry/type        :entry.type/place
-  :entry/description "_Region_ in the south of _Hithlum_, the territory of _Fingon_, given as a fief to the _House of Hador_; the home of _Húrin_ and _Morwen_."
+  :entry/description "Region in the south of _Hithlum_, the territory of _Fingon_, given as a fief to the _House of Hador_; the home of _Húrin_ and _Morwen_."
   :entry/page        [79 109 110 139 146 149 150 151 180 184 188 189 194 203 204 205 206 207 213 214 217 222]
   :entry/appears-in  [[:chapter/name "Of the Flight of the Noldor"]
                       [:chapter/name "Of Beleriand and its Realms"]
@@ -203,6 +207,7 @@
 
  {:entry/name        "Durin"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Dwarves"}]
   :entry/description "Lord of the _Dwarves_ of _Khazad-dûm_ (_Moria_)."
   :entry/page        [33 281]
   :entry/appears-in  [[:chapter/name "Of Aulë and Yavanna"]
@@ -232,7 +237,7 @@
 
  {:entry/name        "Eä"
   :entry/type        :entry.type/place
-  :entry/description "The World, the material Universe; Eä, meaning in Elvish It is or Let it be, was the word of _Ilúvatar_ when the World began its existence."
+  :entry/description "The World, the material Universe; Eä, meaning in Elvish *It is* or *Let it be*, was the word of _Ilúvatar_ when the World began its existence."
   :entry/page        [8 13 14 18 24 27 31 37 38 46 62 65 68 75 78 88]
   :entry/appears-in  [[:chapter/name "Ainulindalë"]
                       [:chapter/name "Valaquenta"]
@@ -263,6 +268,7 @@
 
  {:entry/name        "Eärendil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"} {:entry/name "Elves"}]
   :entry/description "Son of _Tuor_ and _Idril_ _Turgon_’s daughter; escaped from the sack of _Gondolin_ and wedded _Elwing_ daughter of _Dior_ at the Mouths of _Sirion_; sailed with her to _Aman_ and pleaded for help against _Morgoth_; set to sail the skies in his ship _Vingilot_ bearing the _Silmaril_ that _Beren_ and _Lúthien_ brought out of _Angband_. The name means Lover of _The Sea_."
   :entry/page        [95 139 230 231 232 233 235 236 237 238 239 241 244 247 248 249 252 258 263 264 266 268 274]
   :entry/appears-in  [[:chapter/name "Of Men"]
@@ -281,6 +287,7 @@
 
  {:entry/name           "Eärendur (lord of Andúnië)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Men"}]
   :entry/glossary-label "Eärendur (1)"
   :entry/description    "A lord of _Andúnië_ in _Númenor_."
   :entry/page           [256]
@@ -288,6 +295,7 @@
 
  {:entry/name           "Eärendur (king of Arnor)"
   :entry/type           :entry.type/character
+  :character/race       [{:entry/name "Men"}]
   :entry/glossary-label "Eärendur (2)"
   :entry/description    "Tenth King of _Arnor_."
   :entry/page           [283]
@@ -295,12 +303,14 @@
 
  {:entry/name        "Eärnil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Thirty-second King of _Gondor_."
   :entry/page        [284 285]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Eärnur"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "Son of _Eärnil_; last King of _Gondor_, in whom the line of _Anárion_ came to its end."
   :entry/page        [285]
   :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -313,6 +323,7 @@
 
  {:entry/name        "Eärwen"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Daughter of _Olwë_ of _Alqualondë_, _Thingol_’s brother; wedded _Finarfin_ of the _Noldor_. From Eärwen _Finrod_, _Orodreth_, _Angrod_, _Aegnor_ and _Galadriel_ had _Teleri_n blood and were therefore allowed entry into _Doriath_."
   :entry/page        [50 101 120]
   :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -341,6 +352,7 @@
 
  {:entry/name        "Ecthelion"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Elf-lord of _Gondolin_, who in the sack of the city slew and was slain by _Gothmog_ Lord of Balrogs."
   :entry/page        [97 184 228 229 231]
   :entry/appears-in  [[:chapter/name "Of the Return of the Noldor"]
@@ -349,6 +361,7 @@
 
  {:entry/name        "Edrahil"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Elves"}]
   :entry/description "Chief of the _Elves_ of _Nargothrond_ who accompanied _Finrod_ and _Beren_ on their quest, and died in the dungeons of _Tol-in-Gaurhoth_."
   :entry/page        [160]
   :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
@@ -373,6 +386,7 @@
 
  {:entry/name        "Eilinel"
   :entry/type        :entry.type/character
+  :character/race    [{:entry/name "Men"}]
   :entry/description "The wife of _Gorlim the Unhappy_."
   :entry/page        [152 153]
   :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
