@@ -1,12 +1,12 @@
 # Silmaril
 
-Interactive Silmarillion Glossary in a Datomic DB (`.datomic/local-storage`).
+Interactive Silmarillion Glossary in an in-browser DataScript DB. The data lives in `resources/data/*.edn` and is compiled into the JS bundle.
 
 Follows the 2022 Tolkien Illustrated Edition (ISBN: 9780063280779)
 
-## Run the app (server + shadow-cljs)
+## Run the app (shadow-cljs)
 
-Everything runs in one JVM.
+Everything runs in one JVM. There is no backend: shadow-cljs serves `public/` at http://localhost:8888.
 
 Run in terminal from project root:
 ```sh
@@ -17,18 +17,12 @@ The `user.clj` namespace has all the tools you need to get the application up an
 Start the app in REPL:
 ```clojure
 (comment
-  ;; Start / Stop shadow-cljs app & silmaril server
+  ;; Start / Stop shadow-cljs app
   (go)
   (halt))
 ```
 
-Clear and re-instate the datomic database in REPL:
-```clojure
-(comment
-  ;; Datomic reset
-  (delete-db!)
-  (reinstate-db!))
-```
+The db is built on page load, so after editing a data file, refresh the page.
 
 I will likely keep this as a project that runs locally because I don't feel like paying for another domain name
 && in my opinion, this functions perfectly as a locally running application.

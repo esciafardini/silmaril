@@ -2,21 +2,16 @@
   (:require [clojure.string :as str]
             [reagent.core :as r]
             [reagent.dom.client :as rdc]
-            [silmaril.cljs.http :as http]))
+            [silmaril.cljs.db :as db]
+            [silmaril.cljs.model :as model]))
 
-(defonce state (r/atom {:status :idle :chapters [] :entries [] :entry {} :chapter nil :page nil}))
+(defonce state (r/atom {:chapters [] :entries [] :entry {} :chapter nil :page nil}))
 
 (defn load-chapters! []
-  (swap! state assoc :status :loading)
-  (http/fetch "/api/chapters"
-              #(swap! state assoc :status :success :chapters %)
-              #(swap! state assoc :status :error :error %)))
+  (swap! state assoc :chapters (model/get-all-chapters)))
 
 (defn load-entries-for-chapter! [chapter-num]
-  (swap! state assoc :status :loading)
-  (http/fetch (str "/api/chapter?n=" chapter-num)
-              #(swap! state assoc :status :success :entries %)
-              #(swap! state assoc :status :error :error %)))
+  (swap! state assoc :entries (model/find-entries-for-chapter chapter-num)))
 
 (defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
   [:li
@@ -25,14 +20,11 @@
    [:span chapter-name] [:small " (p " start-page ")"]])
 
 (defn chapter-list []
-  (let [{:keys [status chapters error]} @state]
-    (cond
-      chapters [:ol (map
-                     (fn [c]
-                       ^{:key (:chapter/position c)} [chapter-item c])
-                     chapters)]
-      (#{:idle :loading} status) [:p "Loading…"]
-      (= :error status) [:p "Failed to load: " error])))
+  (let [{:keys [chapters]} @state]
+    [:ol (map
+          (fn [c]
+            ^{:key (:chapter/position c)} [chapter-item c])
+          chapters)]))
 
 (defn make-links [description]
   (->> (str/split description #"_")
@@ -41,13 +33,12 @@
                                   e)))
        vec))
 
-;; Fetch a linked entry (name or alias) and append it to the block it was clicked in.
-;; A ref already shown in that block is not fetched again.
+;; Look up a linked entry (name or alias) and append it to the block it was clicked in.
+;; A ref already shown in that block is not looked up again.
 (defn load-linked-entry! [block-name ref-name]
   (when-not (some #(= ref-name (:ref %)) (get-in @state [:expanded block-name]))
-    (http/fetch (str "/api/entry?name=" (js/encodeURIComponent ref-name))
-                #(swap! state update-in [:expanded block-name] (fnil conj []) {:ref ref-name :entry %})
-                #(swap! state update-in [:expanded block-name] (fnil conj []) {:ref ref-name :error %}))))
+    (swap! state update-in [:expanded block-name] (fnil conj [])
+           {:ref ref-name :entry (model/find-entry ref-name)})))
 
 (defn description-with-links [block-name description]
   (let [links (make-links description)]
@@ -66,12 +57,11 @@
     [:span " · " (str/join ", " races)]))
 
 ;; A linked entry shown inside a block; its own links append more entries to the same block.
-(defn linked-entry [block-name {:keys [ref entry error]}]
+(defn linked-entry [block-name {:keys [ref entry]}]
   [:div {:style {:margin "0 0 20px 20px"
                  :padding-left "10px"
                  :border-left "3px solid purple"}}
    (cond
-     error [:p "Failed to load " ref ": " (str error)]
      (seq entry) [:<>
                   [:h3 (:name entry)]
                   [:i (:entry-type entry)]
@@ -113,5 +103,6 @@
   (rdc/render @root [app]))
 
 (defn init []
-  (mount!)
-  (load-chapters!))
+  (db/load!)
+  (load-chapters!)
+  (mount!))

@@ -1,8 +1,6 @@
-(ns silmaril.clj.model
-  (:require [silmaril.clj.load :as l]
-            [datomic.client.api :as d]))
-
-(def c (l/conn))
+(ns silmaril.cljs.model
+  (:require [datascript.core :as d]
+            [silmaril.cljs.db :as db]))
 
 (defn query
   "to: the destination, can be pre-populated with data (defaults to empty vector)
@@ -12,7 +10,7 @@
             :or {xform identity
                  process-fn identity
                  to []}}]
-  (process-fn (into to xform (apply d/q query (d/db c) args))))
+  (process-fn (into to xform (apply d/q query @db/conn args))))
 
 (def chapter-pattern
   [:chapter/position
@@ -63,8 +61,7 @@
      [(<= ?p ?end)]]
     ;; get the "type" from pre-defined entry types
     [(entry-type ?e ?type)
-     [?e :entry/type ?type-id]
-     [?type-id :db/ident ?type]]])
+     [?e :entry/type ?type]]])
 
 (def alias-rules
   '[;; aliases for main entry
