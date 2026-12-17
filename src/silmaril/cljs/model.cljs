@@ -152,7 +152,11 @@
                    (entry-type ?e ?entry-type)
                    (name-and-description ?e ?name ?description)]}
          {:args [entry-rules entry-name]
-          :to {}
+          :to {:redirected-from entry-name}
+          :process-fn (fn [{entry-name :name :keys [redirected-from] :as entry}]
+                        (cond-> entry
+                          (= redirected-from entry-name)
+                          (dissoc entry :redirected-from)))
           :xform (comp (map build-entry-map))}))
 
 ;; Testing Testing
@@ -160,6 +164,7 @@
   (find-other-names "Melkor")
   (find-other-names "Morgoth")
   (find-entry "Morgoth")
+  (find-entry "Melkor")
   (find-entry "Túna")
   (find-entry "Calacirya")
   (find-entries-for-chapter 1)

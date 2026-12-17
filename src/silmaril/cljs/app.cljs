@@ -5,7 +5,7 @@
             [silmaril.cljs.db :as db]
             [silmaril.cljs.model :as model]))
 
-(defonce state (r/atom {:chapters [] :entries [] :entry {} :chapter nil :page nil}))
+(defonce state (r/atom {:chapters [] :entries [] :chapter nil :page nil}))
 
 (defn load-chapters! []
   (swap! state assoc :chapters (model/get-all-chapters)))
@@ -33,12 +33,12 @@
                                   e)))
        vec))
 
+(model/find-entry "Ainur")
 ;; Look up a linked entry (name or alias) and append it to the block it was clicked in.
 ;; A ref already shown in that block is not looked up again.
-(defn load-linked-entry! [block-name ref-name]
-  (when-not (some #(= ref-name (:ref %)) (get-in @state [:expanded block-name]))
-    (swap! state update-in [:expanded block-name] (fnil conj [])
-           {:ref ref-name :entry (model/find-entry ref-name)})))
+(defn load-linked-entry! [block-name link-text]
+  (let [entry (model/find-entry link-text)]
+    (swap! state update-in [:expanded block-name] (fnil conj #{}) entry)))
 
 (defn description-with-links [block-name description]
   (let [links (make-links description)]
@@ -47,27 +47,29 @@
            (if (:link s)
              [:span {:key idx
                      :style {:color "purple"}
-                     :on-click (fn [_e] (load-linked-entry! block-name (:link s)))} (:link s)]
+                     :on-click (fn [_e]
+                                 (print block-name)
+                                 (print s)
+                                 (load-linked-entry! block-name (:link s)))}
+              (:link s)]
              [:span {:key idx} s]))
          links)]))
 
 ;; Race(s) of a character, shown after its type; nothing for other entries.
 (defn races-line [races]
   (when (seq races)
-    [:span " · " (str/join ", " races)]))
+    [:i " (" (str/join ", " races) ")"]))
 
 ;; A linked entry shown inside a block; its own links append more entries to the same block.
-(defn linked-entry [block-name {:keys [ref entry]}]
+(defn linked-entry [block-name entry]
   [:div {:style {:margin "0 0 20px 20px"
                  :padding-left "10px"
                  :border-left "3px solid purple"}}
-   (cond
-     (seq entry) [:<>
-                  [:h3 (:name entry)]
-                  [:i (:entry-type entry)]
-                  [races-line (:races entry)]
-                  (description-with-links block-name (:description entry))]
-     :else [:p "No entry for " ref])])
+   [:<>
+    [:h3 (:name entry)]
+    [:i (:entry-type entry)]
+    [races-line (:races entry)]
+    (description-with-links block-name (:description entry))]])
 
 (defn entries-list []
   (let [{:keys [entries expanded]} @state]
@@ -77,19 +79,19 @@
                    :style {:padding "0 100px 40px 100px"
                            :border "1px solid #333333"}}
              [:h2 (:name entry)]
-             [:i (:entry-type entry)]
+             [:i (str/capitalize (:entry-type entry))]
              [races-line (:races entry)]
              [description-with-links (:name entry) (:description entry)]
              (when (seq (:aliases entry))
                [:p (str "aka " (str/join ", " (:aliases entry)))])
+             (print expanded)
              (for [linked (get expanded (:name entry))]
-               ^{:key (:ref linked)} [linked-entry (:name entry) linked])
+               ^{:key (:name linked)} [linked-entry (:name entry) linked])
              [:small (str "First appearance in chapter: p. " (:lowest-page entry))]])
           (rest entries))]))
 
 (defn app []
   (let [{:keys [entries]} @state]
-    (print entries)
     [:main
      [:h1 "The Silmarillion"]
      (if (seq entries)
