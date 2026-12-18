@@ -5,27 +5,13 @@ Interactive Silmarillion Glossary in an in-browser DataScript DB. The data lives
 Follows the 2022 Tolkien Illustrated Edition (ISBN: 9780063280779)
 
 ## Run the app (shadow-cljs)
+Might have to run `npm install` locally
 
-Everything runs in one JVM. There is no backend: shadow-cljs serves `public/` at http://localhost:8888.
+To get the app up and running:
+`npx shadow-cljs watch app`
 
-Run in terminal from project root:
-```sh
-clojure -M:dev        # starts nREPL
-```
-The `user.clj` namespace has all the tools you need to get the application up and running.
-
-Start the app in REPL:
-```clojure
-(comment
-  ;; Start / Stop shadow-cljs app
-  (go)
-  (halt))
-```
-
-The db is built on page load, so after editing a data file, refresh the page.
-
-I will likely keep this as a project that runs locally because I don't feel like paying for another domain name
-&& in my opinion, this functions perfectly as a locally running application.
+Everything is in cljs (no datomic, no clojure back-end)
+The entire graph is held in front-end state
 
 ## LLM Usage Disclosure
 The aim of this project is to learn Datomic/Datalog & build a personal tool for reading the Silmarillion while keeping LLM usage at a minimum.

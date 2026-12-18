@@ -1,0 +1,7 @@
+.clj-kondo/
+.cpcache/
+.lsp/
+.shadow-cljs/
+node_modules/
+package-lock.json
+public/js/

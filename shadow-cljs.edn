@@ -1,4 +1,4 @@
-{:deps {:aliases [:dev]}
+{:deps true
  ;; Replaces the Ring server's static file serving.
  :dev-http {8888 "public"}
  :builds {:app
