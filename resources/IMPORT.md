@@ -17,7 +17,9 @@
 2. `chapters.edn`: everything else points at chapters.
 3. `batch-01.edn` … `batch-12.edn`
 4. `aliases.edn`: an alias can point at a main entry from any batch.
-5. `ages.edn`: points at the First Age entry, from a batch file.
+5. `ages.edn`: the age entries. Their `:entry/appears-in` uses `[:chapter/name ...]`
+   lookup refs, so chapters must already exist. Chapters' `:chapter/during` creates
+   placeholder ages by `:entry/name`; this file fills them in.
 
 Re-running is safe: every entity has a unique identity attribute, so existing
 entities are updated, not duplicated.

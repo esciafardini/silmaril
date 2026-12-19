@@ -1,63 +1,63 @@
 ;; Glossary batch 07 of 12 (Handir – Laiquendi)
-[{:entry/name        "Handir"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+[{:entry/name "Handir"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Son of _Haldir_ and _Glóredhel_, father of _Brandir the Lame_; lord of the _Haladin_ after _Haldir_’s death; slain in _Brethil_ in battle with _Orcs_."
-  :entry/page        [185 202 206]
-  :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [185 202 206]
+  :entry/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]]}
 
- {:entry/name        "Haradrim"
-  :entry/type        :entry.type/race
+ {:entry/name "Haradrim"
+  :entry/type :entry.type/race
   :entry/description "The _Men_ of Harad (the South), the lands south of _Mordor_."
-  :entry/page        [281]
-  :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [281]
+  :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Hareth"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Hareth"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Daughter of _Halmir_ of _Brethil_; wedded _Galdor_ of _Dor-lómin_; mother of _Húrin_ and _Huor_."
-  :entry/page        [149 151]
-  :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :entry/page [149 151]
+  :entry/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:entry/name        "Hathaldir"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Hathaldir"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "One of the twelve companions of _Barahir_ on _Dorthonion_."
-  :entry/page        [146]
-  :entry/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :entry/page [146]
+  :entry/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:entry/name        "Hathol"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Hathol"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Father of _Hador_ _Lórindol_."
-  :entry/page        [139]
-  :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :entry/page [139]
+  :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:entry/name        "Haudh-en-Arwen"
-  :entry/type        :entry.type/place
+ {:entry/name "Haudh-en-Arwen"
+  :entry/type :entry.type/place
   :entry/description "The Ladybarrow; the burial-mound of _Haleth_ in the Forest of _Brethil_."
-  :entry/page        [138]
-  :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :entry/page [138]
+  :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:entry/name        "Haudh-en-Elleth"
-  :entry/type        :entry.type/place
+ {:entry/name "Haudh-en-Elleth"
+  :entry/type :entry.type/place
   :entry/description "The mound in which _Finduilas_ was buried, near the _Crossings of Teiglin_."
-  :entry/page        [206 209 212 214]
-  :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [206 209 212 214]
+  :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:entry/name        "Haudh-en-Ndengin"
-  :entry/type        :entry.type/place
+ {:entry/name "Haudh-en-Ndengin"
+  :entry/type :entry.type/place
   :entry/description "The Mound of Slain in the desert of _Anfauglith_, where were piled the bodies of the _Elves_ and _Men_ that died in the _Nirnaeth Arnoediad_."
-  :entry/page        [187 188]
-  :entry/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [187 188]
+  :entry/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]]}
 
  ;; Taken from Tolkien Gateway; pages from ‘Havens, The’: ‘Brithombar and Eglarest on the coast of Beleriand’
- {:entry/name       "Havens of the Falas"
-  :entry/type       :entry.type/place
+ {:entry/name "Havens of the Falas"
+  :entry/type :entry.type/place
   :entry/description "The Havens of the Falas were the two great walled Elven cities: _Eglarest_ at the mouth of the River _Nenning_, and to the north _Brithombar_ at the mouth of the River _Brithon_. Built on the western shores of the _Falas_, the Havens were the realm of _Círdan_ the Shipwright and his people, the _Falathrim_, who were considered _Sindar_."
-  :entry/page       [48 97 98 103 112 146 186 235]
+  :entry/page [48 97 98 103 112 146 186 235]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
                      [:chapter/name "Of the Return of the Noldor"]
                      [:chapter/name "Of Beleriand and its Realms"]
@@ -66,333 +66,333 @@
                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
  ;; Taken from Tolkien Gateway; pages from ‘Havens, The’: ‘The Havens of Sirion at the end of the First Age’; ref 237 from the ‘Havens of Sirion’ sub-heading of Sirion
- {:entry/name       "Havens of Sirion"
-  :entry/type       :entry.type/place
+ {:entry/name "Havens of Sirion"
+  :entry/type :entry.type/place
   :entry/description "The Mouths of Sirion was the great delta where the _Sirion_, the main river of _Beleriand_, emptied into the sea, in the north-east corner of the Bay of _Balar_. The land about the mouths was named Lisgardh; it was a region of reeds dense as a forest."
-  :entry/page       [227 236 237 242]
+  :entry/page [227 236 237 242]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]
                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:entry/name        "Helcar"
-  :entry/type        :entry.type/place
+ {:entry/name "Helcar"
+  :entry/type :entry.type/place
   :entry/description "The Inland Sea in the northeast of _Middle-earth_, where once stood the mountain of the lamp of _Illuin_; the mere of _Cuiviénen_ where the first _Elves_ awoke is described as a bay in this sea."
-  :entry/page        [38 42]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
+  :entry/page [38 42]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
 
- {:entry/name        "Helcaraxë"
-  :entry/type        :entry.type/place
+ {:entry/name "Helcaraxë"
+  :entry/type :entry.type/place
   :entry/description "The strait between _Araman_ and _Middle-earth_."
-  :entry/page        [40 70 79 80 99 106 120 125]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of the Flight of the Noldor"]
-                      [:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of the Noldor in Beleriand"]
-                      [:chapter/name "Of Maeglin"]]}
+  :entry/page [40 70 79 80 99 106 120 125]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of Maeglin"]]}
 
- {:entry/name        "Helevorn"
-  :entry/type        :entry.type/place
+ {:entry/name "Helevorn"
+  :entry/type :entry.type/place
   :entry/description "Black Glass; a lake in the north of _Thargelion_, below _Mount Rerir_, where _Caranthir_ dwelt."
-  :entry/page        [103 115 144]
-  :entry/appears-in  [[:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :entry/page [103 115 144]
+  :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:entry/name        "Helluin"
-  :entry/type        :entry.type/thing
+ {:entry/name "Helluin"
+  :entry/type :entry.type/thing
   :entry/description "The star Sirius."
-  :entry/page        [37 54]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
+  :entry/page [37 54]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
 
- {:entry/name        "Herumor"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Herumor"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "A renegade _Númenórean_ who became mighty among the _Haradrim_ at the end of the Second Age."
-  :entry/page        [281]
-  :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [281]
+  :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Hildórien"
-  :entry/type        :entry.type/place
+ {:entry/name "Hildórien"
+  :entry/type :entry.type/place
   :entry/description "The land in the east of _Middle-earth_ where the first _Men_ (_Hildor_) awoke."
-  :entry/page        [93 94 132]
-  :entry/appears-in  [[:chapter/name "Of Men"]
-                      [:chapter/name "Of the Coming of Men into the West"]]}
+  :entry/page [93 94 132]
+  :entry/appears-in [[:chapter/name "Of Men"]
+                     [:chapter/name "Of the Coming of Men into the West"]]}
 
- {:entry/name        "Himlad"
-  :entry/type        :entry.type/place
+ {:entry/name "Himlad"
+  :entry/type :entry.type/place
   :entry/description "Cool Plain; the region where _Celegorm_ and _Curufin_ dwelt south of the Pass of _Aglon_."
-  :entry/page        [115 123 126]
-  :entry/appears-in  [[:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of Maeglin"]]}
+  :entry/page [115 123 126]
+  :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of Maeglin"]]}
 
- {:entry/name        "Himring"
-  :entry/type        :entry.type/place
+ {:entry/name "Himring"
+  :entry/type :entry.type/place
   :entry/description "The great hill west of _Maglor’s Gap_ on which was the stronghold of _Maedhros_; translated in the text as Ever-cold."
-  :entry/page        [102 114 115 123 144 166 173 179]
-  :entry/appears-in  [[:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of Maeglin"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                      [:chapter/name "Of Beren and Lúthien"]
-                      [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
+  :entry/page [102 114 115 123 144 166 173 179]
+  :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
 
- {:entry/name        "Hírilorn"
-  :entry/type        :entry.type/thing
+ {:entry/name "Hírilorn"
+  :entry/type :entry.type/thing
   :entry/description "The great beech-tree in _Doriath_ with three trunks, in which _Lúthien_ was imprisoned. The name means Tree of the Lady."
-  :entry/page        [162 176]
-  :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
+  :entry/page [162 176]
+  :entry/appears-in [[:chapter/name "Of Beren and Lúthien"]]}
 
- {:entry/name        "Hithaeglir"
-  :entry/type        :entry.type/place
+ {:entry/name "Hithaeglir"
+  :entry/type :entry.type/place
   :entry/description "Line of Misty Peaks; (The form Hithaeglin on the map to The Lord of the Rings is an error.)"
-  :entry/page        [43 44 82 84 278 281 283]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of the Sindar"]
-                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [43 44 82 84 278 281 283]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Hithlum"
-  :entry/type        :entry.type/place
+ {:entry/name "Hithlum"
+  :entry/type :entry.type/place
   :entry/description "Land of Mist, the region bounded on the east and south by _Ered Wethrin_ and on the west by _Ered Lómin_."
-  :entry/page        [40 71 96 98 99 101 106 109 112 114 122 123 134 135 142 143 144 145 146 147 148 151 172 179 180 181 182 184 185 186 188 189 197 216 217 227]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of the Flight of the Noldor"]
-                      [:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of Maeglin"]
-                      [:chapter/name "Of the Coming of Men into the West"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                      [:chapter/name "Of Beren and Lúthien"]
-                      [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of Túrin Turambar"]
-                      [:chapter/name "Of the Ruin of Doriath"]
-                      [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
+  :entry/page [40 71 96 98 99 101 106 109 112 114 122 123 134 135 142 143 144 145 146 147 148 151 172 179 180 181 182 184 185 186 188 189 197 216 217 227]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
- {:entry/name        "Huan"
-  :entry/type        :entry.type/animal
+ {:entry/name "Huan"
+  :entry/type :entry.type/animal
   :entry/description "The great wolfhound of _Valinor_ that _Oromë_ gave to _Celegorm_; friend and helper of _Beren_ and _Lúthien_; slew and slain by _Carcharoth_. The name means great dog, hound."
-  :entry/page        [162 163 164 165 166 167 168 169 170 172 174 175 176]
-  :entry/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
+  :entry/page [162 163 164 165 166 167 168 169 170 172 174 175 176]
+  :entry/appears-in [[:chapter/name "Of Beren and Lúthien"]]}
 
- {:entry/name        "Hunthor"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Hunthor"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "A Man of the _Haladin_ in _Brethil_ who accompanied _Túrin_ in his attack on _Glaurung_ at _Cabed-en-Aras_ and was killed there by a falling stone."
-  :entry/page        [210 211]
-  :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [210 211]
+  :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:entry/name        "Huor"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Huor"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Son of _Galdor_ of _Dor-lómin_, husband of _Rían_ and father of _Tuor_; went to _Gondolin_ with _Húrin_ his brother; slain in the _Nirnaeth Arnoediad_."
-  :entry/page        [117 139 149 150 180 184 185 188 227 229 230 232 241]
-  :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
-                      [:chapter/name "Of the Coming of Men into the West"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                      [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of Túrin Turambar"]
-                      [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :entry/page [117 139 149 150 180 184 185 188 227 229 230 232 241]
+  :entry/appears-in [[:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:entry/name        "Húrin"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Húrin"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Son of _Galdor_ of _Dor-lómin_, husband of _Morwen_ and father of _Túrin_ and _Nienor_; lord of _Dor-lómin_, vassal of _Fingon_. Went with _Huor_ his brother to _Gondolin_; captured by _Morgoth_ in the _Nirnaeth Arnoediad_ and set upon _Thangorodrim_ for many years; after his release slew _Mîm_ in _Nargothrond_ and brought the _Nauglamír_ to King _Thingol_."
-  :entry/page        [117 139 149 150 151 180 181 182 183 184 185 187 188 189 190 191 195 196 198 199 200 201 202 203 204 205 206 207 210 212 213 214 215 216 217 218 219 220 221 222 227 230 241]
-  :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
-                      [:chapter/name "Of the Coming of Men into the West"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                      [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of Túrin Turambar"]
-                      [:chapter/name "Of the Ruin of Doriath"]
-                      [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :entry/page [117 139 149 150 151 180 181 182 183 184 185 187 188 189 190 191 195 196 198 199 200 201 202 203 204 205 206 207 210 212 213 214 215 216 217 218 219 220 221 222 227 230 241]
+  :entry/appears-in [[:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:entry/name        "Hyarmentir"
-  :entry/type        :entry.type/place
+ {:entry/name "Hyarmentir"
+  :entry/type :entry.type/place
   :entry/description "The highest mountain in the regions south of _Valinor_."
-  :entry/page        [64]
-  :entry/appears-in  [[:chapter/name "Of the Darkening of Valinor"]]}
+  :entry/page [64]
+  :entry/appears-in [[:chapter/name "Of the Darkening of Valinor"]]}
 
- {:entry/name        "Iant Iaur"
-  :entry/type        :entry.type/place
+ {:entry/name "Iant Iaur"
+  :entry/type :entry.type/place
   :entry/description "The Old Bridge over the _Esgalduin_ on the northern borders of _Doriath_."
-  :entry/page        [112]
-  :entry/appears-in  [[:chapter/name "Of Beleriand and its Realms"]]}
+  :entry/page [112]
+  :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
- {:entry/name        "Ibun"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Dwarves"}]
+ {:entry/name "Ibun"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Dwarves"}]
   :entry/description "One of the sons of _Mîm_ the Petty-dwarf."
-  :entry/page        [193 195 196]
-  :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [193 195 196]
+  :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:entry/name        "Idril"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Elves"}]
+ {:entry/name "Idril"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Elves"}]
   :entry/description "The daughter (and only child) of _Turgon_ and _Elenwë_; wife of _Tuor_, mother of _Eärendil_, with whom she escaped from _Gondolin_ to the Mouths of _Sirion_; departed thence with _Tuor_ into the West."
-  :entry/page        [117 125 127 129 130 229 230 231 232 233 234 235 238 244 249]
-  :entry/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]
-                      [:chapter/name "Of Maeglin"]
-                      [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
-                      [:chapter/name "Akallabêth"]]}
+  :entry/page [117 125 127 129 130 229 230 231 232 233 234 235 238 244 249]
+  :entry/appears-in [[:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
+                     [:chapter/name "Akallabêth"]]}
 
- {:entry/name        "Illuin"
-  :entry/type        :entry.type/thing
+ {:entry/name "Illuin"
+  :entry/type :entry.type/thing
   :entry/description "One of the Lamps of the _Valar_ made by _Aulë_. Illuin stood in the northern part of _Middle-earth_, and after the overthrow of the mountain by _Melkor_ the Inland Sea of _Helcar_ was formed there."
-  :entry/page        [23 24 25 38 47]
-  :entry/appears-in  [[:chapter/name "Of the Beginning of Days"]
-                      [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of Eldamar and the Princes of the Eldalië"]]}
+  :entry/page [23 24 25 38 47]
+  :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]]}
 
- {:entry/name        "Ilmarë"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Ainur"}]
+ {:entry/name "Ilmarë"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Ainur"}]
   :entry/description "A Maia, the handmaid of _Varda_."
-  :entry/page        [18]
-  :entry/appears-in  [[:chapter/name "Valaquenta"]]}
+  :entry/page [18]
+  :entry/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:entry/name        "Ilmen"
-  :entry/type        :entry.type/place
+ {:entry/name "Ilmen"
+  :entry/type :entry.type/place
   :entry/description "The region above the air where the stars are."
-  :entry/page        [89 90 91 269]
-  :entry/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                      [:chapter/name "Akallabêth"]]}
+  :entry/page [89 90 91 269]
+  :entry/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Akallabêth"]]}
 
- {:entry/name        "Imlach"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Imlach"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Father of _Amlach_."
-  :entry/page        [136]
-  :entry/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :entry/page [136]
+  :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:entry/name        "Imladris"
-  :entry/type        :entry.type/place
+ {:entry/name "Imladris"
+  :entry/type :entry.type/place
   :entry/description "_Elrond_’s dwelling in a valley of the _Misty Mountains_. The name means Deep Dale of the Cleft."
-  :entry/page        [276 281 283 284 285 286 291]
-  :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [276 281 283 284 285 286 291]
+  :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Indis"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Elves"}]
+ {:entry/name "Indis"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Elves"}]
   :entry/description "Vanyarin Elf, close kin of _Ingwë_; second wife of _Finwë_, mother of _Fingolfin_ and _Finarfin_."
-  :entry/page        [50 55 59]
-  :entry/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                      [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                      [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
+  :entry/page [50 55 59]
+  :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
 
- {:entry/name        "Ingwë"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Elves"}]
+ {:entry/name "Ingwë"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Elves"}]
   :entry/description "Leader of the _Vanyar_, the first of the three hosts of the _Eldar_ on the westward journey from _Cuiviénen_. In _Aman_ he dwelt upon _Taniquetil_, and was held High King of all the _Elves_."
-  :entry/page        [41 42 48 49 52 55 92 240]
-  :entry/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                      [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                      [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                      [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                      [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :entry/page [41 42 48 49 52 55 92 240]
+  :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:entry/name        "Inzilbêth"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Inzilbêth"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Queen of _Ar-Gimilzôr_; of the house of the lords of _Andúnië_."
-  :entry/page        [256]
-  :entry/appears-in  [[:chapter/name "Akallabêth"]]}
+  :entry/page [256]
+  :entry/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:entry/name        "Irmo"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Ainur"}]
+ {:entry/name "Irmo"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Ainur"}]
   :entry/description "A _Vala_, whose dwelling was in the gardens of _Lórien_. Irmo means Desirer or Master of Desire."
-  :entry/page        [16 18 54]
-  :entry/appears-in  [[:chapter/name "Valaquenta"]
-                      [:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
+  :entry/page [16 18 54]
+  :entry/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]]}
 
  ;; Taken from Tolkien Gateway
- {:entry/name       "Isengard"
-  :entry/type       :entry.type/place
+ {:entry/name "Isengard"
+  :entry/type :entry.type/place
   :entry/description "Isengard was a great fortress and the domain of _Saruman_, located within a valley at the southern end of the _Misty Mountains_ near the Gap of _Rohan_. In the centre of the Ring of Isengard stood the stone tower of _Orthanc_."
-  :entry/page       [279 288 289 290 291]
+  :entry/page [279 288 289 290 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Isildur"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Men"}]
+ {:entry/name "Isildur"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Men"}]
   :entry/description "Elder son of _Elendil_, who with his father and his brother _Anárion_ escaped from the Drowning of _Númenor_ and founded in _Middle-earth_ the _Númenórean_ realms in exile; lord of _Minas Ithil_; cut the Ruling Ring from _Sauron_’s hand; slain by _Orcs_ in the _Anduin_ when the Ring slipped from his finger."
-  :entry/page        [260 261 264 267 278 279 281 282 283 284 288 289 291]
-  :entry/appears-in  [[:chapter/name "Akallabêth"]
-                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [260 261 264 267 278 279 281 282 283 284 288 289 291]
+  :entry/appears-in [[:chapter/name "Akallabêth"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  ;; Taken from Tolkien Gateway
- {:entry/name       "Heirs of Isildur"
-  :entry/type       :entry.type/house
+ {:entry/name "Heirs of Isildur"
+  :entry/type :entry.type/house
   :entry/description "Heir of Isildur was the title of thirty-nine lords of the _Dúnedain_ descended in right line from _Isildur_ the son of _Elendil_, from his son _Valandil_ to _Aragorn_ Elessar, who reunited the Kingdoms of the _Dúnedain_ in _Middle-earth_.\n\n_Isildur_ was the eldest son of _Elendil_, and so by right he and his heirs should have inherited the title of High King and ruled the Two Kingdoms of _Arnor_ and _Gondor_. Soon after the defeat of _Sauron_ at the end of the _Second Age_, _Isildur_ and his three elder sons all perished in the Disaster of the _Gladden Fields_."
-  :house/founder    {:entry/name "Isildur"}
-  :entry/page       [284 285 288]
+  :house/founder {:entry/name "Isildur"}
+  :entry/page [284 285 288]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Istari"
-  :entry/type        :entry.type/race
+ {:entry/name "Istari"
+  :entry/type :entry.type/race
   :entry/description "See _Curunír_; _Mithrandir_; _Radagast_."
-  :entry/page        [287]
-  :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [287]
+  :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Ivrin"
-  :entry/type        :entry.type/place
+ {:entry/name "Ivrin"
+  :entry/type :entry.type/place
   :entry/description "The lake and falls beneath _Ered Wethrin_ where the river _Narog_ rose. See _Eithel Ivrin_."
-  :entry/page        [103 109 110 160 199 205 228]
-  :entry/appears-in  [[:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of Beren and Lúthien"]
-                      [:chapter/name "Of Túrin Turambar"]
-                      [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
+  :entry/page [103 109 110 160 199 205 228]
+  :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
- {:entry/name        "kelvar"
-  :entry/type        :entry.type/thing
+ {:entry/name "kelvar"
+  :entry/type :entry.type/thing
   :entry/description "An Elvish word retained in the speeches of _Yavanna_ and _Manwë_ in Chapter 2: animals, living things that move."
-  :entry/page        [33 34]
-  :entry/appears-in  [[:chapter/name "Of Aulë and Yavanna"]]}
+  :entry/page [33 34]
+  :entry/appears-in [[:chapter/name "Of Aulë and Yavanna"]]}
 
- {:entry/name        "Khazad-dûm"
-  :entry/type        :entry.type/place
+ {:entry/name "Khazad-dûm"
+  :entry/type :entry.type/place
   :entry/description "The great mansions of the _Dwarves_ of _Durin_’s race in the _Misty Mountains_. See _Khazâd_; dûm is probably a plural or collective, meaning excavations, halls, mansions."
-  :entry/page        [33 82 274 276 281]
-  :entry/appears-in  [[:chapter/name "Of Aulë and Yavanna"]
-                      [:chapter/name "Of the Sindar"]
-                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :entry/page [33 82 274 276 281]
+  :entry/appears-in [[:chapter/name "Of Aulë and Yavanna"]
+                     [:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:entry/name        "Khîm"
-  :entry/type        :entry.type/character
-  :character/race    [{:entry/name "Dwarves"}]
+ {:entry/name "Khîm"
+  :entry/type :entry.type/character
+  :character/race [{:entry/name "Dwarves"}]
   :entry/description "Son of _Mîm_ the Petty-dwarf, slain by one of _Túrin_’s outlaw band."
-  :entry/page        [193]
-  :entry/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :entry/page [193]
+  :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:entry/name        "Kinslaying"
-  :entry/type        :entry.type/event
+ {:entry/name "Kinslaying"
+  :entry/type :entry.type/event
   :entry/description "The slaying of the _Teleri_ by the _Noldor_ at _Alqualondë_."
-  :entry/page        [77 79 80 94 101 118 120 130 133 147]
-  :entry/appears-in  [[:chapter/name "Of the Flight of the Noldor"]
-                      [:chapter/name "Of Men"]
-                      [:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of the Noldor in Beleriand"]
-                      [:chapter/name "Of Maeglin"]
-                      [:chapter/name "Of the Coming of Men into the West"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :entry/page [77 79 80 94 101 118 120 130 133 147]
+  :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of Men"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:entry/name        "King’s Men"
-  :entry/type        :entry.type/race
+ {:entry/name "King’s Men"
+  :entry/type :entry.type/race
   :entry/description "_Númenóreans_ hostile to the _Eldar_ and the _Elendili_."
-  :entry/page        [254 255 257]
-  :entry/appears-in  [[:chapter/name "Akallabêth"]]}
+  :entry/page [254 255 257]
+  :entry/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:entry/name        "Laiquendi"
-  :entry/type        :entry.type/race
+ {:entry/name "Laiquendi"
+  :entry/type :entry.type/race
   :entry/description "_Elves_ of _Ossiriand_."
-  :entry/page        [84 85 86 103 114 115 131 133 134 144 185 224 225]
-  :entry/appears-in  [[:chapter/name "Of the Sindar"]
-                      [:chapter/name "Of the Return of the Noldor"]
-                      [:chapter/name "Of Beleriand and its Realms"]
-                      [:chapter/name "Of the Coming of Men into the West"]
-                      [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                      [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                      [:chapter/name "Of the Ruin of Doriath"]]}]
+  :entry/page [84 85 86 103 114 115 131 133 134 144 185 224 225]
+  :entry/appears-in [[:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}]

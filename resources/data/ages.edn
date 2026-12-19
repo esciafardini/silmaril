@@ -1,9 +1,10 @@
- ;; Taken from Tolkien Gateway
+;; Taken from Tolkien Gateway
 [{:entry/name "Days Before Days"
   :entry/type :entry.type/age
   :entry/description "The Days Before Days were three thousand and five hundred Valian Years that passed ere the measurement of time first known to the _Eldar_ began with the flowering of the _Two Trees of Valinor_."
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
                      [:chapter/name "Of Aulë and Yavanna"]]}
+
  {:entry/name "First Age"
   :entry/type :entry.type/age
   :entry/description "The First Age was the longest of the recorded ages of _Middle-earth_, and its events were chronicled between the coming of the Elder _Children of Ilúvatar_ into the world and the Downfall of _Angband_."
@@ -16,11 +17,13 @@
                      [:chapter/name "Of the Ruin of Doriath"]
                      [:chapter/name "Of Tuor and the Fall of Gondolin"]
                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
+
  {:entry/name "Second Age"
   :entry/type :entry.type/age
   :entry/description "The Second Age, often abbreviated to S.A., began after the destruction of _Beleriand_ in the _War of Wrath_, and the execution and subsequent expulsion of _Morgoth_ from _Eä_ into the Void."
   :entry/appears-in [[:chapter/name "Akallabêth"]
                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
+
  {:entry/name "Third Age"
   :entry/type :entry.type/age
   :entry/description "The Third Age, often abbreviated to T.A., began after the first downfall of _Sauron_, when he was defeated by the _Last Alliance_ of _Elves_ and _Men_ following the downfall of _Númenor_.\n\nThis age was characterized by the rise and decline of the exiled _Númenórean_ kingdoms, in contrast to the slow recovery of _Sauron_’s power. In the meantime the _Elves_, _Dwarves_ and other peoples did little new; the Age marked the waning of the _Elves_."

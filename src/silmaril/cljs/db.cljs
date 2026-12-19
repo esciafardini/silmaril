@@ -6,10 +6,8 @@
 
 (def schema (reader/read-string (rc/inline "schema.edn")))
 
-;; Order matters: aliases point at entities from any batch, so they load after the batches.
 (def files
-  [(rc/inline "data/chapter-dependent-entries.edn")
-   (rc/inline "data/chapters.edn")
+  [(rc/inline "data/chapters.edn")
    (rc/inline "data/batch-01.edn")
    (rc/inline "data/batch-02.edn")
    (rc/inline "data/batch-03.edn")
@@ -22,7 +20,9 @@
    (rc/inline "data/batch-10.edn")
    (rc/inline "data/batch-11.edn")
    (rc/inline "data/batch-12.edn")
-   (rc/inline "data/aliases.edn")])
+   (rc/inline "data/aliases.edn")
+   ;;needs to be last, depends on entries and chapters:
+   (rc/inline "data/ages.edn")])
 
 (defonce conn (d/create-conn schema))
 

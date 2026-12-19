@@ -1,2201 +1,2201 @@
 ;; Aliases: other names for a main entry, with their own glossary text and page refs.
 ;; Transact after every batch file.
 
-[{:alias/key         "Adanedhel → Túrin"
-  :alias/name        "Adanedhel"
-  :alias/of          [:entry/name "Túrin"]
+[{:alias/key "Adanedhel → Túrin"
+  :alias/name "Adanedhel"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Elf-Man; name given to _Túrin_ in _Nargothrond_."
-  :alias/page        [200]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [200]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Aftercomers → Men"
-  :alias/name        "Aftercomers"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "Aftercomers → Men"
+  :alias/name "Aftercomers"
+  :alias/of [:entry/name "Men"]
   :alias/description "The Younger _Children of Ilúvatar_, _Men_; translation of _Hildor_."
-  :alias/page        [73 89]
-  :alias/appears-in  [[:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
+  :alias/page [73 89]
+  :alias/appears-in [[:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
 
- {:alias/key         "Agarwaen → Túrin"
-  :alias/name        "Agarwaen"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Agarwaen → Túrin"
+  :alias/name "Agarwaen"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Blood-stained; name given to himself by _Túrin_ when he came to _Nargothrond_."
-  :alias/page        [200]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [200]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Aldaron → Oromë"
-  :alias/name        "Aldaron"
-  :alias/of          [:entry/name "Oromë"]
+ {:alias/key "Aldaron → Oromë"
+  :alias/name "Aldaron"
+  :alias/of [:entry/name "Oromë"]
   :alias/description "Lord of Trees; a _Quenya_ name of the _Vala_ _Oromë_; cf. _Tauron_."
-  :alias/page        [17]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [17]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Angrenost → Isengard"
-  :alias/name        "Angrenost"
-  :alias/of          [:entry/name "Isengard"]
+ {:alias/key "Angrenost → Isengard"
+  :alias/name "Angrenost"
+  :alias/of [:entry/name "Isengard"]
   :alias/description "Iron Fortress; _Númenórean_ fortress on the west borders of _Gondor_, afterwards inhabited by the wizard _Curunír_ (_Saruman_); see _Isengard_."
-  :alias/page        [279]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [279]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Amon Amarth → Orodruin"
-  :alias/name        "Amon Amarth"
-  :alias/of          [:entry/name "Orodruin"]
+ {:alias/key "Amon Amarth → Orodruin"
+  :alias/name "Amon Amarth"
+  :alias/of [:entry/name "Orodruin"]
   :alias/description "_Mount Doom_; the name given to _Orodruin_ when its fires awoke again after _Sauron_’s return from _Númenor_."
-  :alias/page        [281 291]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [281 291]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Amon Uilos → Taniquetil"
-  :alias/name        "Amon Uilos"
-  :alias/of          [:entry/name "Taniquetil"]
+ {:alias/key "Amon Uilos → Taniquetil"
+  :alias/name "Amon Uilos"
+  :alias/of [:entry/name "Taniquetil"]
   :alias/description "_Sindarin_ name of _Oiolossë_."
-  :alias/page        [25]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [25]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Anadûnê → Númenor"
-  :alias/name        "Anadûnê"
-  :alias/of          [:entry/name "Númenor"]
+ {:alias/key "Anadûnê → Númenor"
+  :alias/name "Anadûnê"
+  :alias/of [:entry/name "Númenor"]
   :alias/description "_Westernesse_; name of _Númenor_ in the Adûnaic (_Númenórean_) tongue (see _Númenor_)."
-  :alias/page        [249]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [249]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Anar → Sun"
-  :alias/name        "Anar"
-  :alias/of          [:entry/name "Sun"]
+ {:alias/key "Anar → Sun"
+  :alias/name "Anar"
+  :alias/of [:entry/name "Sun"]
   :alias/description "_Quenya_ name of the _Sun_."
-  :alias/page        [89 90 91]
-  :alias/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
+  :alias/page [89 90 91]
+  :alias/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
 
- {:alias/key         "Andor → Númenor"
-  :alias/name        "Andor"
-  :alias/of          [:entry/name "Númenor"]
+ {:alias/key "Andor → Númenor"
+  :alias/name "Andor"
+  :alias/of [:entry/name "Númenor"]
   :alias/description "The Land of Gift; _Númenor_."
-  :alias/page        [248 249 266 268]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [248 249 266 268]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Anfauglir → Carcharoth"
-  :alias/name        "Anfauglir"
-  :alias/of          [:entry/name "Carcharoth"]
+ {:alias/key "Anfauglir → Carcharoth"
+  :alias/name "Anfauglir"
+  :alias/of [:entry/name "Carcharoth"]
   :alias/description "A name of the wolf _Carcharoth_, translated in the text as Jaws of Thirst."
-  :alias/page        [170]
-  :alias/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
+  :alias/page [170]
+  :alias/appears-in [[:chapter/name "Of Beren and Lúthien"]]}
 
- {:alias/key         "Anfauglith → Ard-galen"
-  :alias/name        "Anfauglith"
-  :alias/of          [:entry/name "Ard-galen"]
+ {:alias/key "Anfauglith → Ard-galen"
+  :alias/name "Anfauglith"
+  :alias/of [:entry/name "Ard-galen"]
   :alias/description "Name of the plain of _Ard-galen_ after its desolation by _Morgoth_ in the Battle of Sudden Flame; translated in the text as the Gasping Dust. Cf. _Dor-nu-Fauglith_."
-  :alias/page        [142 151 168 180 181 182 187 197 198 202 216 240]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [142 151 168 180 181 182 187 197 198 202 216 240]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Annatar → Sauron"
-  :alias/name        "Annatar"
-  :alias/of          [:entry/name "Sauron"]
+ {:alias/key "Annatar → Sauron"
+  :alias/name "Annatar"
+  :alias/of [:entry/name "Sauron"]
   :alias/description "Lord of Gifts; name given to himself by _Sauron_ in the Second Age, in that time when he appeared in a fair form among the _Eldar_ who remained in _Middle-earth_."
-  :alias/page        [275]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [275]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Apanónar → Men"
-  :alias/name        "Apanónar"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "Apanónar → Men"
+  :alias/name "Apanónar"
+  :alias/of [:entry/name "Men"]
   :alias/description "The Afterborn; an Elvish name for _Men_."
-  :alias/page        [93]
-  :alias/appears-in  [[:chapter/name "Of Men"]]}
+  :alias/page [93]
+  :alias/appears-in [[:chapter/name "Of Men"]]}
 
- {:alias/key         "Aradan → Malach"
-  :alias/name        "Aradan"
-  :alias/of          [:entry/name "Malach"]
+ {:alias/key "Aradan → Malach"
+  :alias/name "Aradan"
+  :alias/of [:entry/name "Malach"]
   :alias/description "_Sindarin_ name of _Malach_, son of _Marach_."
-  :alias/page        [134 135 139]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [134 135 139]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Aranel → Dior"
-  :alias/name        "Aranel"
-  :alias/of          [:entry/name "Dior"]
+ {:alias/key "Aranel → Dior"
+  :alias/name "Aranel"
+  :alias/of [:entry/name "Dior"]
   :alias/description "Name of _Dior_ _Thingol_’s Heir."
-  :alias/page        [178]
-  :alias/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
+  :alias/page [178]
+  :alias/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
 
- {:alias/key         "Astaldo → Tulkas"
-  :alias/name        "Astaldo"
-  :alias/of          [:entry/name "Tulkas"]
+ {:alias/key "Astaldo → Tulkas"
+  :alias/name "Astaldo"
+  :alias/of [:entry/name "Tulkas"]
   :alias/description "The Valiant; name of the _Vala_ _Tulkas_."
-  :alias/page        [17]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [17]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Atanatári → Atani"
-  :alias/name        "Atanatári"
-  :alias/of          [:entry/name "Atani"]
+ {:alias/key "Atanatári → Atani"
+  :alias/name "Atanatári"
+  :alias/of [:entry/name "Atani"]
   :alias/description "Fathers of _Men_; see _Atani_."}
 
- {:alias/key         "Balan → Bëor"
-  :alias/name        "Balan"
-  :alias/of          [:entry/name "Bëor"]
+ {:alias/key "Balan → Bëor"
+  :alias/name "Balan"
+  :alias/of [:entry/name "Bëor"]
   :alias/description "The name of _Bëor the Old_ before he took service with _Finrod_."
-  :alias/page        [134]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [134]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Bauglir → Melkor"
-  :alias/name        "Bauglir"
-  :alias/of          [:entry/name "Melkor"]
+ {:alias/key "Bauglir → Melkor"
+  :alias/name "Bauglir"
+  :alias/of [:entry/name "Melkor"]
   :alias/description "A name of _Morgoth_: the Constrainer."
-  :alias/page        [94 189 200 221 244]
-  :alias/appears-in  [[:chapter/name "Of Men"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [94 189 200 221 244]
+  :alias/appears-in [[:chapter/name "Of Men"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Cabed Naeramarth → Cabed-en-Aras"
-  :alias/name        "Cabed Naeramarth"
-  :alias/of          [:entry/name "Cabed-en-Aras"]
+ {:alias/key "Cabed Naeramarth → Cabed-en-Aras"
+  :alias/name "Cabed Naeramarth"
+  :alias/of [:entry/name "Cabed-en-Aras"]
   :alias/description "Leap of Dreadful Doom; name given to _Cabed-en-Aras_ after _Nienor_ leapt from its cliffs."
-  :alias/page        [213 218 219]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [213 218 219]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Camlost → Beren"
-  :alias/name        "Camlost"
-  :alias/of          [:entry/name "Beren"]
+ {:alias/key "Camlost → Beren"
+  :alias/name "Camlost"
+  :alias/of [:entry/name "Beren"]
   :alias/description "Empty-handed; name taken by _Beren_ after his return to King _Thingol_ without the _Silmaril_."
-  :alias/page        [174 176]
-  :alias/appears-in  [[:chapter/name "Of Beren and Lúthien"]]}
+  :alias/page [174 176]
+  :alias/appears-in [[:chapter/name "Of Beren and Lúthien"]]}
 
- {:alias/key         "Celebrindal → Idril"
-  :alias/name        "Celebrindal"
-  :alias/of          [:entry/name "Idril"]
+ {:alias/key "Celebrindal → Idril"
+  :alias/name "Celebrindal"
+  :alias/of [:entry/name "Idril"]
   :alias/description "Silverfoot; see _Idril_."}
 
- {:alias/key         "Corollairë → Ezellohar"
-  :alias/name        "Corollairë"
-  :alias/of          [:entry/name "Ezellohar"]
+ {:alias/key "Corollairë → Ezellohar"
+  :alias/name "Corollairë"
+  :alias/of [:entry/name "Ezellohar"]
   :alias/description "The Green Mound of the _Two Trees_ in _Valinor_; also called _Ezellohar_."
-  :alias/page        [26]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [26]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Culúrien → Laurelin"
-  :alias/name        "Culúrien"
-  :alias/of          [:entry/name "Laurelin"]
+ {:alias/key "Culúrien → Laurelin"
+  :alias/name "Culúrien"
+  :alias/of [:entry/name "Laurelin"]
   :alias/description "A name of _Laurelin_."
-  :alias/page        [26]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [26]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Curufinwë → Fëanor"
-  :alias/name        "Curufinwë"
-  :alias/of          [:entry/name "Fëanor"]
+ {:alias/key "Curufinwë → Fëanor"
+  :alias/name "Curufinwë"
+  :alias/of [:entry/name "Fëanor"]
   :alias/description "See _Fëanor_."
-  :alias/page        [53 60]
-  :alias/appears-in  [[:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                    [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
+  :alias/page [53 60]
+  :alias/appears-in [[:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
 
- {:alias/key         "Cúthalion → Beleg"
-  :alias/name        "Cúthalion"
-  :alias/of          [:entry/name "Beleg"]
+ {:alias/key "Cúthalion → Beleg"
+  :alias/name "Cúthalion"
+  :alias/of [:entry/name "Beleg"]
   :alias/description "_Strongbow_; see _Beleg_."}
 
- {:alias/key         "Dagnir Glaurunga → Túrin"
-  :alias/name        "Dagnir Glaurunga"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Dagnir Glaurunga → Túrin"
+  :alias/name "Dagnir Glaurunga"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "_Glaurung_’s Bane; _Túrin_."
-  :alias/page        [139 215]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [139 215]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "The Dark Lord → Melkor"
-  :alias/name        "The Dark Lord"
-  :alias/of          [:entry/name "Melkor"]
+ {:alias/key "The Dark Lord → Melkor"
+  :alias/name "The Dark Lord"
+  :alias/of [:entry/name "Melkor"]
   :alias/description "The term is used of _Morgoth_ and of _Sauron_."
-  :alias/page        [136 195 216]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [136 195 216]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "The Dark Lord → Sauron"
-  :alias/name        "The Dark Lord"
-  :alias/of          [:entry/name "Sauron"]
+ {:alias/key "The Dark Lord → Sauron"
+  :alias/name "The Dark Lord"
+  :alias/of [:entry/name "Sauron"]
   :alias/description "The term is used of _Morgoth_ and of _Sauron_."
-  :alias/page        [277 285 287 290]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [277 285 287 290]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Deldúwath → Dorthonion"
-  :alias/name        "Deldúwath"
-  :alias/of          [:entry/name "Dorthonion"]
+ {:alias/key "Deldúwath → Dorthonion"
+  :alias/name "Deldúwath"
+  :alias/of [:entry/name "Dorthonion"]
   :alias/description "One of the later names of _Dorthonion_ (_Taur-nu-Fuin_), meaning Horror of Night-shadow."
-  :alias/page        [146]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :alias/page [146]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:alias/key         "The Dispossessed → House of Fëanor"
-  :alias/name        "The Dispossessed"
-  :alias/of          [:entry/name "House of Fëanor"]
+ {:alias/key "The Dispossessed → House of Fëanor"
+  :alias/name "The Dispossessed"
+  :alias/of [:entry/name "House of Fëanor"]
   :alias/description "The _House of Fëanor_."
-  :alias/page        [78 101]
-  :alias/appears-in  [[:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Return of the Noldor"]]}
+  :alias/page [78 101]
+  :alias/appears-in [[:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Return of the Noldor"]]}
 
- {:alias/key         "Dor Caranthir → Thargelion"
-  :alias/name        "Dor Caranthir"
-  :alias/of          [:entry/name "Thargelion"]
+ {:alias/key "Dor Caranthir → Thargelion"
+  :alias/name "Dor Caranthir"
+  :alias/of [:entry/name "Thargelion"]
   :alias/description "Land of _Caranthir_; see _Thargelion_."
-  :alias/page        [115 137 144]
-  :alias/appears-in  [[:chapter/name "Of Beleriand and its Realms"]
-                    [:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :alias/page [115 137 144]
+  :alias/appears-in [[:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:alias/key         "Lady of Dor-lómin → Morwen"
-  :alias/name        "Lady of Dor-lómin"
-  :alias/of          [:entry/name "Morwen"]
+ {:alias/key "Lady of Dor-lómin → Morwen"
+  :alias/name "Lady of Dor-lómin"
+  :alias/of [:entry/name "Morwen"]
   :alias/description "_Morwen_."
-  :alias/page        [188]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [188]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Dor-nu-Fauglith → Ard-galen"
-  :alias/name        "Dor-nu-Fauglith"
-  :alias/of          [:entry/name "Ard-galen"]
+ {:alias/key "Dor-nu-Fauglith → Ard-galen"
+  :alias/name "Dor-nu-Fauglith"
+  :alias/of [:entry/name "Ard-galen"]
   :alias/description "Land under Choking Ash; see _Anfauglith_."
-  :alias/page        [144 172]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of Beren and Lúthien"]]}
+  :alias/page [144 172]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]]}
 
- {:alias/key         "Dúnedain → Númenóreans"
-  :alias/name        "Dúnedain"
-  :alias/of          [:entry/name "Númenóreans"]
+ {:alias/key "Dúnedain → Númenóreans"
+  :alias/name "Dúnedain"
+  :alias/of [:entry/name "Númenóreans"]
   :alias/description "The _Edain_ of the West; see _Númenóreans_."}
 
- {:alias/key         "Dwarrowdelf → Khazad-dûm"
-  :alias/name        "Dwarrowdelf"
-  :alias/of          [:entry/name "Khazad-dûm"]
+ {:alias/key "Dwarrowdelf → Khazad-dûm"
+  :alias/name "Dwarrowdelf"
+  :alias/of [:entry/name "Khazad-dûm"]
   :alias/description "Delving of the _Dwarves_; translation of _Khazad-dûm_ (_Hadhodrond_)."
-  :alias/page        [82]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [82]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Eglador → Doriath"
-  :alias/name        "Eglador"
-  :alias/of          [:entry/name "Doriath"]
+ {:alias/key "Eglador → Doriath"
+  :alias/name "Eglador"
+  :alias/of [:entry/name "Doriath"]
   :alias/description "The former name of _Doriath_, before it was encompassed by the Girdle of _Melian_; probably connected with the name _Eglath_."
-  :alias/page        [87]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [87]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Elbereth → Varda"
-  :alias/name        "Elbereth"
-  :alias/of          [:entry/name "Varda"]
+ {:alias/key "Elbereth → Varda"
+  :alias/name "Elbereth"
+  :alias/of [:entry/name "Varda"]
   :alias/description "The usual name of _Varda_ in _Sindarin_, Star-Queen; cf. _Elentári_."
-  :alias/page        [14 28]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [14 28]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Eldalië → Eldar"
-  :alias/name        "Eldalië"
-  :alias/of          [:entry/name "Eldar"]
+ {:alias/key "Eldalië → Eldar"
+  :alias/name "Eldalië"
+  :alias/of [:entry/name "Eldar"]
   :alias/description "The Elven-folk; used as equivalent to _Eldar_."
-  :alias/page        [10 42 47 56 117 156 173 176 177 181 192 243]
-  :alias/appears-in  [[:chapter/name "Ainulindalë"]
-                    [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                    [:chapter/name "Of the Noldor in Beleriand"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [10 42 47 56 117 156 173 176 177 181 192 243]
+  :alias/appears-in [[:chapter/name "Ainulindalë"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Elder Days → First Age"
-  :alias/name        "Elder Days"
-  :alias/of          [:entry/name "First Age"]
+ {:alias/key "Elder Days → First Age"
+  :alias/name "Elder Days"
+  :alias/of [:entry/name "First Age"]
   :alias/description "The _First Age_; also called the Eldest Days."
-  :alias/page        [18 26 93 104 198 200 220 223 231 282 291]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of Men"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [18 26 93 104 198 200 220 223 231 282 291]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of Men"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Elder King → Manwë"
-  :alias/name        "Elder King"
-  :alias/of          [:entry/name "Manwë"]
+ {:alias/key "Elder King → Manwë"
+  :alias/name "Elder King"
+  :alias/of [:entry/name "Manwë"]
   :alias/description "_Manwë_."
-  :alias/page        [239 241]
-  :alias/appears-in  [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [239 241]
+  :alias/appears-in [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Elendë → Eldamar"
-  :alias/name        "Elendë"
-  :alias/of          [:entry/name "Eldamar"]
+ {:alias/key "Elendë → Eldamar"
+  :alias/name "Elendë"
+  :alias/of [:entry/name "Eldamar"]
   :alias/description "A name of _Eldamar_."
-  :alias/page        [51 75 101]
-  :alias/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Return of the Noldor"]]}
+  :alias/page [51 75 101]
+  :alias/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Return of the Noldor"]]}
 
- {:alias/key         "Elenna → Númenor"
-  :alias/name        "Elenna"
-  :alias/of          [:entry/name "Númenor"]
+ {:alias/key "Elenna → Númenor"
+  :alias/name "Elenna"
+  :alias/of [:entry/name "Númenor"]
   :alias/description "A (_Quenya_) name of _Númenor_, Starwards, from the guidance of the _Edain_ by _Eärendil_ on their voyage to _Númenor_ at the beginning of the Second Age."
-  :alias/page        [249 266 268]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [249 266 268]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Elentári → Varda"
-  :alias/name        "Elentári"
-  :alias/of          [:entry/name "Varda"]
+ {:alias/key "Elentári → Varda"
+  :alias/name "Elentári"
+  :alias/of [:entry/name "Varda"]
   :alias/description "Star-Queen; a name of _Varda_ as maker of the Stars. She is called thus in _Galadriel_’s lament in _Lórien_, The Fellowship of the Ring II 8. Cf. _Elbereth_, _Tintallë_."
-  :alias/page        [38]
-  :alias/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
+  :alias/page [38]
+  :alias/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
 
- {:alias/key         "Elerrína → Taniquetil"
-  :alias/name        "Elerrína"
-  :alias/of          [:entry/name "Taniquetil"]
+ {:alias/key "Elerrína → Taniquetil"
+  :alias/name "Elerrína"
+  :alias/of [:entry/name "Taniquetil"]
   :alias/description "Crowned with Stars; a name of _Taniquetil_."
-  :alias/page        [25]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [25]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Elwë → Thingol"
-  :alias/name        "Elwë"
-  :alias/of          [:entry/name "Thingol"]
+ {:alias/key "Elwë → Thingol"
+  :alias/name "Elwë"
+  :alias/of [:entry/name "Thingol"]
   :alias/description "Surnamed _Singollo_ _Greymantle_; leader with his brother _Olwë_ of the hosts of the _Teleri_ on the westward journey from _Cuiviénen_, until he was lost in _Nan Elmoth_; afterwards Lord of the _Sindar_, ruling in _Doriath_ with _Melian_; received the _Silmaril_ from _Beren_; slain in _Menegroth_ by the _Dwarves_. Called (_Elu_) _Thingol_ in _Sindarin_. See _Dark Elves_, _Thingol_."
-  :alias/page        [41 42 44 45 46 48 49 81 222 223]
-  :alias/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [41 42 44 45 46 48 49 81 222 223]
+  :alias/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Elu → Thingol"
-  :alias/name        "Elu"
-  :alias/of          [:entry/name "Thingol"]
+ {:alias/key "Elu → Thingol"
+  :alias/name "Elu"
+  :alias/of [:entry/name "Thingol"]
   :alias/description "_Sindarin_ form of _Elwë_."
-  :alias/page        [46 81 98 222]
-  :alias/appears-in  [[:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [46 81 98 222]
+  :alias/appears-in [[:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Eluchíl → Dior"
-  :alias/name        "Eluchíl"
-  :alias/of          [:entry/name "Dior"]
+ {:alias/key "Eluchíl → Dior"
+  :alias/name "Eluchíl"
+  :alias/of [:entry/name "Dior"]
   :alias/description "Heir of _Elu_ (_Thingol_); name of _Dior_, son of _Beren_ and _Lúthien_. See _Dior_."}
 
- {:alias/key         "Endor → Middle-earth"
-  :alias/name        "Endor"
-  :alias/of          [:entry/name "Middle-earth"]
+ {:alias/key "Endor → Middle-earth"
+  :alias/name "Endor"
+  :alias/of [:entry/name "Middle-earth"]
   :alias/description "Middle Land; _Middle-earth_."
-  :alias/page        [79]
-  :alias/appears-in  [[:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [79]
+  :alias/appears-in [[:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Engwar → Men"
-  :alias/name        "Engwar"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "Engwar → Men"
+  :alias/name "Engwar"
+  :alias/of [:entry/name "Men"]
   :alias/description "The Sickly; one of the Elvish names for _Men_."
-  :alias/page        [93]
-  :alias/appears-in  [[:chapter/name "Of Men"]]}
+  :alias/page [93]
+  :alias/appears-in [[:chapter/name "Of Men"]]}
 
- {:alias/key         "Erchamion → Beren"
-  :alias/name        "Erchamion"
-  :alias/of          [:entry/name "Beren"]
+ {:alias/key "Erchamion → Beren"
+  :alias/name "Erchamion"
+  :alias/of [:entry/name "Beren"]
   :alias/description "One-handed; the name of _Beren_ after his escape from _Angband_."
-  :alias/page        [172 175 188 225]
-  :alias/appears-in  [[:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [172 175 188 225]
+  :alias/appears-in [[:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Ered Lindon → Ered Luin"
-  :alias/name        "Ered Lindon"
-  :alias/of          [:entry/name "Ered Luin"]
+ {:alias/key "Ered Lindon → Ered Luin"
+  :alias/name "Ered Lindon"
+  :alias/of [:entry/name "Ered Luin"]
   :alias/description "The Mountains of _Lindon_; another name for _Ered Luin_, the _Blue Mountains_."
-  :alias/page        [114 115 125 131 137 185 221 223 224]
-  :alias/appears-in  [[:chapter/name "Of Beleriand and its Realms"]
-                    [:chapter/name "Of Maeglin"]
-                    [:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [114 115 125 131 137 185 221 223 224]
+  :alias/appears-in [[:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Ereinion → Gil-galad"
-  :alias/name        "Ereinion"
-  :alias/of          [:entry/name "Gil-galad"]
+ {:alias/key "Ereinion → Gil-galad"
+  :alias/name "Ereinion"
+  :alias/of [:entry/name "Gil-galad"]
   :alias/description "Scion of Kings; the son of _Fingon_, known always by his surname _Gil-galad_."
-  :alias/page        [146 186 233]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
+  :alias/page [146 186 233]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
- {:alias/key         "Eldarin → Quenya"
-  :alias/name        "Eldarin"
-  :alias/of          [:entry/name "Quenya"]
+ {:alias/key "Eldarin → Quenya"
+  :alias/name "Eldarin"
+  :alias/of [:entry/name "Quenya"]
   :alias/description "Of the _Eldar_; used in reference to the language(s) of the _Eldar_. The occurrences of the term in fact refer to _Quenya_, also called _High Eldarin_ and _High-elven_; see _Quenya_."}
 
- {:alias/key         "Elf-friends → Atani"
-  :alias/name        "Elf-friends"
-  :alias/of          [:entry/name "Atani"]
+ {:alias/key "Elf-friends → Atani"
+  :alias/name "Elf-friends"
+  :alias/of [:entry/name "Atani"]
   :alias/description "The _Men_ of the Three Houses of _Bëor_, _Haleth_, and _Hador_, the _Edain_. In the _Akallabêth_ and in Of the _Rings of Power_ used of those _Númenóreans_ who were not estranged from the _Eldar_; see _Elendili_. In one passage the reference is no doubt to the _Men_ of _Gondor_ and the _Dúnedain_ of the North."
-  :alias/page        [133 134 135 136 180 189 241 289]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [133 134 135 136 180 189 241 289]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Eru → Eru Ilúvatar"
-  :alias/name        "Eru"
-  :alias/of          [:entry/name "Eru Ilúvatar"]
+ {:alias/key "Eru → Eru Ilúvatar"
+  :alias/name "Eru"
+  :alias/of [:entry/name "Eru Ilúvatar"]
   :alias/description "The One; He that is Alone: _Ilúvatar_; also in _Children of Eru_."
-  :alias/page        [3 13 14 15 17 32 33 34 35 65 75 78 80 88 249 253 254 257 259 268]
-  :alias/appears-in  [[:chapter/name "Ainulindalë"]
-                    [:chapter/name "Valaquenta"]
-                    [:chapter/name "Of Aulë and Yavanna"]
-                    [:chapter/name "Of the Darkening of Valinor"]
-                    [:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                    [:chapter/name "Akallabêth"]]}
+  :alias/page [3 13 14 15 17 32 33 34 35 65 75 78 80 88 249 253 254 257 259 268]
+  :alias/appears-in [[:chapter/name "Ainulindalë"]
+                     [:chapter/name "Valaquenta"]
+                     [:chapter/name "Of Aulë and Yavanna"]
+                     [:chapter/name "Of the Darkening of Valinor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Faelivrin → Finduilas"
-  :alias/name        "Faelivrin"
-  :alias/of          [:entry/name "Finduilas"]
+ {:alias/key "Faelivrin → Finduilas"
+  :alias/name "Faelivrin"
+  :alias/of [:entry/name "Finduilas"]
   :alias/description "Name given to _Finduilas_ by _Gwindor_."
-  :alias/page        [199]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [199]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Felagund → Finrod"
-  :alias/name        "Felagund"
-  :alias/of          [:entry/name "Finrod"]
+ {:alias/key "Felagund → Finrod"
+  :alias/name "Felagund"
+  :alias/of [:entry/name "Finrod"]
   :alias/description "The name by which King _Finrod_ was known after the establishment of _Nargothrond_; it was Dwarvish in origin (felak-gundu cave-hewer, but translated in the text as Lord of Caves). For references see _Finrod_."}
 
- {:alias/key         "Firimar → Men"
-  :alias/name        "Firimar"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "Firimar → Men"
+  :alias/name "Firimar"
+  :alias/of [:entry/name "Men"]
   :alias/description "Mortals; one of the Elvish names for _Men_."
-  :alias/page        [93]
-  :alias/appears-in  [[:chapter/name "Of Men"]]}
+  :alias/page [93]
+  :alias/appears-in [[:chapter/name "Of Men"]]}
 
- {:alias/key         "The Firstborn → Elves"
-  :alias/name        "The Firstborn"
-  :alias/of          [:entry/name "Elves"]
+ {:alias/key "The Firstborn → Elves"
+  :alias/name "The Firstborn"
+  :alias/of [:entry/name "Elves"]
   :alias/description "The Elder _Children of Ilúvatar_, the _Elves_."
-  :alias/page        [6 8 10 27 29 32 34 37 239 243 249 251 252 274 275 286 292]
-  :alias/appears-in  [[:chapter/name "Ainulindalë"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of Aulë and Yavanna"]
-                    [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
-                    [:chapter/name "Akallabêth"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [6 8 10 27 29 32 34 37 239 243 249 251 252 274 275 286 292]
+  :alias/appears-in [[:chapter/name "Ainulindalë"]
+                     [:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of Aulë and Yavanna"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
+                     [:chapter/name "Akallabêth"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "The Followers → Men"
-  :alias/name        "The Followers"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "The Followers → Men"
+  :alias/name "The Followers"
+  :alias/of [:entry/name "Men"]
   :alias/description "The Younger _Children of Ilúvatar_, _Men_; translation of _Hildor_."
-  :alias/page        [6 93]
-  :alias/appears-in  [[:chapter/name "Ainulindalë"]
-                    [:chapter/name "Of Men"]]}
+  :alias/page [6 93]
+  :alias/appears-in [[:chapter/name "Ainulindalë"]
+                     [:chapter/name "Of Men"]]}
 
- {:alias/key         "Gabilgathol → Belegost"
-  :alias/name        "Gabilgathol"
-  :alias/of          [:entry/name "Belegost"]
+ {:alias/key "Gabilgathol → Belegost"
+  :alias/name "Gabilgathol"
+  :alias/of [:entry/name "Belegost"]
   :alias/description "See _Belegost_."
-  :alias/page        [82]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [82]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Gandalf → Mithrandir"
-  :alias/name        "Gandalf"
-  :alias/of          [:entry/name "Mithrandir"]
+ {:alias/key "Gandalf → Mithrandir"
+  :alias/name "Gandalf"
+  :alias/of [:entry/name "Mithrandir"]
   :alias/description "The name among _Men_ of _Mithrandir_, one of the _Istari_ (_Wizards_); see _Olórin_."
-  :alias/page        [287]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [287]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Gil-Estel → Eärendil"
-  :alias/name        "Gil-Estel"
-  :alias/of          [:entry/name "Eärendil"]
+ {:alias/key "Gil-Estel → Eärendil"
+  :alias/name "Gil-Estel"
+  :alias/of [:entry/name "Eärendil"]
   :alias/description "Star of Hope; _Sindarin_ name for _Eärendil_ bearing the _Silmaril_ in his ship _Vingilot_."
-  :alias/page        [239]
-  :alias/appears-in  [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [239]
+  :alias/appears-in [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Golodhrim → Noldor"
-  :alias/name        "Golodhrim"
-  :alias/of          [:entry/name "Noldor"]
+ {:alias/key "Golodhrim → Noldor"
+  :alias/name "Golodhrim"
+  :alias/of [:entry/name "Noldor"]
   :alias/description "The _Noldor_. Golodh was the _Sindarin_ form of _Quenya_ Noldo, and -rim a collective plural ending; cf. _Annon-in-Gelydh_, the Gate of the _Noldor_."
-  :alias/page        [125]
-  :alias/appears-in  [[:chapter/name "Of Maeglin"]]}
+  :alias/page [125]
+  :alias/appears-in [[:chapter/name "Of Maeglin"]]}
 
- {:alias/key         "City of Gondor → Minas Anor"
-  :alias/name        "City of Gondor"
-  :alias/of          [:entry/name "Minas Anor"]
+ {:alias/key "City of Gondor → Minas Anor"
+  :alias/name "City of Gondor"
+  :alias/of [:entry/name "Minas Anor"]
   :alias/description "_Minas Tirith_."
-  :alias/page        [291]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [291]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Green-elves → Laiquendi"
-  :alias/name        "Green-elves"
-  :alias/of          [:entry/name "Laiquendi"]
+ {:alias/key "Green-elves → Laiquendi"
+  :alias/name "Green-elves"
+  :alias/of [:entry/name "Laiquendi"]
   :alias/description "Translation of _Laiquendi_; the Nandorin _Elves_ of _Ossiriand_."
-  :alias/page        [84 85 86 103 114 115 131 133 134 144 185 224 225]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Beleriand and its Realms"]
-                    [:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [84 85 86 103 114 115 131 133 134 144 185 224 225]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Gonnhirrim → Dwarves"
-  :alias/name        "Gonnhirrim"
-  :alias/of          [:entry/name "Dwarves"]
+ {:alias/key "Gonnhirrim → Dwarves"
+  :alias/name "Gonnhirrim"
+  :alias/of [:entry/name "Dwarves"]
   :alias/description "Masters of Stone; a _Sindarin_ name for the _Dwarves_."
-  :alias/page        [81]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [81]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Gorthaur → Sauron"
-  :alias/name        "Gorthaur"
-  :alias/of          [:entry/name "Sauron"]
+ {:alias/key "Gorthaur → Sauron"
+  :alias/name "Gorthaur"
+  :alias/of [:entry/name "Sauron"]
   :alias/description "The name of _Sauron_ in _Sindarin_."
-  :alias/page        [19 147 273]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [19 147 273]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Gorthol → Túrin"
-  :alias/name        "Gorthol"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Gorthol → Túrin"
+  :alias/name "Gorthol"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Dread Helm; the name that _Túrin_ took as one of the Two Captains in the land of _Dor-Cúarthol_."
-  :alias/page        [196]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [196]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Great Lands → Middle-earth"
-  :alias/name        "Great Lands"
-  :alias/of          [:entry/name "Middle-earth"]
+ {:alias/key "Great Lands → Middle-earth"
+  :alias/name "Great Lands"
+  :alias/of [:entry/name "Middle-earth"]
   :alias/description "_Middle-earth_."
-  :alias/page        [251]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [251]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Guarded Realm → Valinor"
-  :alias/name        "Guarded Realm"
-  :alias/of          [:entry/name "Valinor"]
+ {:alias/key "Guarded Realm → Valinor"
+  :alias/name "Guarded Realm"
+  :alias/of [:entry/name "Valinor"]
   :alias/description "See _Valinor_."
-  :alias/page        [64 77]
-  :alias/appears-in  [[:chapter/name "Of the Darkening of Valinor"]
-                    [:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [64 77]
+  :alias/appears-in [[:chapter/name "Of the Darkening of Valinor"]
+                     [:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Gurthang → Anglachel"
-  :alias/name        "Gurthang"
-  :alias/of          [:entry/name "Anglachel"]
+ {:alias/key "Gurthang → Anglachel"
+  :alias/name "Gurthang"
+  :alias/of [:entry/name "Anglachel"]
   :alias/description "Iron of Death; name of _Beleg_’s sword _Anglachel_ after it was reforged for _Túrin_ in _Nargothrond_, and from which he was named _Mormegil_."
-  :alias/page        [200 203 206 211 212 213 215]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [200 203 206 211 212 213 215]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Hadhodrond → Khazad-dûm"
-  :alias/name        "Hadhodrond"
-  :alias/of          [:entry/name "Khazad-dûm"]
+ {:alias/key "Hadhodrond → Khazad-dûm"
+  :alias/name "Hadhodrond"
+  :alias/of [:entry/name "Khazad-dûm"]
   :alias/description "The _Sindarin_ name of _Khazad-dûm_ (_Moria_)."
-  :alias/page        [82 274]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [82 274]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Halflings → Periannath"
-  :alias/name        "Halflings"
-  :alias/of          [:entry/name "Periannath"]
+ {:alias/key "Halflings → Periannath"
+  :alias/name "Halflings"
+  :alias/of [:entry/name "Periannath"]
   :alias/description "Translation of _Periannath_ (_Hobbits_)."
-  :alias/page        [290 291]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [290 291]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Halls of Awaiting → Halls of Mandos"
-  :alias/name        "Halls of Awaiting"
-  :alias/of          [:entry/name "Halls of Mandos"]
+ {:alias/key "Halls of Awaiting → Halls of Mandos"
+  :alias/name "Halls of Awaiting"
+  :alias/of [:entry/name "Halls of Mandos"]
   :alias/description "The _Halls of Mandos_."
-  :alias/page        [57]
-  :alias/appears-in  [[:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
+  :alias/page [57]
+  :alias/appears-in [[:chapter/name "Of the Silmarils and the Unrest of the Noldor"]]}
 
- {:alias/key         "Haudh-en-Nirnaeth → Haudh-en-Ndengin"
-  :alias/name        "Haudh-en-Nirnaeth"
-  :alias/of          [:entry/name "Haudh-en-Ndengin"]
+ {:alias/key "Haudh-en-Nirnaeth → Haudh-en-Ndengin"
+  :alias/name "Haudh-en-Nirnaeth"
+  :alias/of [:entry/name "Haudh-en-Ndengin"]
   :alias/description "The Mound of Tears; another name of _Haudh-en-Ndengin_."
-  :alias/page        [187]
-  :alias/appears-in  [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
+  :alias/page [187]
+  :alias/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
 
- {:alias/key         "The Havens → Mithlond"
-  :alias/name        "The Havens"
-  :alias/of          [:entry/name "Mithlond"]
+ {:alias/key "The Havens → Mithlond"
+  :alias/name "The Havens"
+  :alias/of [:entry/name "Mithlond"]
   :alias/description "The _Grey Havens_ (_Mithlond_) in the Gulf of _Lhûn_."
-  :alias/page        [277 286 287 292]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [277 286 287 292]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "The Haven → Alqualondë"
-  :alias/name        "The Haven"
-  :alias/of          [:entry/name "Alqualondë"]
+ {:alias/key "The Haven → Alqualondë"
+  :alias/name "The Haven"
+  :alias/of [:entry/name "Alqualondë"]
   :alias/description "_Alqualondë_, the Haven of the Swans or _Swanhaven_, is also called simply The Haven."
-  :alias/page        [51 77 79]
-  :alias/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [51 77 79]
+  :alias/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Herunúmen → Adûnakhôr"
-  :alias/name        "Herunúmen"
-  :alias/of          [:entry/name "Adûnakhôr"]
+ {:alias/key "Herunúmen → Adûnakhôr"
+  :alias/name "Herunúmen"
+  :alias/of [:entry/name "Adûnakhôr"]
   :alias/description "Lord of the West; _Quenya_ name of Ar-Adûnakhôr."
-  :alias/page        [255]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [255]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Hidden Kingdom → Doriath"
-  :alias/name        "Hidden Kingdom"
-  :alias/of          [:entry/name "Doriath"]
+ {:alias/key "Hidden Kingdom → Doriath"
+  :alias/name "Hidden Kingdom"
+  :alias/of [:entry/name "Doriath"]
   :alias/description "Name given both to _Doriath_ and to _Gondolin_."
-  :alias/page        [105 154 156 214]
-  :alias/appears-in  [[:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [105 154 156 214]
+  :alias/appears-in [[:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Hidden Kingdom → Gondolin"
-  :alias/name        "Hidden Kingdom"
-  :alias/of          [:entry/name "Gondolin"]
+ {:alias/key "Hidden Kingdom → Gondolin"
+  :alias/name "Hidden Kingdom"
+  :alias/of [:entry/name "Gondolin"]
   :alias/description "Name given both to _Doriath_ and to _Gondolin_."
-  :alias/page        [122 228 230]
-  :alias/appears-in  [[:chapter/name "Of Maeglin"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
+  :alias/page [122 228 230]
+  :alias/appears-in [[:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
- {:alias/key         "High Elves → Eldar"
-  :alias/name        "High Elves"
-  :alias/of          [:entry/name "Eldar"]
+ {:alias/key "High Elves → Eldar"
+  :alias/name "High Elves"
+  :alias/of [:entry/name "Eldar"]
   :alias/description "See _Eldar_."
-  :alias/page        [285]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [285]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Hildor → Men"
-  :alias/name        "Hildor"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "Hildor → Men"
+  :alias/name "Hildor"
+  :alias/of [:entry/name "Men"]
   :alias/description "_The Followers_; The _Aftercomers_, Elvish name for _Men_, as the Younger _Children of Ilúvatar_."
-  :alias/page        [89 93]
-  :alias/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                    [:chapter/name "Of Men"]]}
+  :alias/page [89 93]
+  :alias/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Of Men"]]}
 
- {:alias/key         "Hisilómë → Hithlum"
-  :alias/name        "Hisilómë"
-  :alias/of          [:entry/name "Hithlum"]
+ {:alias/key "Hisilómë → Hithlum"
+  :alias/name "Hisilómë"
+  :alias/of [:entry/name "Hithlum"]
   :alias/description "Land of Mist; _Quenya_ name of _Hithlum_."
-  :alias/page        [109]
-  :alias/appears-in  [[:chapter/name "Of Beleriand and its Realms"]]}
+  :alias/page [109]
+  :alias/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
- {:alias/key         "Hither Lands → Middle-earth"
-  :alias/name        "Hither Lands"
-  :alias/of          [:entry/name "Middle-earth"]
+ {:alias/key "Hither Lands → Middle-earth"
+  :alias/name "Hither Lands"
+  :alias/of [:entry/name "Middle-earth"]
   :alias/description "_Middle-earth_ (also called the _Outer Lands_)."
-  :alias/page        [45 47 48 229 235 240 243 250 286]
-  :alias/appears-in  [[:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
-                    [:chapter/name "Akallabêth"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [45 47 48 229 235 240 243 250 286]
+  :alias/appears-in [[:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
+                     [:chapter/name "Akallabêth"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Hollin → Eregion"
-  :alias/name        "Hollin"
-  :alias/of          [:entry/name "Eregion"]
+ {:alias/key "Hollin → Eregion"
+  :alias/name "Hollin"
+  :alias/of [:entry/name "Eregion"]
   :alias/description "See _Eregion_."
-  :alias/page        [274]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [274]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Hollowbold → Nogrod"
-  :alias/name        "Hollowbold"
-  :alias/of          [:entry/name "Nogrod"]
+ {:alias/key "Hollowbold → Nogrod"
+  :alias/name "Hollowbold"
+  :alias/of [:entry/name "Nogrod"]
   :alias/description "Translation of _Nogrod_: hollow dwelling (early English hol hollow, bold, noun related to the verb build)."
-  :alias/page        [82]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [82]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Ilúvatar → Eru Ilúvatar"
-  :alias/name        "Ilúvatar"
-  :alias/of          [:entry/name "Eru Ilúvatar"]
+ {:alias/key "Ilúvatar → Eru Ilúvatar"
+  :alias/name "Ilúvatar"
+  :alias/of [:entry/name "Eru Ilúvatar"]
   :alias/description "Father of All; _Eru_."
-  :alias/page        [3 4 5 6 7 8 9 10 13 14 16 17 18 19 25 27 28 29 30 31 32 33 34 37 38 39 40 46 49 55 56 57 58 65 68 73 80 88 89 93 95 139 155 156 176 177 200 222 223 239 242 248 249 250 252 253 260 266 267]
-  :alias/appears-in  [[:chapter/name "Ainulindalë"]
-                    [:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of Aulë and Yavanna"]
-                    [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                    [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
-                    [:chapter/name "Of the Darkening of Valinor"]
-                    [:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                    [:chapter/name "Of Men"]
-                    [:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
-                    [:chapter/name "Akallabêth"]]}
+  :alias/page [3 4 5 6 7 8 9 10 13 14 16 17 18 19 25 27 28 29 30 31 32 33 34 37 38 39 40 46 49 55 56 57 58 65 68 73 80 88 89 93 95 139 155 156 176 177 200 222 223 239 242 248 249 250 252 253 260 266 267]
+  :alias/appears-in [[:chapter/name "Ainulindalë"]
+                     [:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of Aulë and Yavanna"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
+                     [:chapter/name "Of the Darkening of Valinor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Of Men"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
+                     [:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Inziladûn → Tar-Palantir"
-  :alias/name        "Inziladûn"
-  :alias/of          [:entry/name "Tar-Palantir"]
+ {:alias/key "Inziladûn → Tar-Palantir"
+  :alias/name "Inziladûn"
+  :alias/of [:entry/name "Tar-Palantir"]
   :alias/description "Elder son of _Ar-Gimilzôr_ and _Inzilbêth_; afterwards named _Tar-Palantir_."
-  :alias/page        [257]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [257]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Isil → Moon"
-  :alias/name        "Isil"
-  :alias/of          [:entry/name "Moon"]
+ {:alias/key "Isil → Moon"
+  :alias/name "Isil"
+  :alias/of [:entry/name "Moon"]
   :alias/description "_Quenya_ name of the _Moon_."
-  :alias/page        [89 90]
-  :alias/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
+  :alias/page [89 90]
+  :alias/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
 
- {:alias/key         "Heir of Isildur → Aragorn"
-  :alias/name        "Heir of Isildur"
-  :alias/of          [:entry/name "Aragorn"]
+ {:alias/key "Heir of Isildur → Aragorn"
+  :alias/name "Heir of Isildur"
+  :alias/of [:entry/name "Aragorn"]
   :alias/description "_Aragorn_."
-  :alias/page        [291 292]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [291 292]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Kementári → Yavanna"
-  :alias/name        "Kementári"
-  :alias/of          [:entry/name "Yavanna"]
+ {:alias/key "Kementári → Yavanna"
+  :alias/name "Kementári"
+  :alias/of [:entry/name "Yavanna"]
   :alias/description "Queen of the Earth; a title of _Yavanna_."
-  :alias/page        [16 26 27 34]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of Aulë and Yavanna"]]}
+  :alias/page [16 26 27 34]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of Aulë and Yavanna"]]}
 
- {:alias/key         "Khazâd → Dwarves"
-  :alias/name        "Khazâd"
-  :alias/of          [:entry/name "Dwarves"]
+ {:alias/key "Khazâd → Dwarves"
+  :alias/name "Khazâd"
+  :alias/of [:entry/name "Dwarves"]
   :alias/description "The name of the _Dwarves_ in their own language (Khuzdul)."
-  :alias/page        [81]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [81]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Land of the Star → Númenor"
-  :alias/name        "Land of the Star"
-  :alias/of          [:entry/name "Númenor"]
+ {:alias/key "Land of the Star → Númenor"
+  :alias/name "Land of the Star"
+  :alias/of [:entry/name "Númenor"]
   :alias/description "_Númenor_."
-  :alias/page        [262 263]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [262 263]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Loeg Ningloron → Gladden Fields"
-  :alias/name        "Loeg Ningloron"
-  :alias/of          [:entry/name "Gladden Fields"]
+ {:alias/key "Loeg Ningloron → Gladden Fields"
+  :alias/name "Loeg Ningloron"
+  :alias/of [:entry/name "Gladden Fields"]
   :alias/description "Pools of the golden water-flowers; see _Gladden Fields_."}
 
- {:alias/key         "Lómion → Maeglin"
-  :alias/name        "Lómion"
-  :alias/of          [:entry/name "Maeglin"]
+ {:alias/key "Lómion → Maeglin"
+  :alias/name "Lómion"
+  :alias/of [:entry/name "Maeglin"]
   :alias/description "Son of Twilight; the _Quenya_ name that _Aredhel_ gave to _Maeglin_."
-  :alias/page        [125]
-  :alias/appears-in  [[:chapter/name "Of Maeglin"]]}
+  :alias/page [125]
+  :alias/appears-in [[:chapter/name "Of Maeglin"]]}
 
- {:alias/key         "Lórindol → Hador"
-  :alias/name        "Lórindol"
-  :alias/of          [:entry/name "Hador"]
+ {:alias/key "Lórindol → Hador"
+  :alias/name "Lórindol"
+  :alias/of [:entry/name "Hador"]
   :alias/description "Goldenhead; see _Hador_."}
 
- {:alias/key         "Mahal → Aulë"
-  :alias/name        "Mahal"
-  :alias/of          [:entry/name "Aulë"]
+ {:alias/key "Mahal → Aulë"
+  :alias/name "Mahal"
+  :alias/of [:entry/name "Aulë"]
   :alias/description "The name given to _Aulë_ by the _Dwarves_."
-  :alias/page        [32]
-  :alias/appears-in  [[:chapter/name "Of Aulë and Yavanna"]]}
+  :alias/page [32]
+  :alias/appears-in [[:chapter/name "Of Aulë and Yavanna"]]}
 
- {:alias/key         "Malinalda → Laurelin"
-  :alias/name        "Malinalda"
-  :alias/of          [:entry/name "Laurelin"]
+ {:alias/key "Malinalda → Laurelin"
+  :alias/name "Malinalda"
+  :alias/of [:entry/name "Laurelin"]
   :alias/description "Tree of Gold; a name of _Laurelin_."
-  :alias/page        [26]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [26]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Mar-nu-Falmar → Númenor"
-  :alias/name        "Mar-nu-Falmar"
-  :alias/of          [:entry/name "Númenor"]
+ {:alias/key "Mar-nu-Falmar → Númenor"
+  :alias/name "Mar-nu-Falmar"
+  :alias/of [:entry/name "Númenor"]
   :alias/description "The Land under the Waves; name of _Númenor_ after the Downfall."
-  :alias/page        [268]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [268]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Mickleburg → Belegost"
-  :alias/name        "Mickleburg"
-  :alias/of          [:entry/name "Belegost"]
+ {:alias/key "Mickleburg → Belegost"
+  :alias/name "Mickleburg"
+  :alias/of [:entry/name "Belegost"]
   :alias/description "Translation of _Belegost_: great fortress."
-  :alias/page        [82]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [82]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Minas Tirith → Minas Anor"
-  :alias/name        "Minas Tirith"
-  :alias/of          [:entry/name "Minas Anor"]
+ {:alias/key "Minas Tirith → Minas Anor"
+  :alias/name "Minas Tirith"
+  :alias/of [:entry/name "Minas Anor"]
   :alias/description "Later name of _Minas Anor_. Called the _City of Gondor_."
-  :alias/page        [285]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [285]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Minas Morgul → Minas Ithil"
-  :alias/name        "Minas Morgul"
-  :alias/of          [:entry/name "Minas Ithil"]
+ {:alias/key "Minas Morgul → Minas Ithil"
+  :alias/name "Minas Morgul"
+  :alias/of [:entry/name "Minas Ithil"]
   :alias/description "Tower of Sorcery (also simply _Morgul_), name of _Minas Ithil_ after its capture by the _Ringwraiths_."
-  :alias/page        [284 285]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [284 285]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Morgoth → Melkor"
-  :alias/name        "Morgoth"
-  :alias/of          [:entry/name "Melkor"]
+ {:alias/key "Morgoth → Melkor"
+  :alias/name "Morgoth"
+  :alias/of [:entry/name "Melkor"]
   :alias/description "The Black Enemy; name of _Melkor_, first given to him by _Fëanor_ after the rape of the _Silmarils_. See _Melkor_."
-  :alias/page        [19 20 56 69]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                    [:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [19 20 56 69]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Moria → Khazad-dûm"
-  :alias/name        "Moria"
-  :alias/of          [:entry/name "Khazad-dûm"]
+ {:alias/key "Moria → Khazad-dûm"
+  :alias/name "Moria"
+  :alias/of [:entry/name "Khazad-dûm"]
   :alias/description "The Black Chasm; later name for _Khazad-dûm_ (_Hadhodrond_)."
-  :alias/page        [82 274 276 281]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [82 274 276 281]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Moriquendi → Dark Elves"
-  :alias/name        "Moriquendi"
-  :alias/of          [:entry/name "Dark Elves"]
+ {:alias/key "Moriquendi → Dark Elves"
+  :alias/name "Moriquendi"
+  :alias/of [:entry/name "Dark Elves"]
   :alias/description "_Elves_ of the Darkness; see _Dark Elves_."
-  :alias/page        [42 46 81 98]
-  :alias/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Return of the Noldor"]]}
+  :alias/page [42 46 81 98]
+  :alias/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Return of the Noldor"]]}
 
- {:alias/key         "Mormegil → Túrin"
-  :alias/name        "Mormegil"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Mormegil → Túrin"
+  :alias/name "Mormegil"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "The _Black Sword_; name given to _Túrin_ as captain of the host of _Nargothrond_; see _Gurthang_."
-  :alias/page        [200 201 205 206 207 210 212 214]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [200 201 205 206 207 210 212 214]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Námo → Mandos"
-  :alias/name        "Námo"
-  :alias/of          [:entry/name "Mandos"]
+ {:alias/key "Námo → Mandos"
+  :alias/name "Námo"
+  :alias/of [:entry/name "Mandos"]
   :alias/description "A _Vala_, one of the _Aratar_; usually named _Mandos_, the place of his dwelling. Námo means Ordainer, Judge."
-  :alias/page        [16]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [16]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Naugrim → Dwarves"
-  :alias/name        "Naugrim"
-  :alias/of          [:entry/name "Dwarves"]
+ {:alias/key "Naugrim → Dwarves"
+  :alias/name "Naugrim"
+  :alias/of [:entry/name "Dwarves"]
   :alias/description "The Stunted People; _Sindarin_ name for the _Dwarves_."
-  :alias/page        [81 82 83 84 85 86 103 124 126 179 183 223]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Maeglin"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [81 82 83 84 85 86 103 124 126 179 183 223]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Neithan → Túrin"
-  :alias/name        "Neithan"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Neithan → Túrin"
+  :alias/name "Neithan"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Name given to himself by _Túrin_ among the outlaws, translated as The Wronged (literally one who is deprived)."
-  :alias/page        [190]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [190]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Nen Girith → Dimrost"
-  :alias/name        "Nen Girith"
-  :alias/of          [:entry/name "Dimrost"]
+ {:alias/key "Nen Girith → Dimrost"
+  :alias/name "Nen Girith"
+  :alias/of [:entry/name "Dimrost"]
   :alias/description "Shuddering Water; name given to _Dimrost_, the falls of _Celebros_ in the Forest of _Brethil_."
-  :alias/page        [209 211 212 213]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [209 211 212 213]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Níniel → Nienor"
-  :alias/name        "Níniel"
-  :alias/of          [:entry/name "Nienor"]
+ {:alias/key "Níniel → Nienor"
+  :alias/name "Níniel"
+  :alias/of [:entry/name "Nienor"]
   :alias/description "Tear-maiden; the name that _Túrin_, ignorant of their relationship, gave to his sister; see _Nienor_."}
 
- {:alias/key         "Ninquelótë → Telperion"
-  :alias/name        "Ninquelótë"
-  :alias/of          [:entry/name "Telperion"]
+ {:alias/key "Ninquelótë → Telperion"
+  :alias/name "Ninquelótë"
+  :alias/of [:entry/name "Telperion"]
   :alias/description "White Blossom; a name of _Telperion_; see Nimloth (1)."
-  :alias/page        [26]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [26]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Nóm → Finrod"
-  :alias/name        "Nóm"
-  :alias/of          [:entry/name "Finrod"]
+ {:alias/key "Nóm → Finrod"
+  :alias/name "Nóm"
+  :alias/of [:entry/name "Finrod"]
   :alias/description "Wisdom and the Wise; the names that the _Men_ of _Bëor_’s following gave to _Finrod_ and his people in their own tongue."
-  :alias/page        [132]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [132]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Nómin → Noldor"
-  :alias/name        "Nómin"
-  :alias/of          [:entry/name "Noldor"]
+ {:alias/key "Nómin → Noldor"
+  :alias/name "Nómin"
+  :alias/of [:entry/name "Noldor"]
   :alias/description "Wisdom and the Wise; the names that the _Men_ of _Bëor_’s following gave to _Finrod_ and his people in their own tongue."
-  :alias/page        [132]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [132]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Nulukkizdîn → Nargothrond"
-  :alias/name        "Nulukkizdîn"
-  :alias/of          [:entry/name "Nargothrond"]
+ {:alias/key "Nulukkizdîn → Nargothrond"
+  :alias/name "Nulukkizdîn"
+  :alias/of [:entry/name "Nargothrond"]
   :alias/description "Dwarvish name of _Nargothrond_."
-  :alias/page        [219]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [219]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Oiolossë → Taniquetil"
-  :alias/name        "Oiolossë"
-  :alias/of          [:entry/name "Taniquetil"]
+ {:alias/key "Oiolossë → Taniquetil"
+  :alias/name "Oiolossë"
+  :alias/of [:entry/name "Taniquetil"]
   :alias/description "Ever-snow-white; the most common name among the _Eldar_ for _Taniquetil_, rendered into _Sindarin_ as _Amon Uilos_; but according to the Valaquenta it was the uttermost tower of _Taniquetil_."
-  :alias/page        [14 25]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [14 25]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Olórin → Mithrandir"
-  :alias/name        "Olórin"
-  :alias/of          [:entry/name "Mithrandir"]
+ {:alias/key "Olórin → Mithrandir"
+  :alias/name "Olórin"
+  :alias/of [:entry/name "Mithrandir"]
   :alias/description "A Maia, one of the _Istari_ (_Wizards_); _Mithrandir_, _Gandalf_, and cf. The Two Tower IV 5: Olórin I was in my youth in the West that is forgotten."
-  :alias/page        [19]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [19]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Ondolindë → Gondolin"
-  :alias/name        "Ondolindë"
-  :alias/of          [:entry/name "Gondolin"]
+ {:alias/key "Ondolindë → Gondolin"
+  :alias/name "Ondolindë"
+  :alias/of [:entry/name "Gondolin"]
   :alias/description "Stone Song; the original _Quenya_ name of _Gondolin_."
-  :alias/page        [116]
-  :alias/appears-in  [[:chapter/name "Of the Noldor in Beleriand"]]}
+  :alias/page [116]
+  :alias/appears-in [[:chapter/name "Of the Noldor in Beleriand"]]}
 
- {:alias/key         "Outer Lands → Middle-earth"
-  :alias/name        "Outer Lands"
-  :alias/of          [:entry/name "Middle-earth"]
+ {:alias/key "Outer Lands → Middle-earth"
+  :alias/name "Outer Lands"
+  :alias/of [:entry/name "Middle-earth"]
   :alias/description "_Middle-earth_ (also called the _Hither Lands_)."
-  :alias/page        [28 29 37 70 80 90 238]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [28 29 37 70 80 90 238]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Petty-dwarves → Noegyth Nibin"
-  :alias/name        "Petty-dwarves"
-  :alias/of          [:entry/name "Noegyth Nibin"]
+ {:alias/key "Petty-dwarves → Noegyth Nibin"
+  :alias/name "Petty-dwarves"
+  :alias/of [:entry/name "Noegyth Nibin"]
   :alias/description "Translation of _Noegyth Nibin_. See also under _Dwarves_."}
 
- {:alias/key         "Prophecy of the North → Doom of the Noldor"
-  :alias/name        "Prophecy of the North"
-  :alias/of          [:entry/name "Doom of the Noldor"]
+ {:alias/key "Prophecy of the North → Doom of the Noldor"
+  :alias/name "Prophecy of the North"
+  :alias/of [:entry/name "Doom of the Noldor"]
   :alias/description "The _Doom of the Noldor_, uttered by _Mandos_ on the coast of _Araman_."
-  :alias/page        [78]
-  :alias/appears-in  [[:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [78]
+  :alias/appears-in [[:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Quendi → Elves"
-  :alias/name        "Quendi"
-  :alias/of          [:entry/name "Elves"]
+ {:alias/key "Quendi → Elves"
+  :alias/name "Quendi"
+  :alias/of [:entry/name "Elves"]
   :alias/description "Original Elvish name for _Elves_ (of every kind, including the _Avari_), meaning Those that speak with voices."
-  :alias/page        [29 38 39 40 41 42 45 49 58 60 89 95 132]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
-                    [:chapter/name "Of Thingol and Melian"]
-                    [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
-                    [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
-                    [:chapter/name "Of Men"]
-                    [:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [29 38 39 40 41 42 45 49 58 60 89 95 132]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
+                     [:chapter/name "Of Thingol and Melian"]
+                     [:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
+                     [:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]
+                     [:chapter/name "Of Men"]
+                     [:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Rána → Moon"
-  :alias/name        "Rána"
-  :alias/of          [:entry/name "Moon"]
+ {:alias/key "Rána → Moon"
+  :alias/name "Rána"
+  :alias/of [:entry/name "Moon"]
   :alias/description "The Wanderer; a name of the _Moon_ among the _Noldor_."
-  :alias/page        [89]
-  :alias/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
+  :alias/page [89]
+  :alias/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
 
- {:alias/key         "Rathlóriel → Ascar"
-  :alias/name        "Rathlóriel"
-  :alias/of          [:entry/name "Ascar"]
+ {:alias/key "Rathlóriel → Ascar"
+  :alias/name "Rathlóriel"
+  :alias/of [:entry/name "Ascar"]
   :alias/description "Golden-bed; later name for the river _Ascar_, after the treasure of _Doriath_ was sunk in it."
-  :alias/page        [114 224]
-  :alias/appears-in  [[:chapter/name "Of Beleriand and its Realms"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [114 224]
+  :alias/appears-in [[:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Rivendell → Imladris"
-  :alias/name        "Rivendell"
-  :alias/of          [:entry/name "Imladris"]
+ {:alias/key "Rivendell → Imladris"
+  :alias/name "Rivendell"
+  :alias/of [:entry/name "Imladris"]
   :alias/description "Translation of _Imladris_."}
 
- {:alias/key         "Rohan → Calenardhon"
-  :alias/name        "Rohan"
-  :alias/of          [:entry/name "Calenardhon"]
+ {:alias/key "Rohan → Calenardhon"
+  :alias/name "Rohan"
+  :alias/of [:entry/name "Calenardhon"]
   :alias/description "The Horse-country; later name in _Gondor_ for the great grassy plain formerly called _Calenardhon_."
-  :alias/page        [285 291]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [285 291]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Rothinzil → Vingilot"
-  :alias/name        "Rothinzil"
-  :alias/of          [:entry/name "Vingilot"]
+ {:alias/key "Rothinzil → Vingilot"
+  :alias/name "Rothinzil"
+  :alias/of [:entry/name "Vingilot"]
   :alias/description "Adûnaic (_Númenórean_) name of _Eärendil_’s ship _Vingilot_, with the same meaning, Foam-flower."
-  :alias/page        [247 249]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [247 249]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Saruman → Curunír"
-  :alias/name        "Saruman"
-  :alias/of          [:entry/name "Curunír"]
+ {:alias/key "Saruman → Curunír"
+  :alias/name "Saruman"
+  :alias/of [:entry/name "Curunír"]
   :alias/description "Man of Skill; the name among _Men_ of _Curunír_ (which it translates), one of the _Istari_ (_Wizards_)."
-  :alias/page        [287 288]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [287 288]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "The Secondborn → Men"
-  :alias/name        "The Secondborn"
-  :alias/of          [:entry/name "Men"]
+ {:alias/key "The Secondborn → Men"
+  :alias/name "The Secondborn"
+  :alias/of [:entry/name "Men"]
   :alias/description "The Younger _Children of Ilúvatar_, _Men_."
-  :alias/page        [34]
-  :alias/appears-in  [[:chapter/name "Of Aulë and Yavanna"]]}
+  :alias/page [34]
+  :alias/appears-in [[:chapter/name "Of Aulë and Yavanna"]]}
 
- {:alias/key         "Serindë → Míriel (mother of Fëanor)"
-  :alias/name        "Serindë"
-  :alias/of          [:entry/name "Míriel (mother of Fëanor)"]
+ {:alias/key "Serindë → Míriel (mother of Fëanor)"
+  :alias/name "Serindë"
+  :alias/of [:entry/name "Míriel (mother of Fëanor)"]
   :alias/description "The Broideress; see Míriel (1)."}
 
- {:alias/key         "Silpion → Telperion"
-  :alias/name        "Silpion"
-  :alias/of          [:entry/name "Telperion"]
+ {:alias/key "Silpion → Telperion"
+  :alias/name "Silpion"
+  :alias/of [:entry/name "Telperion"]
   :alias/description "A name of _Telperion_."
-  :alias/page        [26]
-  :alias/appears-in  [[:chapter/name "Of the Beginning of Days"]]}
+  :alias/page [26]
+  :alias/appears-in [[:chapter/name "Of the Beginning of Days"]]}
 
- {:alias/key         "Singollo → Thingol"
-  :alias/name        "Singollo"
-  :alias/of          [:entry/name "Thingol"]
+ {:alias/key "Singollo → Thingol"
+  :alias/name "Singollo"
+  :alias/of [:entry/name "Thingol"]
   :alias/description "_Grey-cloak_; _Grey-mantle_; see _Sindar_, _Thingol_."}
 
- {:alias/key         "Sons of Fëanor → House of Fëanor"
-  :alias/name        "Sons of Fëanor"
-  :alias/of          [:entry/name "House of Fëanor"]
+ {:alias/key "Sons of Fëanor → House of Fëanor"
+  :alias/name "Sons of Fëanor"
+  :alias/of [:entry/name "House of Fëanor"]
   :alias/description "See _Maedhros_, _Maglor_, _Celegorm_, _Caranthir_, _Curufin_, _Amrod_, _Amras_. Often referred to as a group, especially after the death of their father."
-  :alias/page        [50 51 55 59 61 73 98 99 102 103 112 114 115 118 119 120 123 125 126 131 141 143 144 159 166 167 173 179 180 182 183 185 225 226 233 236 242 243]
-  :alias/appears-in  [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
-                    [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
-                    [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
-                    [:chapter/name "Of the Flight of the Noldor"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Beleriand and its Realms"]
-                    [:chapter/name "Of the Noldor in Beleriand"]
-                    [:chapter/name "Of Maeglin"]
-                    [:chapter/name "Of the Coming of Men into the West"]
-                    [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                    [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
+  :alias/page [50 51 55 59 61 73 98 99 102 103 112 114 115 118 119 120 123 125 126 131 141 143 144 159 166 167 173 179 180 182 183 185 225 226 233 236 242 243]
+  :alias/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
+                     [:chapter/name "Of Fëanor and the Unchaining of Melkor"]
+                     [:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
+                     [:chapter/name "Of the Flight of the Noldor"]
+                     [:chapter/name "Of the Return of the Noldor"]
+                     [:chapter/name "Of Beleriand and its Realms"]
+                     [:chapter/name "Of the Noldor in Beleriand"]
+                     [:chapter/name "Of Maeglin"]
+                     [:chapter/name "Of the Coming of Men into the West"]
+                     [:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
+                     [:chapter/name "Of the Ruin of Doriath"]
+                     [:chapter/name "Of Tuor and the Fall of Gondolin"]
+                     [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
 
- {:alias/key         "Strongbow → Beleg"
-  :alias/name        "Strongbow"
-  :alias/of          [:entry/name "Beleg"]
+ {:alias/key "Strongbow → Beleg"
+  :alias/name "Strongbow"
+  :alias/of [:entry/name "Beleg"]
   :alias/description "Translation of _Cúthalion_, name of _Beleg_."}
 
- {:alias/key         "Súlimo → Manwë"
-  :alias/name        "Súlimo"
-  :alias/of          [:entry/name "Manwë"]
+ {:alias/key "Súlimo → Manwë"
+  :alias/name "Súlimo"
+  :alias/of [:entry/name "Manwë"]
   :alias/description "Name of _Manwë_, rendered in the Valaquenta as Lord of the Breath of _Arda_ (literally the Breather)."
-  :alias/page        [14 28 75]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of the Flight of the Noldor"]]}
+  :alias/page [14 28 75]
+  :alias/appears-in [[:chapter/name "Valaquenta"]
+                     [:chapter/name "Of the Beginning of Days"]
+                     [:chapter/name "Of the Flight of the Noldor"]]}
 
- {:alias/key         "Swarthy Men → Easterlings"
-  :alias/name        "Swarthy Men"
-  :alias/of          [:entry/name "Easterlings"]
+ {:alias/key "Swarthy Men → Easterlings"
+  :alias/name "Swarthy Men"
+  :alias/of [:entry/name "Easterlings"]
   :alias/description "See _Easterlings_."
-  :alias/page        [148]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
+  :alias/page [148]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]]}
 
- {:alias/key         "Talath Rhúnen → Thargelion"
-  :alias/name        "Talath Rhúnen"
-  :alias/of          [:entry/name "Thargelion"]
+ {:alias/key "Talath Rhúnen → Thargelion"
+  :alias/name "Talath Rhúnen"
+  :alias/of [:entry/name "Thargelion"]
   :alias/description "The East Vale; earlier name of _Thargelion_."
-  :alias/page        [115]
-  :alias/appears-in  [[:chapter/name "Of Beleriand and its Realms"]]}
+  :alias/page [115]
+  :alias/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
- {:alias/key         "Tar-Calion → Ar-Pharazôn"
-  :alias/name        "Tar-Calion"
-  :alias/of          [:entry/name "Ar-Pharazôn"]
+ {:alias/key "Tar-Calion → Ar-Pharazôn"
+  :alias/name "Tar-Calion"
+  :alias/of [:entry/name "Ar-Pharazôn"]
   :alias/description "_Quenya_ name of _Ar-Pharazôn_."
-  :alias/page        [257 278]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
+  :alias/page [257 278]
+  :alias/appears-in [[:chapter/name "Akallabêth"]
+                     [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
- {:alias/key         "Tar-Minyatur → Elros"
-  :alias/name        "Tar-Minyatur"
-  :alias/of          [:entry/name "Elros"]
+ {:alias/key "Tar-Minyatur → Elros"
+  :alias/name "Tar-Minyatur"
+  :alias/of [:entry/name "Elros"]
   :alias/description "Name of _Elros_ _Half-elven_ as first King of _Númenor_."
-  :alias/page        [260]
-  :alias/appears-in  [[:chapter/name "Akallabêth"]]}
+  :alias/page [260]
+  :alias/appears-in [[:chapter/name "Akallabêth"]]}
 
- {:alias/key         "Taur-nu-Fuin → Dorthonion"
-  :alias/name        "Taur-nu-Fuin"
-  :alias/of          [:entry/name "Dorthonion"]
+ {:alias/key "Taur-nu-Fuin → Dorthonion"
+  :alias/name "Taur-nu-Fuin"
+  :alias/of [:entry/name "Dorthonion"]
   :alias/description "Later name of _Dorthonion_: the Forest under Night. Cf. _Deldúwath_."
-  :alias/page        [146 160 165 168 172 174 191 196 197 198]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of Beren and Lúthien"]
-                    [:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [146 160 165 168 172 174 191 196 197 198]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]
+                     [:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Tauron → Oromë"
-  :alias/name        "Tauron"
-  :alias/of          [:entry/name "Oromë"]
+ {:alias/key "Tauron → Oromë"
+  :alias/name "Tauron"
+  :alias/of [:entry/name "Oromë"]
   :alias/description "The Forester (translated in the Valaquenta Lord of Forests), a name of _Oromë_ among the _Sindar_. Cf. _Aldaron_."
-  :alias/page        [17]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [17]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Thalion → Húrin"
-  :alias/name        "Thalion"
-  :alias/of          [:entry/name "Húrin"]
+ {:alias/key "Thalion → Húrin"
+  :alias/name "Thalion"
+  :alias/of [:entry/name "Húrin"]
   :alias/description "Steadfast, Strong; see _Húrin_."}
 
- {:alias/key         "Tintallë → Varda"
-  :alias/name        "Tintallë"
-  :alias/of          [:entry/name "Varda"]
+ {:alias/key "Tintallë → Varda"
+  :alias/name "Tintallë"
+  :alias/of [:entry/name "Varda"]
   :alias/description "The Kindler; a name of _Varda_ as maker of the Stars. She is called thus in _Galadriel_’s lament in _Lórien_, The Fellowship of the Ring II 8. Cf. _Elbereth_, _Elentári_."
-  :alias/page        [37]
-  :alias/appears-in  [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
+  :alias/page [37]
+  :alias/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]]}
 
- {:alias/key         "Tinúviel → Lúthien"
-  :alias/name        "Tinúviel"
-  :alias/of          [:entry/name "Lúthien"]
+ {:alias/key "Tinúviel → Lúthien"
+  :alias/name "Tinúviel"
+  :alias/of [:entry/name "Lúthien"]
   :alias/description "The name that _Beren_ gave to _Lúthien_: a poetic word for the nightingale, Daughter of Twilight. See _Lúthien_."}
 
- {:alias/key         "Tol-in-Gaurhoth → Tol Sirion"
-  :alias/name        "Tol-in-Gaurhoth"
-  :alias/of          [:entry/name "Tol Sirion"]
+ {:alias/key "Tol-in-Gaurhoth → Tol Sirion"
+  :alias/name "Tol-in-Gaurhoth"
+  :alias/of [:entry/name "Tol Sirion"]
   :alias/description "Isle of Werewolves; name of _Tol Sirion_ after its capture by _Sauron_."
-  :alias/page        [147 162 164]
-  :alias/appears-in  [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
-                    [:chapter/name "Of Beren and Lúthien"]]}
+  :alias/page [147 162 164]
+  :alias/appears-in [[:chapter/name "Of the Ruin of Beleriand and the Fall of Fingolfin"]
+                     [:chapter/name "Of Beren and Lúthien"]]}
 
- {:alias/key         "Tumunzahar → Nogrod"
-  :alias/name        "Tumunzahar"
-  :alias/of          [:entry/name "Nogrod"]
+ {:alias/key "Tumunzahar → Nogrod"
+  :alias/name "Tumunzahar"
+  :alias/of [:entry/name "Nogrod"]
   :alias/description "See _Nogrod_."
-  :alias/page        [81 82]
-  :alias/appears-in  [[:chapter/name "Of the Sindar"]]}
+  :alias/page [81 82]
+  :alias/appears-in [[:chapter/name "Of the Sindar"]]}
 
- {:alias/key         "Turambar → Túrin"
-  :alias/name        "Turambar"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Turambar → Túrin"
+  :alias/name "Turambar"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Master of Doom; the last name taken by _Túrin_, during his days in the Forest of _Brethil_."
-  :alias/page        [206 209 210 211 212 213 214 215 216 219]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]]}
+  :alias/page [206 209 210 211 212 213 214 215 216 219]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]
+                     [:chapter/name "Of the Ruin of Doriath"]]}
 
- {:alias/key         "Tûr Haretha → Haudh-en-Arwen"
-  :alias/name        "Tûr Haretha"
-  :alias/of          [:entry/name "Haudh-en-Arwen"]
+ {:alias/key "Tûr Haretha → Haudh-en-Arwen"
+  :alias/name "Tûr Haretha"
+  :alias/of [:entry/name "Haudh-en-Arwen"]
   :alias/description "The burial-mound of the _Lady Haleth_ in the Forest of _Brethil_ (see _Haudh-en-Arwen_)."
-  :alias/page        [138]
-  :alias/appears-in  [[:chapter/name "Of the Coming of Men into the West"]]}
+  :alias/page [138]
+  :alias/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
- {:alias/key         "Úmarth → Húrin"
-  :alias/name        "Úmarth"
-  :alias/of          [:entry/name "Húrin"]
+ {:alias/key "Úmarth → Húrin"
+  :alias/name "Úmarth"
+  :alias/of [:entry/name "Húrin"]
   :alias/description "Ill-fate; a fictitious name for his father given out by _Túrin_ in _Nargothrond_."
-  :alias/page        [199 200]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [199 200]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key         "Valaraukar → Balrog"
-  :alias/name        "Valaraukar"
-  :alias/of          [:entry/name "Balrog"]
+ {:alias/key "Valaraukar → Balrog"
+  :alias/name "Valaraukar"
+  :alias/of [:entry/name "Balrog"]
   :alias/description "Demons of Might (singular _Valarauko_), _Quenya_ form corresponding to _Sindarin_ _Balrog_."
-  :alias/page        [19]
-  :alias/appears-in  [[:chapter/name "Valaquenta"]]}
+  :alias/page [19]
+  :alias/appears-in [[:chapter/name "Valaquenta"]]}
 
- {:alias/key         "Vása → Sun"
-  :alias/name        "Vása"
-  :alias/of          [:entry/name "Sun"]
+ {:alias/key "Vása → Sun"
+  :alias/name "Vása"
+  :alias/of [:entry/name "Sun"]
   :alias/description "The Consumer; a name of the _Sun_ among the _Noldor_."
-  :alias/page        [89]
-  :alias/appears-in  [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
+  :alias/page [89]
+  :alias/appears-in [[:chapter/name "Of the Sun and Moon and the Hiding of Valinor"]]}
 
- {:alias/key         "Wildman of the Woods → Túrin"
-  :alias/name        "Wildman of the Woods"
-  :alias/of          [:entry/name "Túrin"]
+ {:alias/key "Wildman of the Woods → Túrin"
+  :alias/name "Wildman of the Woods"
+  :alias/of [:entry/name "Túrin"]
   :alias/description "Name adopted by _Túrin_ when he first came among the _Men of Brethil_."
-  :alias/page        [206]
-  :alias/appears-in  [[:chapter/name "Of Túrin Turambar"]]}
+  :alias/page [206]
+  :alias/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
- {:alias/key  "Anor → Minas Anor"
+ {:alias/key "Anor → Minas Anor"
   :alias/name "Anor"
-  :alias/of   [:entry/name "Minas Anor"]}
+  :alias/of [:entry/name "Minas Anor"]}
 
- {:alias/key  "Ar-Feiniel → Aredhel"
+ {:alias/key "Ar-Feiniel → Aredhel"
   :alias/name "Ar-Feiniel"
-  :alias/of   [:entry/name "Aredhel"]}
+  :alias/of [:entry/name "Aredhel"]}
 
- {:alias/key  "Ar-Zimraphel → Tar-Míriel"
+ {:alias/key "Ar-Zimraphel → Tar-Míriel"
   :alias/name "Ar-Zimraphel"
-  :alias/of   [:entry/name "Tar-Míriel"]}
+  :alias/of [:entry/name "Tar-Míriel"]}
 
- {:alias/key  "Atanamir → Tar-Atanamir"
+ {:alias/key "Atanamir → Tar-Atanamir"
   :alias/name "Atanamir"
-  :alias/of   [:entry/name "Tar-Atanamir"]}
+  :alias/of [:entry/name "Tar-Atanamir"]}
 
- {:alias/key  "Black Land → Mordor"
+ {:alias/key "Black Land → Mordor"
   :alias/name "Black Land"
-  :alias/of   [:entry/name "Mordor"]}
+  :alias/of [:entry/name "Mordor"]}
 
- {:alias/key  "Black Sword → Túrin"
+ {:alias/key "Black Sword → Túrin"
   :alias/name "Black Sword"
-  :alias/of   [:entry/name "Túrin"]}
+  :alias/of [:entry/name "Túrin"]}
 
- {:alias/key  "Blessed Realm → Aman"
+ {:alias/key "Blessed Realm → Aman"
   :alias/name "Blessed Realm"
-  :alias/of   [:entry/name "Aman"]}
+  :alias/of [:entry/name "Aman"]}
 
- {:alias/key  "Blue Mountains → Ered Luin"
+ {:alias/key "Blue Mountains → Ered Luin"
   :alias/name "Blue Mountains"
-  :alias/of   [:entry/name "Ered Luin"]}
+  :alias/of [:entry/name "Ered Luin"]}
 
- {:alias/key  "Bragollach → Dagor Bragollach"
+ {:alias/key "Bragollach → Dagor Bragollach"
   :alias/name "Bragollach"
-  :alias/of   [:entry/name "Dagor Bragollach"]}
+  :alias/of [:entry/name "Dagor Bragollach"]}
 
- {:alias/key  "Bridge of Esgalduin → Iant Iaur"
+ {:alias/key "Bridge of Esgalduin → Iant Iaur"
   :alias/name "Bridge of Esgalduin"
-  :alias/of   [:entry/name "Iant Iaur"]}
+  :alias/of [:entry/name "Iant Iaur"]}
 
- {:alias/key  "Deathless Lands → Undying Lands"
+ {:alias/key "Deathless Lands → Undying Lands"
   :alias/name "Deathless Lands"
-  :alias/of   [:entry/name "Undying Lands"]}
+  :alias/of [:entry/name "Undying Lands"]}
 
- {:alias/key  "Dungortheb → Nan Dungortheb"
+ {:alias/key "Dungortheb → Nan Dungortheb"
   :alias/name "Dungortheb"
-  :alias/of   [:entry/name "Nan Dungortheb"]}
+  :alias/of [:entry/name "Nan Dungortheb"]}
 
- {:alias/key  "Echoing Mountains → Ered Lómin"
+ {:alias/key "Echoing Mountains → Ered Lómin"
   :alias/name "Echoing Mountains"
-  :alias/of   [:entry/name "Ered Lómin"]}
+  :alias/of [:entry/name "Ered Lómin"]}
 
- {:alias/key  "Edain → Atani"
+ {:alias/key "Edain → Atani"
   :alias/name "Edain"
-  :alias/of   [:entry/name "Atani"]}
+  :alias/of [:entry/name "Atani"]}
 
- {:alias/key  "Eledhwen → Morwen"
+ {:alias/key "Eledhwen → Morwen"
   :alias/name "Eledhwen"
-  :alias/of   [:entry/name "Morwen"]}
+  :alias/of [:entry/name "Morwen"]}
 
- {:alias/key  "Elvenhome → Eldamar"
+ {:alias/key "Elvenhome → Eldamar"
   :alias/name "Elvenhome"
-  :alias/of   [:entry/name "Eldamar"]}
+  :alias/of [:entry/name "Eldamar"]}
 
- {:alias/key  "Encircling Mountains → Echoriath"
+ {:alias/key "Encircling Mountains → Echoriath"
   :alias/name "Encircling Mountains"
-  :alias/of   [:entry/name "Echoriath"]}
+  :alias/of [:entry/name "Echoriath"]}
 
- {:alias/key  "Encircling Sea → Ekkaia"
+ {:alias/key "Encircling Sea → Ekkaia"
   :alias/name "Encircling Sea"
-  :alias/of   [:entry/name "Ekkaia"]}
+  :alias/of [:entry/name "Ekkaia"]}
 
- {:alias/key  "Eressëa → Tol Eressëa"
+ {:alias/key "Eressëa → Tol Eressëa"
   :alias/name "Eressëa"
-  :alias/of   [:entry/name "Tol Eressëa"]}
+  :alias/of [:entry/name "Tol Eressëa"]}
 
- {:alias/key  "The Faithful → Elendili"
+ {:alias/key "The Faithful → Elendili"
   :alias/name "The Faithful"
-  :alias/of   [:entry/name "Elendili"]}
+  :alias/of [:entry/name "Elendili"]}
 
- {:alias/key  "Ford of Stones → Sarn Athrad"
+ {:alias/key "Ford of Stones → Sarn Athrad"
   :alias/name "Ford of Stones"
-  :alias/of   [:entry/name "Sarn Athrad"]}
+  :alias/of [:entry/name "Sarn Athrad"]}
 
- {:alias/key  "Fords of Aros → Arossiach"
+ {:alias/key "Fords of Aros → Arossiach"
   :alias/name "Fords of Aros"
-  :alias/of   [:entry/name "Arossiach"]}
+  :alias/of [:entry/name "Arossiach"]}
 
- {:alias/key  "Forsaken Elves → Eglath"
+ {:alias/key "Forsaken Elves → Eglath"
   :alias/name "Forsaken Elves"
-  :alias/of   [:entry/name "Eglath"]}
+  :alias/of [:entry/name "Eglath"]}
 
- {:alias/key  "Gimilzôr → Ar-Gimilzôr"
+ {:alias/key "Gimilzôr → Ar-Gimilzôr"
   :alias/name "Gimilzôr"
-  :alias/of   [:entry/name "Ar-Gimilzôr"]}
+  :alias/of [:entry/name "Ar-Gimilzôr"]}
 
- {:alias/key  "Gorgoroth (1) → Ered Gorgoroth"
+ {:alias/key "Gorgoroth (1) → Ered Gorgoroth"
   :alias/name "Gorgoroth (1)"
-  :alias/of   [:entry/name "Ered Gorgoroth"]}
+  :alias/of [:entry/name "Ered Gorgoroth"]}
 
- {:alias/key  "Great River → Anduin"
+ {:alias/key "Great River → Anduin"
   :alias/name "Great River"
-  :alias/of   [:entry/name "Anduin"]}
+  :alias/of [:entry/name "Anduin"]}
 
- {:alias/key  "Grey-elven tongue → Sindarin"
+ {:alias/key "Grey-elven tongue → Sindarin"
   :alias/name "Grey-elven tongue"
-  :alias/of   [:entry/name "Sindarin"]}
+  :alias/of [:entry/name "Sindarin"]}
 
- {:alias/key  "Grey-elves → Sindar"
+ {:alias/key "Grey-elves → Sindar"
   :alias/name "Grey-elves"
-  :alias/of   [:entry/name "Sindar"]}
+  :alias/of [:entry/name "Sindar"]}
 
- {:alias/key  "Grey Havens → Mithlond"
+ {:alias/key "Grey Havens → Mithlond"
   :alias/name "Grey Havens"
-  :alias/of   [:entry/name "Mithlond"]}
+  :alias/of [:entry/name "Mithlond"]}
 
- {:alias/key  "Greymantle → Thingol"
+ {:alias/key "Greymantle → Thingol"
   :alias/name "Greymantle"
-  :alias/of   [:entry/name "Thingol"]}
+  :alias/of [:entry/name "Thingol"]}
 
- {:alias/key  "Grinding Ice → Helcaraxë"
+ {:alias/key "Grinding Ice → Helcaraxë"
   :alias/name "Grinding Ice"
-  :alias/of   [:entry/name "Helcaraxë"]}
+  :alias/of [:entry/name "Helcaraxë"]}
 
- {:alias/key  "Guarded Plain → Talath Dirnen"
+ {:alias/key "Guarded Plain → Talath Dirnen"
   :alias/name "Guarded Plain"
-  :alias/of   [:entry/name "Talath Dirnen"]}
+  :alias/of [:entry/name "Talath Dirnen"]}
 
- {:alias/key  "Helm of Hador → Dragon-helm of Dor-lómin"
+ {:alias/key "Helm of Hador → Dragon-helm of Dor-lómin"
   :alias/name "Helm of Hador"
-  :alias/of   [:entry/name "Dragon-helm of Dor-lómin"]}
+  :alias/of [:entry/name "Dragon-helm of Dor-lómin"]}
 
- {:alias/key  "High-elven → Quenya"
+ {:alias/key "High-elven → Quenya"
   :alias/name "High-elven"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
- {:alias/key  "High Faroth → Taur-en-Faroth"
+ {:alias/key "High Faroth → Taur-en-Faroth"
   :alias/name "High Faroth"
-  :alias/of   [:entry/name "Taur-en-Faroth"]}
+  :alias/of [:entry/name "Taur-en-Faroth"]}
 
- {:alias/key  "Iron Mountains → Ered Engrin"
+ {:alias/key "Iron Mountains → Ered Engrin"
   :alias/name "Iron Mountains"
-  :alias/of   [:entry/name "Ered Engrin"]}
+  :alias/of [:entry/name "Ered Engrin"]}
 
- {:alias/key  "Land of Shadow → Mordor"
+ {:alias/key "Land of Shadow → Mordor"
   :alias/name "Land of Shadow"
-  :alias/of   [:entry/name "Mordor"]}
+  :alias/of [:entry/name "Mordor"]}
 
- {:alias/key  "Land of the Dead that Live → Dor Firn-i-Guinar"
+ {:alias/key "Land of the Dead that Live → Dor Firn-i-Guinar"
   :alias/name "Land of the Dead that Live"
-  :alias/of   [:entry/name "Dor Firn-i-Guinar"]}
+  :alias/of [:entry/name "Dor Firn-i-Guinar"]}
 
- {:alias/key  "Lonely Isle → Tol Eressëa"
+ {:alias/key "Lonely Isle → Tol Eressëa"
   :alias/name "Lonely Isle"
-  :alias/of   [:entry/name "Tol Eressëa"]}
+  :alias/of [:entry/name "Tol Eressëa"]}
 
- {:alias/key  "Lord of Waters → Ulmo"
+ {:alias/key "Lord of Waters → Ulmo"
   :alias/name "Lord of Waters"
-  :alias/of   [:entry/name "Ulmo"]}
+  :alias/of [:entry/name "Ulmo"]}
 
- {:alias/key  "Lords of the West → Valar"
+ {:alias/key "Lords of the West → Valar"
   :alias/name "Lords of the West"
-  :alias/of   [:entry/name "Valar"]}
+  :alias/of [:entry/name "Valar"]}
 
- {:alias/key  "Meres of Twilight → Aelin-uial"
+ {:alias/key "Meres of Twilight → Aelin-uial"
   :alias/name "Meres of Twilight"
-  :alias/of   [:entry/name "Aelin-uial"]}
+  :alias/of [:entry/name "Aelin-uial"]}
 
- {:alias/key  "Minastir → Tar-Minastir"
+ {:alias/key "Minastir → Tar-Minastir"
   :alias/name "Minastir"
-  :alias/of   [:entry/name "Tar-Minastir"]}
+  :alias/of [:entry/name "Tar-Minastir"]}
 
- {:alias/key  "Mirkwood → Greenwood the Great"
+ {:alias/key "Mirkwood → Greenwood the Great"
   :alias/name "Mirkwood"
-  :alias/of   [:entry/name "Greenwood the Great"]}
+  :alias/of [:entry/name "Greenwood the Great"]}
 
- {:alias/key  "Misty Mountains → Hithaeglir"
+ {:alias/key "Misty Mountains → Hithaeglir"
   :alias/name "Misty Mountains"
-  :alias/of   [:entry/name "Hithaeglir"]}
+  :alias/of [:entry/name "Hithaeglir"]}
 
- {:alias/key  "Morgul → Minas Ithil"
+ {:alias/key "Morgul → Minas Ithil"
   :alias/name "Morgul"
-  :alias/of   [:entry/name "Minas Ithil"]}
+  :alias/of [:entry/name "Minas Ithil"]}
 
- {:alias/key  "Mountain of Fire → Orodruin"
+ {:alias/key "Mountain of Fire → Orodruin"
   :alias/name "Mountain of Fire"
-  :alias/of   [:entry/name "Orodruin"]}
+  :alias/of [:entry/name "Orodruin"]}
 
- {:alias/key  "Mountains of Aman → Pelóri"
+ {:alias/key "Mountains of Aman → Pelóri"
   :alias/name "Mountains of Aman"
-  :alias/of   [:entry/name "Pelóri"]}
+  :alias/of [:entry/name "Pelóri"]}
 
- {:alias/key  "Mountains of Defence → Pelóri"
+ {:alias/key "Mountains of Defence → Pelóri"
   :alias/name "Mountains of Defence"
-  :alias/of   [:entry/name "Pelóri"]}
+  :alias/of [:entry/name "Pelóri"]}
 
- {:alias/key  "Mountains of the East → Orocarni"
+ {:alias/key "Mountains of the East → Orocarni"
   :alias/name "Mountains of the East"
-  :alias/of   [:entry/name "Orocarni"]}
+  :alias/of [:entry/name "Orocarni"]}
 
- {:alias/key  "Mountains of Iron → Ered Engrin"
+ {:alias/key "Mountains of Iron → Ered Engrin"
   :alias/name "Mountains of Iron"
-  :alias/of   [:entry/name "Ered Engrin"]}
+  :alias/of [:entry/name "Ered Engrin"]}
 
- {:alias/key  "Mountains of Mist → Hithaeglir"
+ {:alias/key "Mountains of Mist → Hithaeglir"
   :alias/name "Mountains of Mist"
-  :alias/of   [:entry/name "Hithaeglir"]}
+  :alias/of [:entry/name "Hithaeglir"]}
 
- {:alias/key  "Mountains of Mithrim → Mithrim"
+ {:alias/key "Mountains of Mithrim → Mithrim"
   :alias/name "Mountains of Mithrim"
-  :alias/of   [:entry/name "Mithrim"]}
+  :alias/of [:entry/name "Mithrim"]}
 
- {:alias/key  "Mountains of Terror → Ered Gorgoroth"
+ {:alias/key "Mountains of Terror → Ered Gorgoroth"
   :alias/name "Mountains of Terror"
-  :alias/of   [:entry/name "Ered Gorgoroth"]}
+  :alias/of [:entry/name "Ered Gorgoroth"]}
 
- {:alias/key  "Mount Doom → Orodruin"
+ {:alias/key "Mount Doom → Orodruin"
   :alias/name "Mount Doom"
-  :alias/of   [:entry/name "Orodruin"]}
+  :alias/of [:entry/name "Orodruin"]}
 
- {:alias/key  "Music of the Ainur → Ainulindalë"
+ {:alias/key "Music of the Ainur → Ainulindalë"
   :alias/name "Music of the Ainur"
-  :alias/of   [:entry/name "Ainulindalë"]}
+  :alias/of [:entry/name "Ainulindalë"]}
 
- {:alias/key  "Nazgûl → Ringwraiths"
+ {:alias/key "Nazgûl → Ringwraiths"
   :alias/name "Nazgûl"
-  :alias/of   [:entry/name "Ringwraiths"]}
+  :alias/of [:entry/name "Ringwraiths"]}
 
- {:alias/key  "Necklace of the Dwarves → Nauglamír"
+ {:alias/key "Necklace of the Dwarves → Nauglamír"
   :alias/name "Necklace of the Dwarves"
-  :alias/of   [:entry/name "Nauglamír"]}
+  :alias/of [:entry/name "Nauglamír"]}
 
- {:alias/key  "Outer Sea → Ekkaia"
+ {:alias/key "Outer Sea → Ekkaia"
   :alias/name "Outer Sea"
-  :alias/of   [:entry/name "Ekkaia"]}
+  :alias/of [:entry/name "Ekkaia"]}
 
- {:alias/key  "People of Haleth → Haladin"
+ {:alias/key "People of Haleth → Haladin"
   :alias/name "People of Haleth"
-  :alias/of   [:entry/name "Haladin"]}
+  :alias/of [:entry/name "Haladin"]}
 
- {:alias/key  "Pharazôn → Ar-Pharazôn"
+ {:alias/key "Pharazôn → Ar-Pharazôn"
   :alias/name "Pharazôn"
-  :alias/of   [:entry/name "Ar-Pharazôn"]}
+  :alias/of [:entry/name "Ar-Pharazôn"]}
 
- {:alias/key  "The Red Ring → Narya"
+ {:alias/key "The Red Ring → Narya"
   :alias/name "The Red Ring"
-  :alias/of   [:entry/name "Narya"]}
+  :alias/of [:entry/name "Narya"]}
 
- {:alias/key  "Ring of Doom → Máhanaxar"
+ {:alias/key "Ring of Doom → Máhanaxar"
   :alias/name "Ring of Doom"
-  :alias/of   [:entry/name "Máhanaxar"]}
+  :alias/of [:entry/name "Máhanaxar"]}
 
- {:alias/key  "Seeing Stones → Palantíri"
+ {:alias/key "Seeing Stones → Palantíri"
   :alias/name "Seeing Stones"
-  :alias/of   [:entry/name "Palantíri"]}
+  :alias/of [:entry/name "Palantíri"]}
 
- {:alias/key  "Seven Stones → Palantíri"
+ {:alias/key "Seven Stones → Palantíri"
   :alias/name "Seven Stones"
-  :alias/of   [:entry/name "Palantíri"]}
+  :alias/of [:entry/name "Palantíri"]}
 
- {:alias/key  "Shadowy Mountains → Ered Wethrin"
+ {:alias/key "Shadowy Mountains → Ered Wethrin"
   :alias/name "Shadowy Mountains"
-  :alias/of   [:entry/name "Ered Wethrin"]}
+  :alias/of [:entry/name "Ered Wethrin"]}
 
- {:alias/key  "Sickle of the Valar → Valacirca"
+ {:alias/key "Sickle of the Valar → Valacirca"
   :alias/name "Sickle of the Valar"
-  :alias/of   [:entry/name "Valacirca"]}
+  :alias/of [:entry/name "Valacirca"]}
 
- {:alias/key  "Swanhaven → Alqualondë"
+ {:alias/key "Swanhaven → Alqualondë"
   :alias/name "Swanhaven"
-  :alias/of   [:entry/name "Alqualondë"]}
+  :alias/of [:entry/name "Alqualondë"]}
 
- {:alias/key  "Thousand Caves → Menegroth"
+ {:alias/key "Thousand Caves → Menegroth"
   :alias/name "Thousand Caves"
-  :alias/of   [:entry/name "Menegroth"]}
+  :alias/of [:entry/name "Menegroth"]}
 
- {:alias/key  "Twilight Meres → Aelin-uial"
+ {:alias/key "Twilight Meres → Aelin-uial"
   :alias/name "Twilight Meres"
-  :alias/of   [:entry/name "Aelin-uial"]}
+  :alias/of [:entry/name "Aelin-uial"]}
 
- {:alias/key  "Úlairi → Ringwraiths"
+ {:alias/key "Úlairi → Ringwraiths"
   :alias/name "Úlairi"
-  :alias/of   [:entry/name "Ringwraiths"]}
+  :alias/of [:entry/name "Ringwraiths"]}
 
- {:alias/key  "Valimar → Valmar"
+ {:alias/key "Valimar → Valmar"
   :alias/name "Valimar"
-  :alias/of   [:entry/name "Valmar"]}
+  :alias/of [:entry/name "Valmar"]}
 
- {:alias/key  "Westernesse → Númenor"
+ {:alias/key "Westernesse → Númenor"
   :alias/name "Westernesse"
-  :alias/of   [:entry/name "Númenor"]}
+  :alias/of [:entry/name "Númenor"]}
 
- {:alias/key  "White Mountain → Taniquetil"
+ {:alias/key "White Mountain → Taniquetil"
   :alias/name "White Mountain"
-  :alias/of   [:entry/name "Taniquetil"]}
+  :alias/of [:entry/name "Taniquetil"]}
 
- {:alias/key  "Wizards → Istari"
+ {:alias/key "Wizards → Istari"
   :alias/name "Wizards"
-  :alias/of   [:entry/name "Istari"]}
+  :alias/of [:entry/name "Istari"]}
 
- {:alias/key  "Woodland Elves → Silvan Elves"
+ {:alias/key "Woodland Elves → Silvan Elves"
   :alias/name "Woodland Elves"
-  :alias/of   [:entry/name "Silvan Elves"]}
+  :alias/of [:entry/name "Silvan Elves"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Isle of Númenor → Númenor"
+ {:alias/key "Isle of Númenor → Númenor"
   :alias/name "Isle of Númenor"
-  :alias/of   [:entry/name "Númenor"]}
+  :alias/of [:entry/name "Númenor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Music → Ainulindalë"
+ {:alias/key "The Music → Ainulindalë"
   :alias/name "The Music"
-  :alias/of   [:entry/name "Ainulindalë"]}
+  :alias/of [:entry/name "Ainulindalë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Great Music → Ainulindalë"
+ {:alias/key "The Great Music → Ainulindalë"
   :alias/name "The Great Music"
-  :alias/of   [:entry/name "Ainulindalë"]}
+  :alias/of [:entry/name "Ainulindalë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Song → Ainulindalë"
+ {:alias/key "The Song → Ainulindalë"
   :alias/name "The Song"
-  :alias/of   [:entry/name "Ainulindalë"]}
+  :alias/of [:entry/name "Ainulindalë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Great Song → Ainulindalë"
+ {:alias/key "The Great Song → Ainulindalë"
   :alias/name "The Great Song"
-  :alias/of   [:entry/name "Ainulindalë"]}
+  :alias/of [:entry/name "Ainulindalë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "White Lady of the Noldor → Aredhel"
+ {:alias/key "White Lady of the Noldor → Aredhel"
   :alias/name "White Lady of the Noldor"
-  :alias/of   [:entry/name "Aredhel"]}
+  :alias/of [:entry/name "Aredhel"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "White Lady of Gondolin → Aredhel"
+ {:alias/key "White Lady of Gondolin → Aredhel"
   :alias/name "White Lady of Gondolin"
-  :alias/of   [:entry/name "Aredhel"]}
+  :alias/of [:entry/name "Aredhel"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Valarauko → Balrog"
+ {:alias/key "Valarauko → Balrog"
   :alias/name "Valarauko"
-  :alias/of   [:entry/name "Balrog"]}
+  :alias/of [:entry/name "Balrog"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Sea → Belegaer"
+ {:alias/key "Great Sea → Belegaer"
   :alias/name "Great Sea"
-  :alias/of   [:entry/name "Belegaer"]}
+  :alias/of [:entry/name "Belegaer"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Sea → Belegaer"
+ {:alias/key "The Sea → Belegaer"
   :alias/name "The Sea"
-  :alias/of   [:entry/name "Belegaer"]}
+  :alias/of [:entry/name "Belegaer"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Western Sea → Belegaer"
+ {:alias/key "Western Sea → Belegaer"
   :alias/name "Western Sea"
-  :alias/of   [:entry/name "Belegaer"]}
+  :alias/of [:entry/name "Belegaer"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Water → Belegaer"
+ {:alias/key "Great Water → Belegaer"
   :alias/name "Great Water"
-  :alias/of   [:entry/name "Belegaer"]}
+  :alias/of [:entry/name "Belegaer"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Bëor the Old → Bëor"
+ {:alias/key "Bëor the Old → Bëor"
   :alias/name "Bëor the Old"
-  :alias/of   [:entry/name "Bëor"]}
+  :alias/of [:entry/name "Bëor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eldest House of Men → House of Bëor"
+ {:alias/key "Eldest House of Men → House of Bëor"
   :alias/name "Eldest House of Men"
-  :alias/of   [:entry/name "House of Bëor"]}
+  :alias/of [:entry/name "House of Bëor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "First House of the Edain → House of Bëor"
+ {:alias/key "First House of the Edain → House of Bëor"
   :alias/name "First House of the Edain"
-  :alias/of   [:entry/name "House of Bëor"]}
+  :alias/of [:entry/name "House of Bëor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "One-hand → Beren"
+ {:alias/key "One-hand → Beren"
   :alias/name "One-hand"
-  :alias/of   [:entry/name "Beren"]}
+  :alias/of [:entry/name "Beren"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Brandir the Lame → Brandir"
+ {:alias/key "Brandir the Lame → Brandir"
   :alias/name "Brandir the Lame"
-  :alias/of   [:entry/name "Brandir"]}
+  :alias/of [:entry/name "Brandir"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Caranthir the Dark → Caranthir"
+ {:alias/key "Caranthir the Dark → Caranthir"
   :alias/name "Caranthir the Dark"
-  :alias/of   [:entry/name "Caranthir"]}
+  :alias/of [:entry/name "Caranthir"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Celegorm the Fair → Celegorm"
+ {:alias/key "Celegorm the Fair → Celegorm"
   :alias/name "Celegorm the Fair"
-  :alias/of   [:entry/name "Celegorm"]}
+  :alias/of [:entry/name "Celegorm"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Children of Eru → Children of Ilúvatar"
+ {:alias/key "Children of Eru → Children of Ilúvatar"
   :alias/name "Children of Eru"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Híni Ilúvataro → Children of Ilúvatar"
+ {:alias/key "Híni Ilúvataro → Children of Ilúvatar"
   :alias/name "Híni Ilúvataro"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eruhíni → Children of Ilúvatar"
+ {:alias/key "Eruhíni → Children of Ilúvatar"
   :alias/name "Eruhíni"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Children → Children of Ilúvatar"
+ {:alias/key "The Children → Children of Ilúvatar"
   :alias/name "The Children"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Children of the Earth → Children of Ilúvatar"
+ {:alias/key "Children of the Earth → Children of Ilúvatar"
   :alias/name "Children of the Earth"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Children of the World → Children of Ilúvatar"
+ {:alias/key "Children of the World → Children of Ilúvatar"
   :alias/name "Children of the World"
-  :alias/of   [:entry/name "Children of Ilúvatar"]}
+  :alias/of [:entry/name "Children of Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Curufin the Crafty → Curufin"
+ {:alias/key "Curufin the Crafty → Curufin"
   :alias/name "Curufin the Crafty"
-  :alias/of   [:entry/name "Curufin"]}
+  :alias/of [:entry/name "Curufin"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Dor Iâth → Doriath"
+ {:alias/key "Dor Iâth → Doriath"
   :alias/name "Dor Iâth"
-  :alias/of   [:entry/name "Doriath"]}
+  :alias/of [:entry/name "Doriath"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Halfelven → Eärendil"
+ {:alias/key "Halfelven → Eärendil"
   :alias/name "Halfelven"
-  :alias/of   [:entry/name "Eärendil"]}
+  :alias/of [:entry/name "Eärendil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eärendil the Blessed → Eärendil"
+ {:alias/key "Eärendil the Blessed → Eärendil"
   :alias/name "Eärendil the Blessed"
-  :alias/of   [:entry/name "Eärendil"]}
+  :alias/of [:entry/name "Eärendil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eärendil the Bright → Eärendil"
+ {:alias/key "Eärendil the Bright → Eärendil"
   :alias/name "Eärendil the Bright"
-  :alias/of   [:entry/name "Eärendil"]}
+  :alias/of [:entry/name "Eärendil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eärendil the Mariner → Eärendil"
+ {:alias/key "Eärendil the Mariner → Eärendil"
   :alias/name "Eärendil the Mariner"
-  :alias/of   [:entry/name "Eärendil"]}
+  :alias/of [:entry/name "Eärendil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Outer Ocean → Ekkaia"
+ {:alias/key "Outer Ocean → Ekkaia"
   :alias/name "Outer Ocean"
-  :alias/of   [:entry/name "Ekkaia"]}
+  :alias/of [:entry/name "Ekkaia"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Elendil the Tall → Elendil"
+ {:alias/key "Elendil the Tall → Elendil"
   :alias/name "Elendil the Tall"
-  :alias/of   [:entry/name "Elendil"]}
+  :alias/of [:entry/name "Elendil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Master Elrond → Elrond"
+ {:alias/key "Master Elrond → Elrond"
   :alias/name "Master Elrond"
-  :alias/of   [:entry/name "Elrond"]}
+  :alias/of [:entry/name "Elrond"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Elrond Half-elven → Elrond"
+ {:alias/key "Elrond Half-elven → Elrond"
   :alias/name "Elrond Half-elven"
-  :alias/of   [:entry/name "Elrond"]}
+  :alias/of [:entry/name "Elrond"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Emeldir the Man-hearted → Emeldir"
+ {:alias/key "Emeldir the Man-hearted → Emeldir"
   :alias/name "Emeldir the Man-hearted"
-  :alias/of   [:entry/name "Emeldir"]}
+  :alias/of [:entry/name "Emeldir"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Dark Elf → Eöl"
+ {:alias/key "Dark Elf → Eöl"
   :alias/name "Dark Elf"
-  :alias/of   [:entry/name "Eöl"]}
+  :alias/of [:entry/name "Eöl"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Herald of Manwë → Eönwë"
+ {:alias/key "Herald of Manwë → Eönwë"
   :alias/name "Herald of Manwë"
-  :alias/of   [:entry/name "Eönwë"]}
+  :alias/of [:entry/name "Eönwë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Ephel → Ephel Brandir"
+ {:alias/key "The Ephel → Ephel Brandir"
   :alias/name "The Ephel"
-  :alias/of   [:entry/name "Ephel Brandir"]}
+  :alias/of [:entry/name "Ephel Brandir"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Mountains of Shadow → Ephel Dúath"
+ {:alias/key "Mountains of Shadow → Ephel Dúath"
   :alias/name "Mountains of Shadow"
-  :alias/of   [:entry/name "Ephel Dúath"]}
+  :alias/of [:entry/name "Ephel Dúath"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Gorgoroth → Ered Gorgoroth"
+ {:alias/key "Gorgoroth → Ered Gorgoroth"
   :alias/name "Gorgoroth"
-  :alias/of   [:entry/name "Ered Gorgoroth"]}
+  :alias/of [:entry/name "Ered Gorgoroth"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Fingon the Valiant → Fingon"
+ {:alias/key "Fingon the Valiant → Fingon"
   :alias/name "Fingon the Valiant"
-  :alias/of   [:entry/name "Fingon"]}
+  :alias/of [:entry/name "Fingon"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Finrod the Faithful → Finrod"
+ {:alias/key "Finrod the Faithful → Finrod"
   :alias/name "Finrod the Faithful"
-  :alias/of   [:entry/name "Finrod"]}
+  :alias/of [:entry/name "Finrod"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Friend of Men → Finrod"
+ {:alias/key "Friend of Men → Finrod"
   :alias/name "Friend of Men"
-  :alias/of   [:entry/name "Finrod"]}
+  :alias/of [:entry/name "Finrod"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Galdor the Tall → Galdor"
+ {:alias/key "Galdor the Tall → Galdor"
   :alias/name "Galdor the Tall"
-  :alias/of   [:entry/name "Galdor"]}
+  :alias/of [:entry/name "Galdor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Father of Dragons → Glaurung"
+ {:alias/key "Father of Dragons → Glaurung"
   :alias/name "Father of Dragons"
-  :alias/of   [:entry/name "Glaurung"]}
+  :alias/of [:entry/name "Glaurung"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Worm → Glaurung"
+ {:alias/key "Great Worm → Glaurung"
   :alias/name "Great Worm"
-  :alias/of   [:entry/name "Glaurung"]}
+  :alias/of [:entry/name "Glaurung"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Worm of Morgoth → Glaurung"
+ {:alias/key "Worm of Morgoth → Glaurung"
   :alias/name "Worm of Morgoth"
-  :alias/of   [:entry/name "Glaurung"]}
+  :alias/of [:entry/name "Glaurung"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Gorlim the Unhappy → Gorlim"
+ {:alias/key "Gorlim the Unhappy → Gorlim"
   :alias/name "Gorlim the Unhappy"
-  :alias/of   [:entry/name "Gorlim"]}
+  :alias/of [:entry/name "Gorlim"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hammer of the Underworld → Grond"
+ {:alias/key "Hammer of the Underworld → Grond"
   :alias/name "Hammer of the Underworld"
-  :alias/of   [:entry/name "Grond"]}
+  :alias/of [:entry/name "Grond"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hador the Golden-haired → Hador"
+ {:alias/key "Hador the Golden-haired → Hador"
   :alias/name "Hador the Golden-haired"
-  :alias/of   [:entry/name "Hador"]}
+  :alias/of [:entry/name "Hador"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Third House of the Edain → House of Hador"
+ {:alias/key "Third House of the Edain → House of Hador"
   :alias/name "Third House of the Edain"
-  :alias/of   [:entry/name "House of Hador"]}
+  :alias/of [:entry/name "House of Hador"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Men of Brethil → Haladin"
+ {:alias/key "Men of Brethil → Haladin"
   :alias/name "Men of Brethil"
-  :alias/of   [:entry/name "Haladin"]}
+  :alias/of [:entry/name "Haladin"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Lady Haleth → Haleth"
+ {:alias/key "Lady Haleth → Haleth"
   :alias/name "Lady Haleth"
-  :alias/of   [:entry/name "Haleth"]}
+  :alias/of [:entry/name "Haleth"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hathaldir the Young → Hathaldir"
+ {:alias/key "Hathaldir the Young → Hathaldir"
   :alias/name "Hathaldir the Young"
-  :alias/of   [:entry/name "Hathaldir"]}
+  :alias/of [:entry/name "Hathaldir"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "coimas → lembas"
+ {:alias/key "coimas → lembas"
   :alias/name "coimas"
-  :alias/of   [:entry/name "lembas"]}
+  :alias/of [:entry/name "lembas"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Maedhros the Tall → Maedhros"
+ {:alias/key "Maedhros the Tall → Maedhros"
   :alias/name "Maedhros the Tall"
-  :alias/of   [:entry/name "Maedhros"]}
+  :alias/of [:entry/name "Maedhros"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ruler of Arda → Manwë"
+ {:alias/key "Ruler of Arda → Manwë"
   :alias/name "Ruler of Arda"
-  :alias/of   [:entry/name "Manwë"]}
+  :alias/of [:entry/name "Manwë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Eastern March → March of Maedhros"
+ {:alias/key "Eastern March → March of Maedhros"
   :alias/name "Eastern March"
-  :alias/of   [:entry/name "March of Maedhros"]}
+  :alias/of [:entry/name "March of Maedhros"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Mardil the Faithful → Mardil"
+ {:alias/key "Mardil the Faithful → Mardil"
   :alias/name "Mardil the Faithful"
-  :alias/of   [:entry/name "Mardil"]}
+  :alias/of [:entry/name "Mardil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The Enemy → Melkor"
+ {:alias/key "The Enemy → Melkor"
   :alias/name "The Enemy"
-  :alias/of   [:entry/name "Melkor"]}
+  :alias/of [:entry/name "Melkor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Belegûr → Melkor"
+ {:alias/key "Belegûr → Melkor"
   :alias/name "Belegûr"
-  :alias/of   [:entry/name "Melkor"]}
+  :alias/of [:entry/name "Melkor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Belegurth → Melkor"
+ {:alias/key "Belegurth → Melkor"
   :alias/name "Belegurth"
-  :alias/of   [:entry/name "Melkor"]}
+  :alias/of [:entry/name "Melkor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Tasarinan → Nan-tathren"
+ {:alias/key "Tasarinan → Nan-tathren"
   :alias/name "Tasarinan"
-  :alias/of   [:entry/name "Nan-tathren"]}
+  :alias/of [:entry/name "Nan-tathren"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Nan-tasarion → Nan-tathren"
+ {:alias/key "Nan-tasarion → Nan-tathren"
   :alias/name "Nan-tasarion"
-  :alias/of   [:entry/name "Nan-tathren"]}
+  :alias/of [:entry/name "Nan-tathren"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Andúril → Narsil"
+ {:alias/key "Andúril → Narsil"
   :alias/name "Andúril"
-  :alias/of   [:entry/name "Narsil"]}
+  :alias/of [:entry/name "Narsil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Taur-na-Neldor → Neldoreth"
+ {:alias/key "Taur-na-Neldor → Neldoreth"
   :alias/name "Taur-na-Neldor"
-  :alias/of   [:entry/name "Neldoreth"]}
+  :alias/of [:entry/name "Neldoreth"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ring of Adamant → Nenya"
+ {:alias/key "Ring of Adamant → Nenya"
   :alias/name "Ring of Adamant"
-  :alias/of   [:entry/name "Nenya"]}
+  :alias/of [:entry/name "Nenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Nerdanel the Wise → Nerdanel"
+ {:alias/key "Nerdanel the Wise → Nerdanel"
   :alias/name "Nerdanel the Wise"
-  :alias/of   [:entry/name "Nerdanel"]}
+  :alias/of [:entry/name "Nerdanel"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Númenórë → Númenor"
+ {:alias/key "Númenórë → Númenor"
   :alias/name "Númenórë"
-  :alias/of   [:entry/name "Númenor"]}
+  :alias/of [:entry/name "Númenor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Araw → Oromë"
+ {:alias/key "Araw → Oromë"
   :alias/name "Araw"
-  :alias/of   [:entry/name "Oromë"]}
+  :alias/of [:entry/name "Oromë"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "High Eldarin → Quenya"
+ {:alias/key "High Eldarin → Quenya"
   :alias/name "High Eldarin"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Tongue of Valinor → Quenya"
+ {:alias/key "Tongue of Valinor → Quenya"
   :alias/name "Tongue of Valinor"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Speech of the Elves of Valinor → Quenya"
+ {:alias/key "Speech of the Elves of Valinor → Quenya"
   :alias/name "Speech of the Elves of Valinor"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Tongue of the Noldor → Quenya"
+ {:alias/key "Tongue of the Noldor → Quenya"
   :alias/name "Tongue of the Noldor"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "High Speech of the West → Quenya"
+ {:alias/key "High Speech of the West → Quenya"
   :alias/name "High Speech of the West"
-  :alias/of   [:entry/name "Quenya"]}
+  :alias/of [:entry/name "Quenya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Edhel → Sindar"
+ {:alias/key "Edhel → Sindar"
   :alias/name "Edhel"
-  :alias/of   [:entry/name "Sindar"]}
+  :alias/of [:entry/name "Sindar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Edhil → Sindar"
+ {:alias/key "Edhil → Sindar"
   :alias/name "Edhil"
-  :alias/of   [:entry/name "Sindar"]}
+  :alias/of [:entry/name "Sindar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Tongue of the Elves of Beleriand → Sindarin"
+ {:alias/key "Tongue of the Elves of Beleriand → Sindarin"
   :alias/name "Tongue of the Elves of Beleriand"
-  :alias/of   [:entry/name "Sindarin"]}
+  :alias/of [:entry/name "Sindarin"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Holy Mountain → Taniquetil"
+ {:alias/key "Holy Mountain → Taniquetil"
   :alias/name "Holy Mountain"
-  :alias/of   [:entry/name "Taniquetil"]}
+  :alias/of [:entry/name "Taniquetil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Mountain of Manwë → Taniquetil"
+ {:alias/key "Mountain of Manwë → Taniquetil"
   :alias/name "Mountain of Manwë"
-  :alias/of   [:entry/name "Taniquetil"]}
+  :alias/of [:entry/name "Taniquetil"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Sindacollo → Thingol"
+ {:alias/key "Sindacollo → Thingol"
   :alias/name "Sindacollo"
-  :alias/of   [:entry/name "Thingol"]}
+  :alias/of [:entry/name "Thingol"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hidden King → Thingol"
+ {:alias/key "Hidden King → Thingol"
   :alias/name "Hidden King"
-  :alias/of   [:entry/name "Thingol"]}
+  :alias/of [:entry/name "Thingol"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hidden King → Turgon"
+ {:alias/key "Hidden King → Turgon"
   :alias/name "Hidden King"
-  :alias/of   [:entry/name "Turgon"]}
+  :alias/of [:entry/name "Turgon"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Turgon the Wise → Turgon"
+ {:alias/key "Turgon the Wise → Turgon"
   :alias/name "Turgon the Wise"
-  :alias/of   [:entry/name "Turgon"]}
+  :alias/of [:entry/name "Turgon"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Uldor the Accursed → Uldor"
+ {:alias/key "Uldor the Accursed → Uldor"
   :alias/name "Uldor the Accursed"
-  :alias/of   [:entry/name "Uldor"]}
+  :alias/of [:entry/name "Uldor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ulfang the Black → Ulfang"
+ {:alias/key "Ulfang the Black → Ulfang"
   :alias/name "Ulfang the Black"
-  :alias/of   [:entry/name "Ulfang"]}
+  :alias/of [:entry/name "Ulfang"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "King of the Sea → Ulmo"
+ {:alias/key "King of the Sea → Ulmo"
   :alias/name "King of the Sea"
-  :alias/of   [:entry/name "Ulmo"]}
+  :alias/of [:entry/name "Ulmo"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Ones → Valar"
+ {:alias/key "Great Ones → Valar"
   :alias/name "Great Ones"
-  :alias/of   [:entry/name "Valar"]}
+  :alias/of [:entry/name "Valar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Rulers of Arda → Valar"
+ {:alias/key "Rulers of Arda → Valar"
   :alias/name "Rulers of Arda"
-  :alias/of   [:entry/name "Valar"]}
+  :alias/of [:entry/name "Valar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Lords of Valinor → Valar"
+ {:alias/key "Lords of Valinor → Valar"
   :alias/name "Lords of Valinor"
-  :alias/of   [:entry/name "Valar"]}
+  :alias/of [:entry/name "Valar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ever-young → Vána"
+ {:alias/key "Ever-young → Vána"
   :alias/name "Ever-young"
-  :alias/of   [:entry/name "Vána"]}
+  :alias/of [:entry/name "Vána"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Lady of the Stars → Varda"
+ {:alias/key "Lady of the Stars → Varda"
   :alias/name "Lady of the Stars"
-  :alias/of   [:entry/name "Varda"]}
+  :alias/of [:entry/name "Varda"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ring of Sapphire → Vilya"
+ {:alias/key "Ring of Sapphire → Vilya"
   :alias/name "Ring of Sapphire"
-  :alias/of   [:entry/name "Vilya"]}
+  :alias/of [:entry/name "Vilya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Vingilótë → Vingilot"
+ {:alias/key "Vingilótë → Vingilot"
   :alias/name "Vingilótë"
-  :alias/of   [:entry/name "Vingilot"]}
+  :alias/of [:entry/name "Vingilot"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Grey-cloak → Thingol"
+ {:alias/key "Grey-cloak → Thingol"
   :alias/name "Grey-cloak"
-  :alias/of   [:entry/name "Thingol"]}
+  :alias/of [:entry/name "Thingol"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Lórien → Irmo"
+ {:alias/key "Lórien → Irmo"
   :alias/name "Lórien"
-  :alias/of   [:entry/name "Irmo"]}
+  :alias/of [:entry/name "Irmo"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Peredhel → Half-elven"
+ {:alias/key "Peredhel → Half-elven"
   :alias/name "Peredhel"
-  :alias/of   [:entry/name "Half-elven"]}
+  :alias/of [:entry/name "Half-elven"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Peredhil → Half-elven"
+ {:alias/key "Peredhil → Half-elven"
   :alias/name "Peredhil"
-  :alias/of   [:entry/name "Half-elven"]}
+  :alias/of [:entry/name "Half-elven"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Grey-mantle → Thingol"
+ {:alias/key "Grey-mantle → Thingol"
   :alias/name "Grey-mantle"
-  :alias/of   [:entry/name "Thingol"]}
+  :alias/of [:entry/name "Thingol"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Westland → Númenor"
+ {:alias/key "Westland → Númenor"
   :alias/name "Westland"
-  :alias/of   [:entry/name "Númenor"]}
+  :alias/of [:entry/name "Númenor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Mountains of Shadow → Ered Wethrin"
+ {:alias/key "Mountains of Shadow → Ered Wethrin"
   :alias/name "Mountains of Shadow"
-  :alias/of   [:entry/name "Ered Wethrin"]}
+  :alias/of [:entry/name "Ered Wethrin"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ring of Fire → Narya"
+ {:alias/key "Ring of Fire → Narya"
   :alias/name "Ring of Fire"
-  :alias/of   [:entry/name "Narya"]}
+  :alias/of [:entry/name "Narya"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Hobbits → Periannath"
+ {:alias/key "Hobbits → Periannath"
   :alias/name "Hobbits"
-  :alias/of   [:entry/name "Periannath"]}
+  :alias/of [:entry/name "Periannath"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Fëanáro → Fëanor"
+ {:alias/key "Fëanáro → Fëanor"
   :alias/name "Fëanáro"
-  :alias/of   [:entry/name "Fëanor"]}
+  :alias/of [:entry/name "Fëanor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Tareldar → Eldar"
+ {:alias/key "Tareldar → Eldar"
   :alias/name "Tareldar"
-  :alias/of   [:entry/name "Eldar"]}
+  :alias/of [:entry/name "Eldar"]}
 
  ;; from the glossary headword ‘Straight Road, Straight Way’
- {:alias/key  "Straight Way → Straight Road"
+ {:alias/key "Straight Way → Straight Road"
   :alias/name "Straight Way"
-  :alias/of   [:entry/name "Straight Road"]}
+  :alias/of [:entry/name "Straight Road"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ents → Shepherds of the Trees"
+ {:alias/key "Ents → Shepherds of the Trees"
   :alias/name "Ents"
-  :alias/of   [:entry/name "Shepherds of the Trees"]}
+  :alias/of [:entry/name "Shepherds of the Trees"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Isle of Balar → Balar"
+ {:alias/key "Isle of Balar → Balar"
   :alias/name "Isle of Balar"
-  :alias/of   [:entry/name "Balar"]}
+  :alias/of [:entry/name "Balar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Isle of Almaren → Almaren"
+ {:alias/key "Isle of Almaren → Almaren"
   :alias/name "Isle of Almaren"
-  :alias/of   [:entry/name "Almaren"]}
+  :alias/of [:entry/name "Almaren"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Gwareth → Amon Gwareth"
+ {:alias/key "Gwareth → Amon Gwareth"
   :alias/name "Gwareth"
-  :alias/of   [:entry/name "Amon Gwareth"]}
+  :alias/of [:entry/name "Amon Gwareth"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Dark Years → Black Years"
+ {:alias/key "Dark Years → Black Years"
   :alias/name "Dark Years"
-  :alias/of   [:entry/name "Black Years"]}
+  :alias/of [:entry/name "Black Years"]}
 
  ;; glossary headword (page refs only); folded into Black Years
- {:alias/key         "Days of Flight → Black Years"
-  :alias/name        "Days of Flight"
-  :alias/of          [:entry/name "Black Years"]
-  :alias/page        [277]
-  :alias/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
+ {:alias/key "Days of Flight → Black Years"
+  :alias/name "Days of Flight"
+  :alias/of [:entry/name "Black Years"]
+  :alias/page [277]
+  :alias/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Curse of Mandos → Doom of the Noldor"
+ {:alias/key "Curse of Mandos → Doom of the Noldor"
   :alias/name "Curse of Mandos"
-  :alias/of   [:entry/name "Doom of the Noldor"]}
+  :alias/of [:entry/name "Doom of the Noldor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "The One → Eru Ilúvatar"
+ {:alias/key "The One → Eru Ilúvatar"
   :alias/name "The One"
-  :alias/of   [:entry/name "Eru Ilúvatar"]}
+  :alias/of [:entry/name "Eru Ilúvatar"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Flame Imperishable → Secret Fire"
+ {:alias/key "Flame Imperishable → Secret Fire"
   :alias/name "Flame Imperishable"
-  :alias/of   [:entry/name "Secret Fire"]}
+  :alias/of [:entry/name "Secret Fire"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Imperishable Flame → Secret Fire"
+ {:alias/key "Imperishable Flame → Secret Fire"
   :alias/name "Imperishable Flame"
-  :alias/of   [:entry/name "Secret Fire"]}
+  :alias/of [:entry/name "Secret Fire"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Doom of Mandos → Doom of the Noldor"
+ {:alias/key "Doom of Mandos → Doom of the Noldor"
   :alias/name "Doom of Mandos"
-  :alias/of   [:entry/name "Doom of the Noldor"]}
+  :alias/of [:entry/name "Doom of the Noldor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Ithil → Moon"
+ {:alias/key "Ithil → Moon"
   :alias/name "Ithil"
-  :alias/of   [:entry/name "Moon"]}
+  :alias/of [:entry/name "Moon"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Two Trees → Two Trees of Valinor"
+ {:alias/key "Two Trees → Two Trees of Valinor"
   :alias/name "Two Trees"
-  :alias/of   [:entry/name "Two Trees of Valinor"]}
+  :alias/of [:entry/name "Two Trees of Valinor"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Worms → Dragons"
+ {:alias/key "Great Worms → Dragons"
   :alias/name "Great Worms"
-  :alias/of   [:entry/name "Dragons"]}
+  :alias/of [:entry/name "Dragons"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Great Eagles → Eagles"
+ {:alias/key "Great Eagles → Eagles"
   :alias/name "Great Eagles"
-  :alias/of   [:entry/name "Eagles"]}
+  :alias/of [:entry/name "Eagles"]}
 
  ;; added by hand; not a glossary headword (singular / adjective)
- {:alias/key  "Númenórean → Númenóreans"
+ {:alias/key "Númenórean → Númenóreans"
   :alias/name "Númenórean"
-  :alias/of   [:entry/name "Númenóreans"]}
+  :alias/of [:entry/name "Númenóreans"]}
 
  ;; added by hand; not a glossary headword (singular)
- {:alias/key  "Silmaril → Silmarils"
+ {:alias/key "Silmaril → Silmarils"
   :alias/name "Silmaril"
-  :alias/of   [:entry/name "Silmarils"]}
+  :alias/of [:entry/name "Silmarils"]}
 
  ;; added by hand; not a glossary headword (singular)
- {:alias/key  "Easterling → Easterlings"
+ {:alias/key "Easterling → Easterlings"
   :alias/name "Easterling"
-  :alias/of   [:entry/name "Easterlings"]}
+  :alias/of [:entry/name "Easterlings"]}
 
  ;; added by hand; not a glossary headword (singular of Elf-friends)
- {:alias/key  "Elf-friend → Atani"
+ {:alias/key "Elf-friend → Atani"
   :alias/name "Elf-friend"
-  :alias/of   [:entry/name "Atani"]}
+  :alias/of [:entry/name "Atani"]}
 
  ;; added by hand; not a glossary headword (Voronwë’s name for them)
- {:alias/key  "Havens of Círdan → Havens of the Falas"
+ {:alias/key "Havens of Círdan → Havens of the Falas"
   :alias/name "Havens of Círdan"
-  :alias/of   [:entry/name "Havens of the Falas"]}
+  :alias/of [:entry/name "Havens of the Falas"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Lisgardh → Havens of Sirion"
+ {:alias/key "Lisgardh → Havens of Sirion"
   :alias/name "Lisgardh"
-  :alias/of   [:entry/name "Havens of Sirion"]}
+  :alias/of [:entry/name "Havens of Sirion"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Havens of the Ships → Havens of Sirion"
+ {:alias/key "Havens of the Ships → Havens of Sirion"
   :alias/name "Havens of the Ships"
-  :alias/of   [:entry/name "Havens of Sirion"]}
+  :alias/of [:entry/name "Havens of Sirion"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Sirion’s Haven → Havens of Sirion"
+ {:alias/key "Sirion’s Haven → Havens of Sirion"
   :alias/name "Sirion’s Haven"
-  :alias/of   [:entry/name "Havens of Sirion"]}
+  :alias/of [:entry/name "Havens of Sirion"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Siriombar → Havens of Sirion"
+ {:alias/key "Siriombar → Havens of Sirion"
   :alias/name "Siriombar"
-  :alias/of   [:entry/name "Havens of Sirion"]}
+  :alias/of [:entry/name "Havens of Sirion"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Three Rings → Three Rings of the Elves"
+ {:alias/key "Three Rings → Three Rings of the Elves"
   :alias/name "Three Rings"
-  :alias/of   [:entry/name "Three Rings of the Elves"]}
+  :alias/of [:entry/name "Three Rings of the Elves"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Seven Dwarf-rings → Seven Rings of the Dwarves"
+ {:alias/key "Seven Dwarf-rings → Seven Rings of the Dwarves"
   :alias/name "Seven Dwarf-rings"
-  :alias/of   [:entry/name "Seven Rings of the Dwarves"]}
+  :alias/of [:entry/name "Seven Rings of the Dwarves"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Nine Rings → Nine Rings of Men"
+ {:alias/key "Nine Rings → Nine Rings of Men"
   :alias/name "Nine Rings"
-  :alias/of   [:entry/name "Nine Rings of Men"]}
+  :alias/of [:entry/name "Nine Rings of Men"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "Fading Years → Third Age"
+ {:alias/key "Fading Years → Third Age"
   :alias/name "Fading Years"
-  :alias/of   [:entry/name "Third Age"]}
+  :alias/of [:entry/name "Third Age"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "First Battle of Beleriand → First Battle"
+ {:alias/key "First Battle of Beleriand → First Battle"
   :alias/name "First Battle of Beleriand"
-  :alias/of   [:entry/name "First Battle"]}
+  :alias/of [:entry/name "First Battle"]}
 
  ;; added by hand; not a glossary headword
- {:alias/key  "War of Wrath → Great Battle"
+ {:alias/key "War of Wrath → Great Battle"
   :alias/name "War of Wrath"
-  :alias/of   [:entry/name "Great Battle"]}
+  :alias/of [:entry/name "Great Battle"]}
 
  ;; added by hand; not a glossary headword (singular)
- {:alias/key  "Vala → Valar"
+ {:alias/key "Vala → Valar"
   :alias/name "Vala"
-  :alias/of   [:entry/name "Valar"]}]
+  :alias/of [:entry/name "Valar"]}]
