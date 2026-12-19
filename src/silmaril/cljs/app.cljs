@@ -26,7 +26,7 @@
             ^{:key (:chapter/position c)} [chapter-item c])
           chapters)]))
 
-(defn make-links [description]
+(defn making-links [description]
   (->> (str/split description #"_")
        (map-indexed (fn [idx e] (if (odd? idx)
                                   {:link e}
@@ -41,7 +41,7 @@
     (swap! state update-in [:expanded block-name] (fnil conj #{}) entry)))
 
 (defn description-with-links [block-name description]
-  (let [links (make-links description)]
+  (let [links (making-links description)]
     [:p (map-indexed
          (fn [idx s]
            (if (:link s)
