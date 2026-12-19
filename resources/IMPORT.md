@@ -8,7 +8,6 @@
 | `resources/data/chapters.edn` | One entity per chapter. |
 | `resources/data/batch-NN.edn` | Glossary entries (from index pages 304–345) in order, split across 12 files. |
 | `resources/data/aliases.edn` | Glossary aliases: "See X" or "Nickname for Y". |
-| `resources/data/ages.edn` | Ages that have no glossary entry (Days Before Days, Second Age, Third Age). |
 | `src/silmaril/load.clj` | Loads `resources` data into local Datomic db: `clojure -M -m silmaril.load` |
 
 ## Load order

@@ -13,20 +13,6 @@
                       [:chapter/name "Of the Flight of the Noldor"]
                       [:chapter/name "Of the Noldor in Beleriand"]]}
 
- ;; Taken from Tolkien Gateway; pages from alias Elder Days
- {:entry/name       "First Age"
-  :entry/type       :entry.type/age
-  :entry/description "The First Age was the longest of the recorded ages of _Middle-earth_, and its events were chronicled between the coming of the Elder _Children of Ilúvatar_ into the world and the Downfall of _Angband_."
-  :entry/page       [18 26 93 104 198 200 220 223 231 282 291]
-  :entry/appears-in [[:chapter/name "Valaquenta"]
-                    [:chapter/name "Of the Beginning of Days"]
-                    [:chapter/name "Of Men"]
-                    [:chapter/name "Of the Return of the Noldor"]
-                    [:chapter/name "Of Túrin Turambar"]
-                    [:chapter/name "Of the Ruin of Doriath"]
-                    [:chapter/name "Of Tuor and the Fall of Gondolin"]
-                    [:chapter/name "Of the Rings of Power and the Third Age"]]}
-
  ;; Taken from Tolkien Gateway; pages from the Battles of Beleriand headword
  {:entry/name        "First Battle"
   :entry/type        :entry.type/event

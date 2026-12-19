@@ -54,13 +54,6 @@
                       [:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  ;; Taken from Tolkien Gateway; not a glossary headword; reference only (no page refs)
- {:entry/name        "Second Age"
-  :entry/type        :entry.type/age
-  :entry/description "The Second Age, often abbreviated to S.A., began after the destruction of _Beleriand_ in the _War of Wrath_, and the execution and subsequent expulsion of _Morgoth_ from _Eä_ into the Void."
-  :entry/appears-in  [[:chapter/name "Akallabêth"]
-                      [:chapter/name "Of the Rings of Power and the Third Age"]]}
-
- ;; Taken from Tolkien Gateway; not a glossary headword; reference only (no page refs)
  {:entry/name        "Secret Fire"
   :entry/type        :entry.type/thing
   :entry/description "The Secret Fire was _Eru Ilúvatar_’s mysterious power of creation."
@@ -427,12 +420,6 @@
                       [:chapter/name "Of the Ruin of Doriath"]
                       [:chapter/name "Of Tuor and the Fall of Gondolin"]
                       [:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
-
- ;; Taken from Tolkien Gateway; not a glossary headword; reference only (no page refs)
- {:entry/name        "Third Age"
-  :entry/type        :entry.type/age
-  :entry/description "The Third Age, often abbreviated to T.A., began after the first downfall of _Sauron_, when he was defeated by the _Last Alliance_ of _Elves_ and _Men_ following the downfall of _Númenor_.\n\nThis age was characterized by the rise and decline of the exiled _Númenórean_ kingdoms, in contrast to the slow recovery of _Sauron_’s power. In the meantime the _Elves_, _Dwarves_ and other peoples did little new; the Age marked the waning of the _Elves_."
-  :entry/appears-in  [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name        "Thorondor"
   :entry/type        :entry.type/animal

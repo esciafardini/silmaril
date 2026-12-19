@@ -32,13 +32,6 @@
                       [:chapter/name "Of the Coming of Men into the West"]
                       [:chapter/name "Of Túrin Turambar"]]}
 
- ;; Taken from Tolkien Gateway; not a glossary headword; reference only (no page refs)
- {:entry/name        "Days Before Days"
-  :entry/type        :entry.type/age
-  :entry/description "The Days Before Days were three thousand and five hundred Valian Years that passed ere the measurement of time first known to the _Eldar_ began with the flowering of the _Two Trees of Valinor_."
-  :entry/appears-in  [[:chapter/name "Of the Beginning of Days"]
-                      [:chapter/name "Of Aulë and Yavanna"]]}
-
  {:entry/name        "Denethor"
   :entry/type        :entry.type/character
   :character/race    [{:entry/name "Elves"}]
