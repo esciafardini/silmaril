@@ -10,21 +10,25 @@
 (defn load-chapters! []
   (swap! state assoc :chapters (model/get-all-chapters)))
 
-(defn load-entries-for-chapter! [chapter-num]
-  (swap! state assoc :entries (model/find-entries-for-chapter chapter-num)))
+(defn load-entries-for-chapter! [{:keys [chapter-number chapter-name]}]
+  (swap! state assoc :entries (model/find-entries-for-chapter chapter-number chapter-name)))
 
 (defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
   [:li
-   {:on-click (fn [_e]
-                (load-entries-for-chapter! position))}
+   {:class "clickable"
+    :style {:padding "8px"}
+    :on-click (fn [_e]
+                (load-entries-for-chapter! {:chapter-number position :chapter-name chapter-name}))}
    [:span chapter-name] [:small " (p " start-page ")"]])
 
 (defn chapter-list []
   (let [{:keys [chapters]} @state]
-    [:ol (map
-          (fn [c]
-            ^{:key (:chapter/position c)} [chapter-item c])
-          chapters)]))
+    [:ol {:style {:font-family "Metamorphous, serif"
+                  :font-size "18px"}}
+     (map
+      (fn [c]
+        ^{:key (:chapter/position c)} [chapter-item c])
+      chapters)]))
 
 (defn making-links [description]
   (->> (str/split description #"_")
@@ -33,9 +37,6 @@
                                   e)))
        vec))
 
-(model/find-entry "Ainur")
-;; Look up a linked entry (name or alias) and append it to the block it was clicked in.
-;; A ref already shown in that block is not looked up again.
 (defn load-linked-entry! [block-name link-text]
   (let [entry (model/find-entry link-text)]
     (swap! state update-in [:expanded block-name] (fnil conj #{}) entry)))
@@ -46,44 +47,51 @@
          (fn [idx s]
            (if (:link s)
              [:span {:key idx
+                     :class "clickable"
                      :style {:color "purple"}
                      :on-click (fn [_e]
-                                 (print block-name)
-                                 (print s)
                                  (load-linked-entry! block-name (:link s)))}
               (:link s)]
              [:span {:key idx} s]))
          links)]))
 
-;; Race(s) of a character, shown after its type; nothing for other entries.
 (defn races-line [races]
   (when (seq races)
     [:i " (" (str/join ", " races) ")"]))
 
-;; A linked entry shown inside a block; its own links append more entries to the same block.
+(defn entry-details [heading block-name entry]
+  [:<>
+   [heading (:name entry)]
+   [:i (str/capitalize (:entry-type entry))]
+   [races-line (:races entry)]
+   [description-with-links block-name (:description entry)]
+   (when (seq (:aliases entry))
+     [:p (str "aka " (str/join ", " (:aliases entry)))])])
+
 (defn linked-entry [block-name entry]
   [:div {:style {:margin "0 0 20px 20px"
                  :padding-left "10px"
                  :border-left "3px solid purple"}}
-   [:<>
-    [:h3 (:name entry)]
-    [:i (:entry-type entry)]
-    [races-line (:races entry)]
-    (description-with-links block-name (:description entry))]])
+   [entry-details :h3 block-name entry]])
 
 (defn entries-list []
-  (let [{:keys [entries expanded]} @state]
-    [:div
+  (let [{:keys [entries expanded]} @state
+        {:keys [chapter-number chapter-name]} (first entries)]
+    [:div {:style {:font-family "Newsreader, serif"
+                   :font-size "20px"}}
+     [:h2 {:style {:font-family "Metamorphous, serif"
+                   :color "#2e5e3e"
+                   :font-weight "normal"
+                   ;; pulled up toward the title so the gaps above and below look even
+                   :margin "-16px 0 40px"}}
+      (str "Chapter " chapter-number ": " chapter-name)]
      (map (fn [entry]
             [:div {:key (:name entry)
                    :style {:padding "0 100px 40px 100px"
-                           :border "1px solid #333333"}}
-             [:h2 (:name entry)]
-             [:i (str/capitalize (:entry-type entry))]
-             [races-line (:races entry)]
-             [description-with-links (:name entry) (:description entry)]
-             (when (seq (:aliases entry))
-               [:p (str "aka " (str/join ", " (:aliases entry)))])
+                           :border "1px solid #333333"
+                           ;; overlap the previous entry's border
+                           :margin-top "-1px"}}
+             [entry-details :h2 (:name entry) entry]
              (print expanded)
              (for [linked (get expanded (:name entry))]
                ^{:key (:name linked)} [linked-entry (:name entry) linked])
@@ -92,8 +100,12 @@
 
 (defn app []
   (let [{:keys [entries]} @state]
-    [:main
-     [:h1 "The Silmarillion"]
+    [:main {:style {:padding "24px 48px"}}
+     [:h1 {:style {:font-family "Aniron, serif"
+                   :font-weight "normal"
+                   :font-size "48px"
+                   :margin-top 0}}
+      "The Silmarillion"]
      (if (seq entries)
        [entries-list]
        [chapter-list])]))

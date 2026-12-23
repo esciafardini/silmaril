@@ -14,7 +14,7 @@ Everything is in cljs (no datomic, no clojure back-end)
 The entire graph is held in front-end state
 
 ## LLM Usage Disclosure
-The aim of this project is to learn Datomic/Datalog & build a personal tool for reading the Silmarillion while keeping LLM usage at a minimum.
+The aim of this project is to learn Datalog & build a personal tool for reading the Silmarillion while keeping LLM usage at a minimum.
 
 I used Claude to scan the glossary pages of the Silmarillion and convert each entry into EDN & to build the initial project boilerplate.
 

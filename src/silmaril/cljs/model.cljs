@@ -12,6 +12,9 @@
                  to []}}]
   (process-fn (into to xform (apply d/q query @db/conn args))))
 
+;; the basic way to query:
+;;  (d/q '{:find []...} @db/conn "args")
+
 (def chapter-pattern
   [:chapter/position
    :chapter/name
@@ -23,10 +26,16 @@
   [{:chapter/keys [start-page last-page] :as chapter}]
   (assoc chapter :chapter/pages (vec (range start-page (inc last-page)))))
 
+;; How `pull` works:
+;; It separates the data `?c`
+;;  from the shape `chapter-pattern`
+
+;; the $ is the table/data-set
+
 ;; chapters in order
 (defn get-all-chapters []
-  (query '{:find [(pull ?c pattern)]
-           :in [$ pattern]
+  (query '{:find [(pull ?c chapter-pattern)]
+           :in [$ chapter-pattern]
            :where [[?c :chapter/position]]}
          {:args [chapter-pattern]
           :xform (map first)
@@ -63,95 +72,45 @@
     [(entry-type ?e ?type)
      [?e :entry/type ?type]]])
 
-(def alias-rules
-  '[;; aliases for main entry
-    [(aliases ?name ?alias)
-     [?e :entry/name ?name]
-     [?a :alias/of ?e]
-     [?a :alias/name ?alias]]
-    ;; aliases of aliases
-    [(aliases ?name ?alias)
-     [?b :alias/name ?name]
-     [?b :alias/of ?e]
-     [?a :alias/of ?e]
-     [?a :alias/name ?alias]
-     [(not= ?alias ?name)]]
-    ;; include main entry for aliases of alias
-    [(aliases ?name ?alias)
-     [?b :alias/name ?name]
-     [?b :alias/of ?e]
-     [?e :entry/name ?alias]]])
+(defn build-entry-map [[entry page]]
+  (let [aliases (into #{} (map :alias/name) (:alias/_of entry))
+        races (mapv :entry/name (:character/race entry))]
+    (cond-> {:name (:entry/name entry)
+             :description (:entry/description entry)
+             :entry-type (name (:entry/type entry))}
+      (seq aliases) (assoc :aliases aliases)
+      (seq races) (assoc :races races)
+      page (assoc :lowest-page page))))
 
-(defn find-other-names
-  "Find all aliases for an entry - works for aliases as well - hence `other names`"
-  [entry-name]
-  (query '{:find [?alias]
-           :in [$ % ?name]
-           :where [(aliases ?name ?alias)]}
-         {:args [alias-rules entry-name]
-          :xform (map first)
-          :to #{}}))
+(def entry-pattern
+  [:entry/name
+   :entry/description
+   :entry/type
+   :entry/page
+   {:character/race [:entry/name]} ; forward: character -> race
+   {:alias/_of [:alias/name]}]) ; backward: name -> alias  
 
-(defn find-races
-  "Names of the race entries a character belongs to (empty for non-characters)."
-  [entry-name]
-  (query '{:find [?race]
-           :in [$ ?name]
-           :where [[?e :entry/name ?name]
-                   [?e :character/race ?r]
-                   [?r :entry/name ?race]]}
-         {:args [entry-name]
-          :xform (map first)
-          :to (sorted-set)}))
-
-;;xform fn
-(defn build-entry-map [[entry-name desc entry-type & [page]]]
-  (let [aliases (find-other-names entry-name)
-        races (find-races entry-name)]
-    (cond-> {:name entry-name
-             :description desc
-             :entry-type (name entry-type)}
-      (seq aliases)
-      (assoc :aliases aliases)
-      (seq races)
-      (assoc :races races)
-      page
-      (assoc :lowest-page page))))
-
-(defn find-entries-for-chapter [chapter-number]
-  (query '{:find [?name ?description ?entry-type (min ?page)]
-           :in [$ % ?chap-num]
+(defn find-entries-for-chapter [chapter-number chapter-name]
+  (query '{:find [(pull ?e pattern) (min ?page)]
+           :in [$ % pattern ?chap-num]
            :where [(entry-type ?e ?entry-type)
                    (name-and-description ?e ?name ?description)
                    (lowest-page-in-chapter ?e ?c ?page)
                    [?e :entry/appears-in ?c]
                    [?c :chapter/position ?chap-num]]}
-         {:args [entry-rules chapter-number]
+         {:args [entry-rules entry-pattern chapter-number]
           :to [{:context? true
-                :chapter chapter-number}]
+                :chapter-name chapter-name
+                :chapter-number chapter-number}]
           :xform (map build-entry-map)
           :process-fn #(sort-by :lowest-page %)}))
 
-(defn find-entries-for-page [page-number]
-  (query '{:find [?name ?description ?entry-type]
-           :in [$ % ?page-num]
-           :where [(entry-type ?e ?entry-type)
-                   (name-and-description ?e ?name ?description)
-                   [?e :entry/page ?page-num]]}
-         {:args [entry-rules page-number]
-          :to [{:context? true
-                :page page-number}]
-          :xform (comp (map build-entry-map))
-          :process-fn #(sort-by :name %)}))
-
 ;; find a single entry from name
 (defn find-entry [entry-name]
-  (query '{:find [?name ?description ?entry-type]
-           :in [$ % ?lookup]
-           :where [(entry-by-name ?e ?lookup)
-                   (entry-type ?e ?entry-type)
-                   (name-and-description ?e ?name ?description)]}
-         {:args [entry-rules entry-name]
+  (query '{:find [(pull ?e pattern)]
+           :in [$ % pattern ?lookup]
+           :where [(entry-by-name ?e ?lookup)]}
+         {:args [entry-rules entry-pattern entry-name]
           :to {:redirected-from entry-name}
           :process-fn (fn [{entry-name :name :keys [redirected-from] :as entry}]
                         (cond-> entry
@@ -161,13 +120,9 @@
 
 ;; Testing Testing
 (comment
-  (find-other-names "Melkor")
-  (find-other-names "Morgoth")
   (find-entry "Morgoth")
   (find-entry "Melkor")
   (find-entry "Túna")
   (find-entry "Calacirya")
-  (find-entries-for-chapter 1)
-  (find-entries-for-page 4)
   (get-chapter 9)
   (get-all-chapters))
