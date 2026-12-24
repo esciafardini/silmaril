@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Aniron";
+  src: url("https://fonts.cdnfonts.com/s/8292/anirm___.woff") format("woff");
+}
+
+main { padding: 24px 48px; }
+
+.title {
+  font-family: "Aniron", serif;
+  font-weight: normal;
+  font-size: 48px;
+  margin-top: 0;
+}
+
+.clickable { cursor: pointer; }
+.clickable:hover { color: purple; text-decoration: underline; }
+.clickable::marker { color: black; }
+
+/* Chapter list */
+.chapter-list {
+  font-family: "Metamorphous", serif;
+  font-size: 18px;
+}
+
+.chapter-item { padding: 8px; }
+
+/* Chapter view */
+.entries-list {
+  font-family: "Newsreader", serif;
+  font-size: 20px;
+}
+
+.chapter-heading {
+  font-family: "Metamorphous", serif;
+  color: #2e5e3e;
+  font-weight: normal;
+  /* pulled up toward the title so the gaps above and below look even */
+  margin: -16px 0 40px;
+}
+
+.entry {
+  padding: 0 100px 40px 100px;
+  border: 1px solid #333333;
+  /* overlap the previous entry's border */
+  margin-top: -1px;
+}
+
+.entry-link { color: purple; }
+
+.linked-entry {
+  margin: 0 0 20px 20px;
+  padding-left: 10px;
+  border-left: 3px solid purple;
+}
+
+.sticky {
+  position: sticky;
+  top: 20px;
+  margin-left: auto; /* Pushes the element to the right edge */
+  margin-right: 15px; 
+  margin-bottom: 15px; /* margin, not padding: the white background would cover the entry border */
+  background: white;
+  width: fit-content; /* Shrink to the text so it sits flush right */
+  z-index: 100;
+}
