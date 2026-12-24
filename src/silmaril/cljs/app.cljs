@@ -48,10 +48,6 @@
              [:span {:key idx} s]))
          links)]))
 
-(defn race-display [races]
-  (when (seq races)
-    [:i " (" (str/join ", " races) ")"]))
-
 (defn sub-header [entry-type lowest-page aliases]
   [:div
    [:small (str/capitalize entry-type)
@@ -60,9 +56,10 @@
 
 (defn just-the-display [header entry on-select]
   [:<>
-   [header (:name entry)]
+   [header
+    (:name entry)
+    (when (seq (:races entry)) (str " (" (str/join ", " (:races entry)) ")"))]
    [sub-header (:entry-type entry) (:lowest-page entry) (:aliases entry)]
-   [race-display (:races entry)]
    [description-with-links entry on-select]])
 
 (defn linked-entry [sub-entry on-select]

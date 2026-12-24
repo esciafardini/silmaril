@@ -72,6 +72,12 @@
     [(entry-type ?e ?type)
      [?e :entry/type ?type]]])
 
+(def race->singular
+  {"Men" "Human"
+   "Dwarves" "Dwarf"
+   "Elves" "Elf"
+   "Ainur" "Ainu"})
+
 (defn build-entry-map [[entry page]]
   (let [aliases (into #{} (map :alias/name) (:alias/_of entry))
         races (mapv :entry/name (:character/race entry))]
@@ -79,7 +85,7 @@
              :description (:entry/description entry)
              :entry-type (name (:entry/type entry))}
       (seq aliases) (assoc :aliases aliases)
-      (seq races) (assoc :races races)
+      (seq races) (assoc :races (mapv (fn [race] (get race->singular race)) races))
       page (assoc :lowest-page page))))
 
 (def entry-pattern
