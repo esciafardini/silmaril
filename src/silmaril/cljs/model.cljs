@@ -62,6 +62,7 @@
   {"Men" "Human"
    "Dwarves" "Dwarf"
    "Elves" "Elf"
+   "Valar" "Vala"
    "Ainur" "Ainu"})
 
 (defn build-entry-map [[entry page]]
