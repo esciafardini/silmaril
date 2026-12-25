@@ -3,7 +3,8 @@
             [reagent.core :as r]
             [reagent.dom.client :as rdc]
             [silmaril.cljs.db :as db]
-            [silmaril.cljs.model :as model]))
+            [silmaril.cljs.model :as model]
+            [silmaril.cljs.nav :as nav]))
 
 (def fucking-obliterate {:page :chapter-list}) ;; full brain reset
 
@@ -12,14 +13,16 @@
 (defn load-chapters! [state]
   (swap! state into (model/get-all-chapters)))
 
-(defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
+(defn go-to-chapter! [{:chapter/keys [position] chapter-name :chapter/name}]
+  (swap! current-page
+         assoc
+         :page :chapter-view
+         :chapter-num position
+         :chapter-name chapter-name))
+
+(defn chapter-item [{:chapter/keys [start-page] chapter-name :chapter/name :as chapter}]
   [:li.chapter-item.clickable
-   {:on-click
-    #(swap! current-page
-            assoc
-            :page :chapter-view
-            :chapter-num position
-            :chapter-name chapter-name)}
+   {:on-click #(go-to-chapter! chapter)}
    [:span chapter-name] [:small " (p " start-page ")"]])
 
 (defn chapter-list [chapters]
@@ -90,8 +93,20 @@
 (defn chapter-heading [chapter-number chapter-name]
   [:h2.chapter-heading (str "Chapter " chapter-number ": " chapter-name)])
 
-(defn chapter-details [chapter-number chapter-name]
+(defn chapter-arrow [symbol label chapter]
+  [:button.chapter-arrow
+   {:disabled (nil? chapter)
+    :aria-label label
+    :title (:chapter/name chapter)
+    :on-click #(go-to-chapter! chapter)}
+   symbol])
+
+(defn chapter-details [chapters chapter-number chapter-name]
   [:div.entries-list
+   (let [by-position (into {} (map (juxt :chapter/position identity)) chapters)]
+     [:div.chapter-nav
+      [chapter-arrow "←" "Previous chapter" (by-position (dec chapter-number))]
+      [chapter-arrow "→" "Next chapter" (by-position (inc chapter-number))]])
    [chapter-heading chapter-number chapter-name]
    [entries-for-chapter chapter-number chapter-name]])
 
@@ -99,7 +114,9 @@
   (let [chapters (r/atom [])]
     (r/create-class
      {:display-name "main-app-component"
-      :component-did-mount #(load-chapters! chapters)
+      :component-did-mount (fn [_] 
+                             (nav/initialize-page)
+                             (load-chapters! chapters))
       :reagent-render
       (fn []
         [:main
@@ -109,7 +126,9 @@
            [chapter-list @chapters]
 
            (= (:page @current-page) :chapter-view)
-           [chapter-details (:chapter-num @current-page) (:chapter-name @current-page)]
+           ;; keyed so opened links don't carry over between chapters
+           ^{:key (:chapter-num @current-page)}
+           [chapter-details @chapters (:chapter-num @current-page) (:chapter-name @current-page)]
 
            :else
            [:div "HOW DID YOU GET HERE - YOU SHOULD NEVER. Be. HERE...."])])})))

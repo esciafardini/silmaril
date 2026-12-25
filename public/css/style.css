@@ -10,6 +10,7 @@ main { padding: 24px 48px; }
   font-weight: normal;
   font-size: 48px;
   margin-top: 0;
+  text-align: center;
 }
 
 .clickable { cursor: pointer; }
@@ -30,13 +31,40 @@ main { padding: 24px 48px; }
   font-size: 20px;
 }
 
+.chapter-nav {
+  position: sticky;
+  top: 20px;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  /* top: pulled up toward the title so the gaps above and below look even
+     bottom: cancels the height so the heading sits between the arrows */
+  margin: -16px 0 -40px;
+  pointer-events: none; /* only the arrows are clickable, not the strip between */
+}
+
 .chapter-heading {
   font-family: "Metamorphous", serif;
   color: #2e5e3e;
   font-weight: normal;
-  /* pulled up toward the title so the gaps above and below look even */
-  margin: -16px 0 40px;
+  text-align: center;
+  line-height: 40px;
+  margin: 0 0 40px;
+  padding: 0 64px; /* room for the arrows */
 }
+
+.chapter-arrow {
+  background: none;
+  border: none;
+  color: #2e5e3e;
+  font-size: 32px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.chapter-arrow:hover { color: purple; }
+.chapter-arrow:disabled { color: #cccccc; cursor: default; }
 
 .entry {
   padding: 0 100px 40px 100px;
