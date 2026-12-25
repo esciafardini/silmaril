@@ -21,11 +21,6 @@
    :chapter/start-page
    :chapter/last-page])
 
-(defn pages-in-chapter
-  "Assoc the set of pages in chapter (for later comparison)"
-  [{:chapter/keys [start-page last-page] :as chapter}]
-  (assoc chapter :chapter/pages (vec (range start-page (inc last-page)))))
-
 ;; How `pull` works:
 ;; It separates the data `?c`
 ;;  from the shape `chapter-pattern`
@@ -40,15 +35,6 @@
          {:args [chapter-pattern]
           :xform (map first)
           :process-fn #(sort-by :chapter/position %)}))
-
-(defn get-chapter [chap-num]
-  (query '{:find [(pull ?c pattern)]
-           :in [$ pattern ?chap-num]
-           :where [[?c :chapter/position ?chap-num]]}
-         {:args [chapter-pattern chap-num]
-          :xform (comp (map first)
-                       (map pages-in-chapter))
-          :to {}}))
 
 (def entry-rules
   '[[(name-and-description ?e ?name ?description)
@@ -111,6 +97,18 @@
           :xform (map build-entry-map)
           :process-fn #(sort-by :lowest-page %)}))
 
+(defn find-entries-for-page [page-number]
+  (query '{:find [(pull ?e pattern)]
+           :in [$ % pattern ?page-num]
+           :where [(entry-type ?e ?entry-type)
+                   (name-and-description ?e ?name ?description)
+                   [?e :entry/page ?page-num]]}
+         {:args [entry-rules entry-pattern page-number]
+          :to [{:context? true
+                :page page-number}]
+          :xform (map build-entry-map)
+          :process-fn #(sort-by :name %)}))
+
 ;; find a single entry from name
 (defn find-entry [entry-name]
   (query '{:find [(pull ?e pattern)]
@@ -127,8 +125,8 @@
 ;; Testing Testing
 (comment
   (find-entry "Morgoth")
+  (find-entries-for-page 3)
   (find-entry "Melkor")
   (find-entry "Túna")
   (find-entry "Calacirya")
-  (get-chapter 9)
   (get-all-chapters))
