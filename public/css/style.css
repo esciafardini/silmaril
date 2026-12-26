@@ -78,3 +78,21 @@ main { padding: 24px 48px; }
   padding-left: 10px;
   border-left: 3px solid purple;
 }
+
+/* Phones: text runs the full width, minus a small gutter */
+@media (max-width: 600px) {
+  body { margin: 0; }
+  main { padding: 16px 0; }
+  .title { font-size: clamp(24px, 8vw, 48px); }
+  .chapter-list { font-size: 16px; padding: 0 12px 0 44px; } /* left: room for the numbers */
+  .entries-list { font-size: 17px; }
+  .chapter-item { padding: 8px 0; }
+  .chapter-heading { padding: 0 48px; }
+  .entry {
+    padding: 0 12px 24px;
+    border-left: none;
+    border-right: none;
+    overflow-wrap: break-word;
+  }
+  .linked-entry { margin-left: 0; }
+}
