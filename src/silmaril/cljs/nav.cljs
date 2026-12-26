@@ -1,7 +1,8 @@
 (ns silmaril.cljs.nav
   (:require
-   [clojure.string :as str])
-  (:import goog.history.Html5History))
+   [clojure.string :as str]
+   [goog.events :as events])
+  (:import [goog.history EventType Html5History]))
 
 (defonce history
   (doto (Html5History. js/window)
@@ -23,6 +24,13 @@
   (let [[page-or-chapter number] (drop 2 (str/split path #"/"))]
     (when (#{"page" "chapter"} page-or-chapter)
       [(keyword page-or-chapter) (js/parseInt number 10)])))
+
+(defn listen!
+  "Calls on-change with the path tuple whenever the URL changes, incl. Back/Forward"
+  [on-change]
+  (events/removeAll history EventType.NAVIGATE) ; no duplicates on remount
+  (events/listen history EventType.NAVIGATE #(on-change (path->tuple (get-path))))
+  (.setEnabled history true))
 
 (def chapter-regex #"^/silmarillion/chapter/(\d+)/?$")
 (def page-regex #"^/silmarillion/page/(\d+)/?$")

@@ -10,12 +10,10 @@
 (defonce chapters (r/atom nil))
 
 (defn go-to-chapter! [chapter-number]
-  (nav/set-path (str "/silmarillion/chapter/" chapter-number))
-  (reset! page [:chapter chapter-number]))
+  (nav/set-path (str "/silmarillion/chapter/" chapter-number)))
 
 (defn go-to-page! [page-number]
-  (nav/set-path (str "/silmarillion/page/" page-number))
-  (reset! page [:page page-number]))
+  (nav/set-path (str "/silmarillion/page/" page-number)))
 
 (defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
   [:li.chapter-item.clickable
@@ -143,8 +141,8 @@
 
 (defn set-up! []
   (nav/set-url-path!)
-  (reset! page (nav/path->tuple (nav/get-path)))
-  (reset! chapters (model/get-all-chapters)))
+  (reset! chapters (model/get-all-chapters))
+  (nav/listen! #(reset! page %)))
 
 (defn app []
   (r/create-class

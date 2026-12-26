@@ -120,12 +120,3 @@
                           (= redirected-from entry-name)
                           (dissoc entry :redirected-from)))
           :xform (comp (map build-entry-map))}))
-
-;; Testing Testing
-(comment
-  (find-entry "Morgoth")
-  (find-entries-for-page 3)
-  (find-entry "Melkor")
-  (find-entry "Túna")
-  (find-entry "Calacirya")
-  (get-all-chapters))
