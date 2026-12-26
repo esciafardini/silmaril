@@ -91,8 +91,6 @@
                    [?e :entry/appears-in ?c]
                    [?c :chapter/position ?chap-num]]}
          {:args [entry-rules entry-pattern chapter-number]
-          :to [{:context? true
-                :chapter-number chapter-number}]
           :xform (map build-entry-map)
           :process-fn #(sort-by :lowest-page %)}))
 
@@ -103,8 +101,6 @@
                    (name-and-description ?e ?name ?description)
                    [?e :entry/page ?page-num]]}
          {:args [entry-rules entry-pattern page-number]
-          :to [{:context? true
-                :page page-number}]
           :xform (map build-entry-map)
           :process-fn #(sort-by :name %)}))
 

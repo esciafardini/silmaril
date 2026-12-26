@@ -7,7 +7,7 @@
             [silmaril.cljs.nav :as nav]))
 
 (defonce page (r/atom nil))
-(defonce chapters (r/atom nil))
+(defonce chapters (delay (model/get-all-chapters)))
 
 (defn go-to-chapter! [chapter-number]
   (nav/set-path (str "/silmarillion/chapter/" chapter-number)))
@@ -23,7 +23,7 @@
 (defn multi-render [items component k]
   (map
    (fn [item]
-     ^{:key (get item k (gensym))}
+     ^{:key (get item k)}
      [component item])
    items))
 
@@ -53,7 +53,11 @@
 (defn sub-header [entry-type lowest-page aliases]
   [:div
    [:small (str/capitalize entry-type)
-    (when lowest-page [:span (str " [first appearance in chapter: p. " lowest-page "] ")])
+    (when lowest-page [:span " [first appearance in chapter: "
+                       [:span.entry-link.clickable
+                        {:on-click #(go-to-page! lowest-page)}
+                        (str "p. " lowest-page)]
+                       "] "])
     (when (seq aliases) [:i (str " (" (str/join ", " aliases) ")")])]])
 
 (defn just-the-display [header entry on-select]
@@ -88,14 +92,14 @@
     [:<> (map (fn [entry]
                 [:div.entry {:key (:name entry)}
                  [entry-details :h2 entry]])
-              (rest entries))]))
+              entries)]))
 
 (defn entries-for-page [page-number]
   (let [entries (model/find-entries-for-page page-number)]
     [:<> (map (fn [entry]
                 [:div.entry {:key (:name entry)}
                  [entry-details :h2 entry]])
-              (rest entries))]))
+              entries)]))
 
 (defn get-chapter [chapters chapter-position]
   (first (filter (comp #{chapter-position} :chapter/position) chapters)))
@@ -107,7 +111,7 @@
 (defn nav-arrow [page-or-chapter arrow n]
   [:button.chapter-arrow
    {:disabled (if (= page-or-chapter :page)
-                (boolean (#{0 292} n)) ;;first n last page
+                (boolean (#{0 293} n)) ;;first n last page
                 (boolean (#{0 29} n))) ;;first n last chap
     :on-click (if (= page-or-chapter :page)
                 #(go-to-page! n)
@@ -131,28 +135,19 @@
   (let [[page-or-chapter number] @page]
     (cond
       (= page-or-chapter :chapter)
-      [entries-list :chapter number]
+      ;; keyed so opened links don't carry over between chapters/pages
+      ^{:key (str "chapter-" number)} [entries-list :chapter number]
 
       (= page-or-chapter :page)
-      [entries-list :page number]
+      ^{:key (str "page-" number)} [entries-list :page number]
 
       :else
       [chapter-list])))
 
-(defn set-up! []
-  (nav/set-url-path!)
-  (reset! chapters (model/get-all-chapters))
-  (nav/listen! #(reset! page %)))
-
 (defn app []
-  (r/create-class
-   {:display-name "main-app-component"
-    :component-did-mount set-up!
-    :reagent-render
-    (fn []
-      [:main
-       [:h1.title "The Silmarillion"]
-       [main-page]])}))
+  [:main
+   [:h1.title "The Silmarillion"]
+   [main-page]])
 
 ;;; Shadow-CLJS + Reagent
 (defonce root (delay (rdc/create-root (js/document.getElementById "app"))))
@@ -160,6 +155,11 @@
 (defn ^:dev/after-load mount! []
   (rdc/render @root [app]))
 
+(defn set-up-nav! []
+  (nav/set-url-path!)
+  (nav/listen! #(reset! page %)))
+
 (defn init []
   (db/load!)
+  (set-up-nav!)
   (mount!))
