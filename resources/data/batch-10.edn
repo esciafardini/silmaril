@@ -20,12 +20,14 @@
 
  {:entry/name "North Downs"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "In _Eriador_, where was built the _Númenórean_ city of _Fornost_."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Númenor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "The great island prepared by the _Valar_ as a dwelling-place for the _Edain_ after the ending of the _First Age_."
   :entry/page [50 139 247 248 249 250 251 252 253 254 255 256 257 258 259 260 262 263 264 265 266 267 268 274 275 277 278 279 280 281 284 289]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -62,6 +64,7 @@
 
  {:entry/name "Oiomúrë"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "A region of mists near to the _Helcaraxë_."
   :entry/page [70]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]]}
@@ -94,6 +97,7 @@
 
  {:entry/name "Orfalch Echor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great ravine through the _Encircling Mountains_ by which _Gondolin_ was approached."
   :entry/page [228]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
@@ -125,6 +129,7 @@
 
  {:entry/name "Orodruin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Mountain of Blazing Fire in _Mordor_, in which _Sauron_ forged the Ruling Ring."
   :entry/page [280 281 282 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -148,18 +153,21 @@
 
  {:entry/name "Oromet"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "A hill near the haven of _Andúnië_ in the west of _Númenor_, on which was built the tower of _Tar-Minastir_."
   :entry/page [257]
   :entry/appears-in [[:chapter/name "Akallabêth"]]}
 
  {:entry/name "Orthanc"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Forked Height; the _Númenórean_ tower in the Circle of _Isengard_."
   :entry/page [279 280 288]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Osgiliath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Fortress of the Stars; the chief city of ancient _Gondor_, on either side of the river _Anduin_."
   :entry/page [279 280 281 284]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -179,6 +187,7 @@
 
  {:entry/name "Ossiriand"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Land of Seven Rivers (these being _Gelion_ and its tributaries flowing down from the _Blue Mountains_), the land of the _Green-elves_. Cf. Treebeard’s song in The Two Towers III 4: I wandered in Summer in the elm-woods of Ossiriand. Ah! the light and the music in the Summer by the Seven Rivers of Ossir! See _Lindon_."
   :entry/page [85 86 103 112 114 115 131 133 134 143 144 178 185 223 224 225 273 274]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -192,6 +201,7 @@
 
  {:entry/name "Ost-in-Edhil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Fortress of the _Eldar_; the city of the _Elves_ in _Eregion_."
   :entry/page [274 275]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -206,12 +216,14 @@
 
  {:entry/name "Pelargir"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Garth of Royal Ships; the _Númenórean_ haven above the delta of _Anduin_."
   :entry/page [255]
   :entry/appears-in [[:chapter/name "Akallabêth"]]}
 
  {:entry/name "Pelóri"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The fencing or defensive heights; raised by the _Valar_ after the destruction of their dwelling on _Almaren_; ranging in a crescent from north to south, close to the eastern shores of _Aman_."
   :entry/page [25 26 27 36 47 49 63 64 70 90 91 92 164]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -269,6 +281,7 @@
 
  {:entry/name "Ramdal"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Wall’s End (see _Andram_), where the dividing fall across _Beleriand_ ceased."
   :entry/page [113 144]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -276,12 +289,14 @@
 
  {:entry/name "Rauros"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Roaring Spray; the great falls in the river _Anduin_."
   :entry/page [285]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Region"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The dense forest forming the southern part of _Doriath_."
   :entry/page [45 83 86 87 113 124 222 223]
   :entry/appears-in [[:chapter/name "Of Thingol and Melian"]
@@ -292,6 +307,7 @@
 
  {:entry/name "Mount Rerir"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Mountain to the north of Lake _Helevorn_, where rose the greater of the two tributary branches of _Gelion_."
   :entry/page [103 114 115 144]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -300,12 +316,14 @@
 
  {:entry/name "Rhovanion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Wilderland; the wide region east of the _Misty Mountains_."
   :entry/page [279]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Rhudaur"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Region in the north-east of _Eriador_."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -365,6 +383,7 @@
 
  {:entry/name "Ringwil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The stream that flowed into the river _Narog_ at _Nargothrond_."
   :entry/page [113]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
@@ -378,6 +397,7 @@
 
  {:entry/name "Rivil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Stream falling northwards from _Dorthonion_ and flowing into _Sirion_ in the Fen of _Serech_."
   :entry/page [154 181 184]
   :entry/appears-in [[:chapter/name "Of Beren and Lúthien"]

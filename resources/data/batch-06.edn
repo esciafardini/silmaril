@@ -22,6 +22,7 @@
 
  {:entry/name "Formenos"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Northern Fortress; the stronghold of _Fëanor_ and his sons in the north of _Valinor_, built after the banishment of _Fëanor_ from _Tirion_."
   :entry/page [61 62 65 69 70 118]
   :entry/appears-in [[:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
@@ -31,6 +32,7 @@
 
  {:entry/name "Fornost"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Northern Fortress; _Númenórean_ city on the _North Downs_ in _Eriador_."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -96,6 +98,7 @@
 
  {:entry/name "Gelion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great river of East _Beleriand_, rising in _Himring_ and _Mount Rerir_ and fed by the rivers of _Ossiriand_ flowing down from the _Blue Mountains_."
   :entry/page [44 45 81 82 86 103 112 113 114 115 131 133 137 144 178 221 223 224]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -152,6 +155,7 @@
 
  {:entry/name "Ginglith"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "River in West _Beleriand_ flowing into the _Narog_ above _Nargothrond_."
   :entry/page [159 202]
   :entry/appears-in [[:chapter/name "Of Beren and Lúthien"]
@@ -159,6 +163,7 @@
 
  {:entry/name "Gladden Fields"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The great stretches of reeds and iris (gladden) in and about the _Anduin_, where _Isildur_ was slain and _The One Ring_ lost."
   :entry/page [283 289]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -205,6 +210,7 @@
 
  {:entry/name "Gondolin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Hidden Rock; secret city of King _Turgon_ surrounded by the _Encircling Mountains_ (_Echoriath_)."
   :entry/page [51 97 116 117 118 122 123 125 126 127 129 130 145 149 150 151 172 180 182 184 186 187 195 217 227 228 229 230 231 232 233 236 239 244 249]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -230,12 +236,14 @@
 
  {:entry/name "Gondor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Land of Stone; name of the southern _Númenórean_ kingdom in _Middle-earth_, established by _Isildur_ and _Anárion_."
   :entry/page [279 280 281 282 283 284 285 290 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Gorgoroth (Mordor)"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "A plateau in _Mordor_, between the converging _Mountains of Shadow_ and Mountains of Ash."
   :entry/page [280 282 284]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -268,12 +276,14 @@
 
  {:entry/name "Greater Gelion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "One of the two tributary branches of the river _Gelion_ in the north, rising in _Mount Rerir_."
   :entry/page [114]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
  {:entry/name "Greenwood the Great"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The great forest east of the _Misty Mountains_."
   :entry/page [278 283 287 288 289 290]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -403,6 +413,7 @@
  ;; Taken from Tolkien Gateway; pages from the Mandos sub-heading ‘Named as the place of his dwelling (including Halls of Mandos; also Halls of Awaiting, Houses of the Dead)’
  {:entry/name "Halls of Mandos"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The Halls of Mandos were the dwellings of _Námo_, the Doomsman of the _Valar_; he was more often given the name _Mandos_ from his own halls.\n\nThe Halls of Mandos stood on the northern shores of _Valinor_, looking out across the _Encircling Sea_. They were said to be great cavernous delvings, growing in size as the World aged, and their walls were lined with the tapestries of _Námo_’s spouse _Vairë_, depicting all the events of unfolding history."
   :entry/page [16 30 32 41 49 54 55 57 78 95 98 176 177 223]
   :entry/appears-in [[:chapter/name "Valaquenta"]

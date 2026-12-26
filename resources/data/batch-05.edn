@@ -63,6 +63,7 @@
 
  {:entry/name "Elostirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Tallest of the towers upon _Emyn Beraid_, in which the palantír was placed."
   :entry/page [280]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -140,6 +141,7 @@
 
  {:entry/name "Emyn Beraid"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Tower Hills in the west of _Eriador_; see _Elostirion_."
   :entry/page [279 280]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -172,18 +174,21 @@
 
  {:entry/name "Ephel Brandir"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The encircling fence of _Brandir_; dwellings of the _Men of Brethil_ upon _Amon Obel_."
   :entry/page [206 209 210]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name "Ephel Dúath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Fence of Shadow; the mountain-range between _Gondor_ and _Mordor_."
   :entry/page [279 280 284]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Erech"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "A hill in the west of _Gondor_, where was the Stone of _Isildur_."
   :entry/page [279]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -198,6 +203,7 @@
 
  {:entry/name "Ered Gorgoroth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Mountains northward of _Nan Dungortheb_."
   :entry/page [71 86 112 123 138 154 166]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
@@ -209,6 +215,7 @@
 
  {:entry/name "Ered Lómin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Mountains forming the west-fence of _Hithlum_."
   :entry/page [96 109]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -216,6 +223,7 @@
 
  {:entry/name "Ered Luin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "A mountain range. After the destruction at the end of the _First Age_ it formed the north-western coastal range of _Middle-earth_."
   :entry/page [43 44 81 82 84 103 104 105 114 115 124 125 131 137 185 221 222 223 224 274 277 278]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -230,12 +238,14 @@
 
  {:entry/name "Ered Nimrais"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The White Mountains (nimrais white horns), the great range from east to west south of the _Misty Mountains_."
   :entry/page [84]
   :entry/appears-in [[:chapter/name "Of the Sindar"]]}
 
  {:entry/name "Ered Wethrin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great curving range bordering _Ard-galen_ on the west and forming the barrier between _Hithlum_ and West _Beleriand_."
   :entry/page [96 97 99 103 106 109 110 117 135 142 143 151 160 165 180 182 185 193 197 199 201 202 205 217 218 228]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -251,6 +261,7 @@
 
  {:entry/name "Eregion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Land of Holly; _Noldor_in realm in the Second Age at the western feet of the _Misty Mountains_, where the Elven Rings were made."
   :entry/page [274 275 276]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -264,6 +275,7 @@
 
  {:entry/name "Eriador"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The land between the _Misty Mountains_ and the Blue, in which lay the Kingdom of _Arnor_ (and also the Shire of the _Hobbits_)."
   :entry/page [43 44 82 84 136 255 278 283 285 286 290]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -299,6 +311,7 @@
 
  {:entry/name "Esgalduin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The river of _Doriath_, dividing the forests of _Neldoreth_ and _Region_, and flowing into _Sirion_. The name means River under Veil."
   :entry/page [83 112 113 123 155 174 175 208 223]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -319,12 +332,14 @@
 
  {:entry/name "Estolad"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The land south of _Nan Elmoth_ where the _Men_ of the followings of _Bëor_ and _Marach_ dwelt after they crossed the _Blue Mountains_ into _Beleriand_; translated in the text as the Encampment."
   :entry/page [133 134 135 136 137]
   :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
 
  {:entry/name "Ezellohar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The Green Mound of the _Two Trees of Valinor_."
   :entry/page [26 34 66 68 69]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -334,6 +349,7 @@
 
  {:entry/name "Falas"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The western coasts of _Beleriand_, south of _Nevrast_."
   :entry/page [48 83 86 87 97 110 151 180 186 201]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]

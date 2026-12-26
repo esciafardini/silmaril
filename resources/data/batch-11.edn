@@ -7,6 +7,7 @@
 
  {:entry/name "Rómenna"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "Haven on the east coast of _Númenor_."
   :entry/page [256 260 261 263 267]
   :entry/appears-in [[:chapter/name "Akallabêth"]]}
@@ -34,6 +35,7 @@
 
  {:entry/name "Sarn Athrad"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The ford where the _Dwarf-road_ from _Nogrod_ and _Belegost_ crossed the river _Gelion_."
   :entry/page [82 131 221 224]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -61,6 +63,7 @@
 
  {:entry/name "Serech"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great fen north of the _Pass of Sirion_, where the river _Rivil_ flowed in from _Dorthonion_."
   :entry/page [97 143 154 181 183 184 217]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -150,6 +153,7 @@
 
  {:entry/name "Sirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The _Great River_ flowing from north to south and dividing West from East _Beleriand_."
   :entry/page [40 48 110 113 148 150 158 186 220 226 233 235 236]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -165,6 +169,7 @@
  ;; Taken from Tolkien Gateway
  {:entry/name "Pass of Sirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Pass of Sirion, in the _First Age_, was a steep-sided pass between the _Ered Wethrin_ and the _Echoriath_, on the upper reaches of the River _Sirion_. The only road through the pass was narrow and ran along the western bank of the river. The sheer walls were covered with pines yet the vale was green. In the middle of the pass was the isle of _Tol Sirion_ where _Finrod_ built the tower of Minas Tirith. After _Finrod_ departed to _Nargothrond_ the fortress was committed to _Finrod_’s kinsman _Orodreth_."
   :entry/page [105 110 143 151 168 182 184 201 205]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -177,6 +182,7 @@
  ;; Taken from Tolkien Gateway
  {:entry/name "Vale of Sirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Vale(s) of Sirion was the wide valley of the River _Sirion_, that separated West _Beleriand_ from East _Beleriand_. The term seems to apply especially to that part of the river’s course around the _Pass of Sirion_ that lay to the north of _Doriath_. These waters were protected by _Ulmo_ until some point prior to F.A. 495; at that time, two messengers from _Círdan_ bore tidings to _Orodreth_ that the Evil of the North had defiled the springs of _Sirion_, and _Ulmo_’s power had withdrawn."
   :entry/page [43 97 105 109 117 192 205 233]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -214,6 +220,7 @@
 
  {:entry/name "Talath Dirnen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The plain north of _Nargothrond_."
   :entry/page [138 158 162 195 200 202]
   :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]
@@ -222,6 +229,7 @@
 
  {:entry/name "Taniquetil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "High White Peak; highest of the mountains of the _Pelóri_ and the highest mountain of _Arda_, upon whose summit are Ilmarin, the mansions of _Manwë_ and _Varda_."
   :entry/page [14 25 28 37 40 52 64 65 66 69 73 76 84 100 237 266 269]
   :entry/appears-in [[:chapter/name "Valaquenta"]
@@ -244,6 +252,7 @@
 
  {:entry/name "Mount Taras"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Mountain on a promontory of _Nevrast_; beneath it was _Vinyamar_, the dwelling of _Turgon_ before he went to _Gondolin_."
   :entry/page [109 110 228]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -279,6 +288,7 @@
 
  {:entry/name "Tarn Aeluin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The lake on _Dorthonion_ where _Barahir_ and his companions made their lair, and where they were slain."
   :entry/page [152 154]
   :entry/appears-in [[:chapter/name "Of Beren and Lúthien"]]}
@@ -292,6 +302,7 @@
 
  {:entry/name "Taur-en-Faroth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The wooded highlands to the west of the river _Narog_ above _Nargothrond_."
   :entry/page [104 113 158]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -300,6 +311,7 @@
 
  {:entry/name "Taur-im-Duinath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Forest between Rivers; name of the wild country south of the _Andram_ between _Sirion_ and _Gelion_."
   :entry/page [114 144]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -307,6 +319,7 @@
 
  {:entry/name "Teiglin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "A tributary of _Sirion_, rising in _Ered Wethrin_ and bounding the Forest of _Brethil_ on the south; see also _Crossings of Teiglin_."
   :entry/page [110 113 138 148 190 195 202 204 205 209 210 211 213 215 219]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -369,6 +382,7 @@
 
  {:entry/name "Thalos"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The second of the tributaries of _Gelion_ in _Ossiriand_."
   :entry/page [114 131]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -392,6 +406,7 @@
 
  {:entry/name "Thargelion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Land beyond _Gelion_; between _Mount Rerir_ and the river _Ascar_, where _Caranthir_ dwelt."
   :entry/page [115 123 134 136 137 144]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -461,6 +476,7 @@
 
  {:entry/name "Tirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Great Watch-tower; the city of the _Elves_ on the hill of _Túna_ in _Aman_."
   :entry/page [49 51 52 53 59 60 61 65 72 74 75 76 92 104 105 116 117 118 160 229 237 238 279]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]

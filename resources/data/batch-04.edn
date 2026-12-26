@@ -1,6 +1,7 @@
 ;; Glossary batch 04 of 12 (Dagorlad – Eldamar)
 [{:entry/name "Dagorlad"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Battle Plain; the place of the great battle north of _Mordor_ between _Sauron_ and the _Last Alliance_ of _Elves_ and _Men_ at the end of the Second Age."
   :entry/page [281 283]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -43,6 +44,7 @@
 
  {:entry/name "Dimbar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The land between the rivers _Sirion_ and _Mindeb_."
   :entry/page [112 123 149 166 191 192 194 195 217]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -54,6 +56,7 @@
 
  {:entry/name "Dimrost"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The falls of _Celebros_ in the Forest of _Brethil_; translated in the text as the Rainy Stair."
   :entry/page [209 211 212 213]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
@@ -70,12 +73,14 @@
 
  {:entry/name "Dol Guldur"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Hill of Sorcery; fastness of the Necromancer (_Sauron_) in southern _Mirkwood_ in the Third Age."
   :entry/page [287 288 289 290]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Dolmed"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Wet Head; a great mountain in the _Ered Luin_, near the Dwarf-cities of _Nogrod_ and _Belegost_."
   :entry/page [81 82 86 183 224]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -84,6 +89,7 @@
 
  {:entry/name "Dor-Cúarthol"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Land of Bow and Helm; name of the country defended by _Beleg_ and _Túrin_ from their lair on _Amon Rûdh_."
   :entry/page [195]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
@@ -96,12 +102,14 @@
 
  {:entry/name "Dor Dínen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Silent Land; where nothing dwelt, between the upper waters of _Esgalduin_ and _Aros_."
   :entry/page [112]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
  {:entry/name "Dor Firn-i-Guinar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The region in _Ossiriand_ where _Beren_ and _Lúthien_ dwelt after their return."
   :entry/page [178 224]
   :entry/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]
@@ -109,6 +117,7 @@
 
  {:entry/name "Doriath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Land of the Fence; referring to the Girdle of _Melian_; the kingdom of _Thingol_ and _Melian_ in the forests of _Neldoreth_ and _Region_, ruled from _Menegroth_ on the river _Esgalduin_."
   :entry/page [87 105 113 154 156 214]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -126,6 +135,7 @@
 
  {:entry/name "Dor-lómin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Region in the south of _Hithlum_, the territory of _Fingon_, given as a fief to the _House of Hador_; the home of _Húrin_ and _Morwen_."
   :entry/page [79 109 110 139 146 149 150 151 180 184 188 189 194 203 204 205 206 207 213 214 217 222]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
@@ -138,6 +148,7 @@
 
  {:entry/name "Dorthonion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Land of Pines; the great forested highlands on the northern borders of _Beleriand_. Cf. Treebeard’s song in The Two Towers III 4: To the pine-trees upon the highlands of Dorthonion I climbed in the Winter..."
   :entry/page [40 86 97 102 105 106 110 112 114 115 134 139 142 143 144 146 151 152 153 154 160 165 168 172 174 180 191 196 197 198]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -176,6 +187,7 @@
 
  {:entry/name "Drengist"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The long firth that pierced _Ered Lómin_, the west-fence of _Hithlum_."
   :entry/page [43 70 79 80 87 96 106 109 151]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -187,6 +199,7 @@
 
  {:entry/name "Dry River"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The river that once flowed out under the _Encircling Mountains_ from the primeval lake where was afterwards _Tumladen_, the plain of _Gondolin_."
   :entry/page [128 217]
   :entry/appears-in [[:chapter/name "Of Maeglin"]
@@ -194,6 +207,7 @@
 
  {:entry/name "Duilwen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The fifth of the tributaries of _Gelion_ in _Ossiriand_."
   :entry/page [114]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
@@ -208,6 +222,7 @@
 
  {:entry/name "Dwarf-road"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Road leading down into _Beleriand_ from the cities of _Nogrod_ and _Belegost_, and crossing _Gelion_ at the ford of _Sarn Athrad_."
   :entry/page [131 134 137]
   :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -335,6 +350,7 @@
 
  {:entry/name "Echoriath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The mountains about the plain of _Gondolin_."
   :entry/page [105 129 149 217 218 230]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -361,6 +377,7 @@
 
  {:entry/name "Eglarest"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The southern of the _Havens of the Falas_ on the coast of _Beleriand_."
   :entry/page [48 86 98 110 112 113 186 235]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -386,12 +403,14 @@
 
  {:entry/name "Eithel Ivrin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "_Ivrin_’s Well; the source of the river _Narog_ beneath _Ered Wethrin_."
   :entry/page [199 202]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name "Eithel Sirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "_Sirion_’s Well; in the eastern face of _Ered Wethrin_, where was the great fortress of _Fingolfin_ and _Fingon_ (see _Barad Eithel_)."
   :entry/page [97 109 110 143 151 180 181]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -401,6 +420,7 @@
 
  {:entry/name "Ekkaia"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The sea encircling _Arda_."
   :entry/page [25 28 40 52 79 91 95 176]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -413,6 +433,7 @@
 
  {:entry/name "Eldamar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The region of _Aman_ in which the _Elves_ dwelt; also the great Bay of the same name."
   :entry/page [49 50 51 52 53 59 60 62 63 75 76 101 125 166 237]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]

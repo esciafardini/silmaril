@@ -8,6 +8,9 @@
             [silmaril.cljs.nav :as nav]
             [silmaril.cljs.scroll :as scroll]))
 
+;; "/silmarillion" on the website, set in scripts/build_site.sh
+(goog-define asset-prefix "")
+
 (defonce page (r/atom nil))
 (defonce chapters (delay (model/get-all-chapters)))
 
@@ -64,13 +67,21 @@
                        "] "])
     (when (seq aliases) [:i (str " (" (str/join ", " aliases) ")")])]])
 
+(defn map-link [map-url]
+  [:a.map-link.clickable
+   {:href (str asset-prefix map-url)
+    :target "_blank"
+    :rel "noopener"}
+   "See map"])
+
 (defn just-the-display [header entry on-select]
   [:<>
    [header
     (:name entry)
     (when (seq (:races entry)) (str " (" (str/join ", " (:races entry)) ")"))]
    [sub-header (:entry-type entry) (:lowest-page entry) (:aliases entry)]
-   [description-with-links entry on-select]])
+   [description-with-links entry on-select]
+   (when (:map-url entry) [map-link (:map-url entry)])])
 
 (defn linked-entry [sub-entry on-select]
   [:div.linked-entry

@@ -10,9 +10,11 @@ out="$site/silmarillion"
 
 mkdir -p "$out/css" "$out/js"
 # Separate output dir, so a running `watch app` keeps public/js
-npx shadow-cljs release app --config-merge "{:output-dir \"$out/js\"}"
+npx shadow-cljs release app --config-merge "{:output-dir \"$out/js\" :closure-defines {silmaril.cljs.app/asset-prefix \"/silmarillion\"}}"
 rm -f "$out/js/manifest.edn"
 cp public/css/style.css "$out/css/style.css"
+rm -rf "$out/maps"
+cp -R public/maps "$out/maps"
 
 # Prefix asset paths; restore the deep link saved by the site's 404.html
 sed -e 's#"/css/#"/silmarillion/css/#' \

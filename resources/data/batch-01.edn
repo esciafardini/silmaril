@@ -8,6 +8,7 @@
 
  {:entry/name "Adurant"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The sixth and most southerly of the tributaries of _Gelion_ in _Ossiriand_. The name means double stream, referring to its divided course about the island of _Tol Galen_."
   :entry/page [114 178 223]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -33,6 +34,7 @@
 
  {:entry/name "Aelin-uial"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The meres where _Aros_ flowed into _Sirion_."
   :entry/page [104 113 158 207 220]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -57,12 +59,14 @@
 
  {:entry/name "Aglarond"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Glittering Cavern of Helm’s Deep in _Ered Nimrais_."
   :entry/page [279]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Aglon"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Narrow Pass between _Dorthonion_ and the heights to the west of _Himring_."
   :entry/page [115 126 143 144]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -130,6 +134,7 @@
 
  {:entry/name "Alqualondë"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Haven of the Swans; the chief city and haven of the _Teleri_ on the shores of _Aman_."
   :entry/page [50 51 52 62 76 77 78 79 94 101 120 147 238 239 240]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -144,6 +149,7 @@
  ;; what??
  {:entry/name "Aman"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Blessed, free from evil; the name of the land in the West, beyond the _Great Sea_, in which the _Valar_ dwelt after they had left the _Isle of Almaren_."
   :entry/page [25 52 252 253]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -174,6 +180,7 @@
 
  {:entry/name "Amon Ereb"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Lonely Hill (also simply Ereb), between _Ramdal_ and the river _Gelion_ in East _Beleriand_."
   :entry/page [86 113 114 144]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -182,12 +189,14 @@
 
  {:entry/name "Amon Ethir"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Hill of Spies; raised by _Finrod_ _Felagund_ to the east of the doors of _Nargothrond_."
   :entry/page [207 208]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name "Amon Gwareth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The hill upon which _Gondolin_ was built, in the midst of the plain of _Tumladen_."
   :entry/page [117 127 229 231 232]
   :entry/appears-in [[:chapter/name "Of the Noldor in Beleriand"]
@@ -196,12 +205,14 @@
 
  {:entry/name "Amon Obel"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "A hill in the midst of the Forest of _Brethil_, on which was built _Ephel Brandir_."
   :entry/page [193 206 209]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name "Amon Rûdh"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Bald Hill; a lonely height in the lands south of _Brethil_; abode of _Mîm_, and lair of _Túrin_’s outlaw band."
   :entry/page [191 193 194 195 196 219]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]
@@ -209,6 +220,7 @@
 
  {:entry/name "Amon Sûl"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Hill of the Wind; in the Kingdom of _Arnor_ (Weathertop in The Lord of the Rings)."
   :entry/page [279 280]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -239,6 +251,7 @@
 
  {:entry/name "Anach"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Pass leading down from _Taur-nu-Fuin_ (_Dorthonion_) at the western end of _Ered Gorgoroth_."
   :entry/page [191 195 196 230]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]
@@ -266,6 +279,7 @@
 
  {:entry/name "Andram"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Long Wall; name of the dividing fall running across _Beleriand_."
   :entry/page [86 113 114]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -273,12 +287,14 @@
 
  {:entry/name "Androth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Caves in the hills of _Mithrim_ where _Tuor_ was fostered by the _Grey-elves_."
   :entry/page [227]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
  {:entry/name "Anduin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Long River; east of the _Misty Mountains_."
   :entry/page [43 84 255 278 279 280 281 283 285 286 288 290]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -288,6 +304,7 @@
 
  {:entry/name "Andúnië"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "City and haven on the west coast of _Númenor_."
   :entry/page [249 256 257 259]
   :entry/appears-in [[:chapter/name "Akallabêth"]]}
@@ -330,6 +347,7 @@
 
  {:entry/name "Anghabar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Iron-delvings; a mine in the _Encircling Mountains_ about the plain of _Gondolin_."
   :entry/page [129]
   :entry/appears-in [[:chapter/name "Of Maeglin"]]}
@@ -381,12 +399,14 @@
 
  {:entry/name "Annon-in-Gelydh"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Gate of the _Noldor_; entrance to a subterranean water-course in the western hills of _Dor-lómin_, leading to _Cirith Ninniach_."
   :entry/page [227]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
  {:entry/name "Annúminas"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Tower of the West (i.e. of _Westernesse_, _Númenor_); city of the Kings of _Arnor_ beside Lake _Nenuial_."
   :entry/page [278 280 283]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}]

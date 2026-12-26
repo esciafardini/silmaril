@@ -8,6 +8,7 @@
 
  {:entry/name "Araman"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Barren wasteland on the coast of _Aman_, between the _Pelóri_ and _The Sea_, extending northward to the _Helcaraxë_."
   :entry/page [62 70 76 77 79 80 91 92 96 101 229]
   :entry/appears-in [[:chapter/name "Of the Silmarils and the Unrest of the Noldor"]
@@ -57,6 +58,7 @@
 
  {:entry/name "Ard-galen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great grassy plain north of _Dorthonion_. The name means the Green Region; cf. _Calenardhon_ (_Rohan_)."
   :entry/page [97 105 106 108 109 110 114 142 144 151 168 172 180 181 182 187 197 198 202 216 240]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -86,6 +88,7 @@
 
  {:entry/name "Argonath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "King-stones; the Pillars of the Kings, great carvings of _Isildur_ and _Anárion_ on the _Anduin_ at the entrance to the northern bounds of _Gondor_."
   :entry/page [279 285]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -99,6 +102,7 @@
 
  {:entry/name "Armenelos"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "City of the Kings in _Númenor_."
   :entry/page [249 251 258 259 260 261 279]
   :entry/appears-in [[:chapter/name "Akallabêth"]
@@ -113,12 +117,14 @@
 
  {:entry/name "Arnor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Land of the King; the northern realm of the _Númenóreans_ in _Middle-earth_, established by _Elendil_ after his escape from the Drowning of _Númenor_."
   :entry/page [279 280 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Aros"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The southern river of _Doriath_."
   :entry/page [86 102 113 115 123 138 221 222 223]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -130,6 +136,7 @@
 
  {:entry/name "Arossiach"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Fords of the river _Aros_, near the north-eastern edge of _Doriath_."
   :entry/page [112 123 124 126 127]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -159,12 +166,14 @@
 
  {:entry/name "Arvernien"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The coastlands of _Middle-earth_ west of _Sirion_’s mouths. Cf. Bilbo’s song at _Rivendell_: _Eärendil_ was a mariner that tarried in Arvernien... (The Fellowship of the Ring II 1)."
   :entry/page [233]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
  {:entry/name "Ascar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The most northerly of the tributaries of _Gelion_ in _Ossiriand_. The name means rushing, impetuous."
   :entry/page [82 114 115 131 137 224]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -213,6 +222,7 @@
 
  {:entry/name "Avallónë"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Haven and city of the _Eldar_ on _Tol Eressëa_, so named, according to the _Akallabêth_, for it is of all cities the nearest to _Valinor_."
   :entry/page [248 251 252 257 266 269 280 284]
   :entry/appears-in [[:chapter/name "Akallabêth"]
@@ -229,6 +239,7 @@
 
  {:entry/name "Avathar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The Shadows; the forsaken land on the coast of _Aman_ south of the Bay of _Eldamar_, between the _Pelóri_ and _The Sea_, where _Melkor_ met _Ungoliant_."
   :entry/page [63 64 70 91]
   :entry/appears-in [[:chapter/name "Of the Darkening of Valinor"]
@@ -244,6 +255,7 @@
 
  {:entry/name "Balar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great bay to the south of _Beleriand_ into which the river _Sirion_ flowed. Also the isle in the bay, said to have been the eastern horn of _Tol Eressëa_ that broke away, where _Círdan_ and _Gil-galad_ dwelt after the _Nirnaeth Arnoediad_."
   :entry/page [40 43 47 48 83 110 112 150 186 233 235 236]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -272,6 +284,7 @@
 
  {:entry/name "Barad-dûr"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Dark Tower of _Sauron_ in _Mordor_."
   :entry/page [255 258 268 280 282 290 291]
   :entry/appears-in [[:chapter/name "Akallabêth"]
@@ -279,12 +292,14 @@
 
  {:entry/name "Barad Eithel"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Tower of the Well; the fortress of the _Noldor_ at _Eithel Sirion_."
   :entry/page [181]
   :entry/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
 
  {:entry/name "Barad Nimras"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "White Horn Tower; raised by _Finrod_ _Felagund_ on the cape west of _Eglarest_."
   :entry/page [112 186]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -323,12 +338,14 @@
 
  {:entry/name "Baranduin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Brown River in _Eriador_, flowing into _The Sea_ south of the _Blue Mountains_; the Brandywine of the Shire in The Lord of the Rings."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Bar-en-Danwedh"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "House of Ransom; the name that _Mîm_ the Dwarf gave to his dwelling on _Amon Rûdh_ when he yielded it to _Túrin_."
   :entry/page [193 195 196]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
@@ -354,6 +371,7 @@
 
  {:entry/name "Belegaer"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The sea of the West, between _Middle-earth_ and _Aman_."
   :entry/page [25 79 228]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -362,6 +380,7 @@
 
  {:entry/name "Belegost"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Great Fortress; one of the two cities of the _Dwarves_ in the _Blue Mountains_."
   :entry/page [82 83 84 103 124 179 183 194 220 222]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -382,6 +401,7 @@
 
  {:entry/name "Beleriand"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The name was said to have signified the country of _Balar_, and to have been given at first to the lands about the mouths of _Sirion_ that faced the _Isle of Balar_. Later the name spread to include all the ancient coast of the Northwest of _Middle-earth_ south of the Firth of _Drengist_, and all the inner lands south of _Hithlum_ and eastwards to the feet of the _Blue Mountains_, divided by the river _Sirion_ into East and West Beleriand. Beleriand was broken in the turmoils at the end of the _First Age_, and invaded by the sea, so that only _Ossiriand_ (_Lindon_) remained."
   :entry/page [110 111 112 113 114 115 241 273 274]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -390,6 +410,7 @@
 
  {:entry/name "Belfalas"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Region on the southern coast of _Gondor_ looking on to the great bay of the same name."
   :entry/page [279]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}

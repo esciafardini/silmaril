@@ -1,6 +1,7 @@
 ;; Glossary batch 08 of 12 (Ladros – Menelmacar)
 [{:entry/name "Ladros"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The lands to the northeast of _Dorthonion_ that were granted by the _Noldor_in Kings to the _Men_ of the _House of Bëor_."
   :entry/page [139]
   :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]]}
@@ -20,6 +21,7 @@
 
  {:entry/name "Lammoth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Great Echo; region north of the Firth of _Drengist_, named from the echoes of _Morgoth_’s cry in his struggle with _Ungoliant_."
   :entry/page [71 96]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
@@ -27,6 +29,7 @@
 
  {:entry/name "Lanthir Lamath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Waterfall of Echoing Voices; where _Dior_ had his house in _Ossiriand_, and after which his daughter _Elwing_ (Star-spray) was named."
   :entry/page [224 225]
   :entry/appears-in [[:chapter/name "Of the Ruin of Doriath"]]}
@@ -55,6 +58,7 @@
 
  {:entry/name "Legolin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The third of the tributaries of _Gelion_ in _Ossiriand_."
   :entry/page [114]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
@@ -77,18 +81,21 @@
 
  {:entry/name "Lhûn"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "River in _Eriador_ flowing into the sea in the Gulf of Lhûn."
   :entry/page [274 278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Linaewen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Lake of birds; the great mere in _Nevrast_."
   :entry/page [109]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
  {:entry/name "Lindon"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "A name of _Ossiriand_ in the _First Age_. After the tumults at the end of the _First Age_ the name Lindon was retained for the lands west of the _Blue Mountains_ that still remained above _The Sea_."
   :entry/page [114 274 275 277 278 285]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -103,6 +110,7 @@
 
  {:entry/name "Little Gelion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "One of the two tributary branches of the river _Gelion_ in the north, rising in the Hill of _Himring_."
   :entry/page [114]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
@@ -115,6 +123,7 @@
 
  {:entry/name "Lórellin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The lake in _Lórien_ in _Valinor_ where the _Vala_ _Estë_ sleeps by day."
   :entry/page [16]
   :entry/appears-in [[:chapter/name "Valaquenta"]]}
@@ -128,6 +137,7 @@
 
  {:entry/name "Lórien (gardens)"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/glossary-label "Lórien (1)"
   :entry/description "The gardens and dwelling-place of the _Vala_ _Irmo_."
   :entry/page [14 16 18 19 45 54 83 90 91 223]
@@ -140,6 +150,7 @@
 
  {:entry/name "Lothlórien"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/glossary-label "Lórien (2)"
   :entry/description "The land ruled by Celeborn and _Galadriel_ between the rivers _Celebrant_ and _Anduin_. Probably the original name of this land was altered to the form of the _Quenya_ name _Lórien_ of the gardens of the _Vala_ _Irmo_ in _Valinor_. In Lothlórien the _Sindarin_ word loth flower is prefixed.\n\nLothlórien: _Lórien_ of the Blossom; see _Lórien_ (2)."
   :entry/page [286]
@@ -147,6 +158,7 @@
 
  {:entry/name "Losgar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The place of the burning of the ships of the _Teleri_ by _Fëanor_, at the mouth of the Firth of _Drengist_."
   :entry/page [80 87 96 99 109 118 120]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
@@ -157,6 +169,7 @@
 
  {:entry/name "Lothlann"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The wide and empty; the great plain north of the _March of Maedhros_."
   :entry/page [114 144 198]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -245,6 +258,7 @@
 
  {:entry/name "Maglor’s Gap"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The region between the northern arms of _Gelion_ where there were no hills of defence against the North."
   :entry/page [105 115 144]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -260,6 +274,7 @@
 
  {:entry/name "Máhanaxar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The circle outside the gates of _Valmar_, in which were set the thrones of the _Valar_ where they sat in council."
   :entry/page [26 40 41 68 69 72 75 88]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -302,6 +317,7 @@
 
  {:entry/name "Malduin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "A tributary of the _Teiglin_; the name probably means Yellow River."
   :entry/page [195]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
@@ -350,6 +366,7 @@
 
  {:entry/name "March of Maedhros"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The open lands to the north of the head waters of the river _Gelion_, held by _Maedhros_ and his brothers against attack on East _Beleriand_."
   :entry/page [102 103 114]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -418,6 +435,7 @@
 
  {:entry/name "Menegroth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The hidden halls of _Thingol_ and _Melian_ on the river _Esgalduin_ in _Doriath_."
   :entry/page [46 83 84 86 87 98 101 104 113 120 156 158 162 169 173 174 175 176 178 189 190 191 192 195 207 208 220 221 222 223 224 225]
   :entry/appears-in [[:chapter/name "Of Thingol and Melian"]

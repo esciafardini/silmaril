@@ -1,6 +1,7 @@
 ;; Glossary batch 09 of 12 (Meneltarma – Nogrod)
 [{:entry/name "Meneltarma"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Numenore.webp"
   :entry/description "Pillar of Heaven; the mountain in the midst of _Númenor_, upon whose summit was the Hallow of _Eru Ilúvatar_."
   :entry/page [249 251 254 257 258 260 265 267 268 269]
   :entry/appears-in [[:chapter/name "Akallabêth"]]}
@@ -13,6 +14,7 @@
 
  {:entry/name "Middle-earth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The lands to the east of the _Great Sea_."
   :entry/page [28 29 37 45 47 48 70 79 80 90 229 235 238 240 243 250 251 286]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -36,18 +38,21 @@
 
  {:entry/name "Minas Anor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Tower of the _Sun_; the city of _Anárion_, at the feet of _Mount Mindolluin_."
   :entry/page [279 280 283 284 285 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Minas Ithil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Tower of the _Moon_; the city of _Isildur_, built on a shoulder of the _Ephel Dúath_."
   :entry/page [279 280 281 284 285]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Minas Tirith (Tol Sirion)"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/glossary-label "Minas Tirith (1)"
   :entry/description "Tower of Watch; built by _Finrod_ _Felagund_ on _Tol Sirion_; see _Tol-in-Gaurhoth_."
   :entry/page [110 147 148 195]
@@ -57,6 +62,7 @@
 
  {:entry/name "Mindeb"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "A tributary of _Sirion_, between _Dimbar_ and the Forest of _Neldoreth_."
   :entry/page [112 191]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -64,12 +70,14 @@
 
  {:entry/name "Mount Mindolluin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Towering Blue-head; the great mountain behind _Minas Anor_."
   :entry/page [279 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Mindon Eldaliéva"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Lofty Tower of the _Eldalië_; the tower of _Ingwë_ in the city of _Tirion_; also simply the Mindon."
   :entry/page [49 50 60 72 75 78]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -96,6 +104,7 @@
 
  {:entry/name "Mithlond"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Harbours of the _Elves_ on the Gulf of _Lhûn_."
   :entry/page [274 277 285 286 287 292]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -110,6 +119,7 @@
 
  {:entry/name "Mithrim"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The name of the great lake in the east of _Hithlum_, and also of the region about it and of the mountains to the west, separating Mithrim from _Dor-lómin_. The name was originally that of the _Sindarin_ _Elves_ who dwelt there."
   :entry/page [96 97 98 99 100 101 102 109 188 227]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -126,6 +136,7 @@
 
  {:entry/name "Mordor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "_Sauron_’s realm east of the mountains of the _Ephel Dúath_."
   :entry/page [255 268 276 278 279 280 281 282 283 284 290 291]
   :entry/appears-in [[:chapter/name "Akallabêth"]
@@ -163,6 +174,7 @@
 
  {:entry/name "Nan Dungortheb"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Translated in the text as Valley of Dreadful Death. The valley between the precipices of _Ered Gorgoroth_ and the Girdle of _Melian_."
   :entry/page [71 112 123 154 166]
   :entry/appears-in [[:chapter/name "Of the Flight of the Noldor"]
@@ -172,6 +184,7 @@
 
  {:entry/name "Nan Elmoth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The forest east of the river _Celon_ where _Elwë_ (_Thingol_) was enchanted by _Melian_ and lost; afterwards the dwelling-place of _Eöl_."
   :entry/page [45 46 48 82 123 124 125 126 127 133 192 223]
   :entry/appears-in [[:chapter/name "Of Thingol and Melian"]
@@ -184,6 +197,7 @@
 
  {:entry/name "Nan-tathren"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Willow-vale; translated as the Land of Willows, where the river _Narog_ flowed into _Sirion_."
   :entry/page [110 185 233]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -192,6 +206,7 @@
 
  {:entry/name "Nargothrond"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great underground fortress on the river _Narog_; founded by _Finrod_ _Felagund_ and destroyed by _Glaurung_; also the realm of Nargothrond extending east and west of the _Narog_."
   :entry/page [104 105 110 112 113 118 121 131 134 138 143 144 147 151 158 159 160 161 163 166 173 179 180 181 182 186 194 195 197 198 199 200 201 202 203 206 207 208 210 212 214 219 220 222 228 230 274]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -214,6 +229,7 @@
 
  {:entry/name "Narog"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The chief river of West _Beleriand_, rising at _Ivrin_ under _Ered Wethrin_ and flowing into _Sirion_ in _Nan-tathren_."
   :entry/page [86 103 104 105 110 113 158 159 160 193 194 199 201 202 203 204 207 219]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -250,6 +266,7 @@
 
  {:entry/name "Neldoreth"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The great beech-forest forming the northern part of _Doriath_."
   :entry/page [45 81 83 86 87 113 155 162 188 223]
   :entry/appears-in [[:chapter/name "Of Thingol and Melian"]
@@ -267,6 +284,7 @@
 
  {:entry/name "Nenning"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "River in West _Beleriand_, reaching the sea at the Haven of _Eglarest_."
   :entry/page [110 186 201]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -275,6 +293,7 @@
 
  {:entry/name "Nenuial"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Lake of Twilight; in _Eriador_, where the river _Baranduin_ rose, and beside which the city of _Annúminas_ was built."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -303,6 +322,7 @@
 
  {:entry/name "Nevrast"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The region west of _Dor-lómin_, beyond _Ered Lómin_, where _Turgon_ dwelt before his departure to _Gondolin_. The name, meaning Hither Shore, was originally that of all the northwestern coast of _Middle-earth_ (the opposite being Haerast the Far Shore, the coast of _Aman_)."
   :entry/page [104 105 109 116 117 118 122 186 227 228 233]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -332,6 +352,7 @@
 
  {:entry/name "Nimbrethil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Birch-woods in _Arvernien_ in the south of _Beleriand_. Cf. Bilbo’s song at _Rivendell_: He built a boat of timber felled in Nimbrethil to journey in... (The Fellowship of the Ring II 1)."
   :entry/page [235]
   :entry/appears-in [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]]}
@@ -376,6 +397,7 @@
 
  {:entry/name "Nivrim"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "That part of _Doriath_ that lay on the west bank of _Sirion_."
   :entry/page [113]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
@@ -389,6 +411,7 @@
 
  {:entry/name "Nogrod"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "One of the two cities of the _Dwarves_ in the _Blue Mountains_."
   :entry/page [81 82 84 103 124 126 167 179 194 220 221 222 223 224]
   :entry/appears-in [[:chapter/name "Of the Sindar"]

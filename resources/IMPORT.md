@@ -65,6 +65,8 @@ Entry attributes:
   entities.
 - `:entry/page` (Long, Cardinality Many): Holds the glossary's page refs.
 - `:entry/appears-in` (Ref, Cardinality Many): Points to chapters.
+- `:entry/map-url` (String, optional): Map in `public/maps` that shows the place
+  or the area it lies in. Left off when no map covers it.
 - `:entry/mentions` (Ref, Cardinality Many): Entries this description mentions.
   Mentions will be added by hand as matching names automatically was too
   unreliable.

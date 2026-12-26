@@ -73,6 +73,7 @@
              :entry-type (name (:entry/type entry))}
       (seq aliases) (assoc :aliases aliases)
       (seq races) (assoc :races (mapv (fn [race] (get race->singular race)) races))
+      (:entry/map-url entry) (assoc :map-url (:entry/map-url entry))
       page (assoc :lowest-page page))))
 
 (def entry-pattern
@@ -80,6 +81,7 @@
    :entry/description
    :entry/type
    :entry/page
+   :entry/map-url
    {:character/race [:entry/name]} ; forward: character -> race
    {:alias/_of [:alias/name]}]) ; backward: name -> alias  
 

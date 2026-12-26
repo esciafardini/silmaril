@@ -103,6 +103,7 @@
 
  {:entry/name "Brethil"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The forest between the rivers _Teiglin_ and _Sirion_, dwelling-place of the _Haladin_ (the _People of Haleth_)."
   :entry/page [110 138 146 148 149 150 166 179 180 182 185 191 193 195 202 205 206 209 210 214 215 218 219]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -115,12 +116,14 @@
 
  {:entry/name "Brilthor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Glittering Torrent; the fourth of the tributaries of _Gelion_ in _Ossiriand_."
   :entry/page [114]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]]}
 
  {:entry/name "Brithiach"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The ford over _Sirion_ north of the Forest of _Brethil_."
   :entry/page [122 123 127 138 149 196 217 218]
   :entry/appears-in [[:chapter/name "Of Maeglin"]
@@ -131,6 +134,7 @@
 
  {:entry/name "Brithombar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The northern of the _Havens of the Falas_ on the coast of _Beleriand_."
   :entry/page [48 98 112 186 235]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -141,6 +145,7 @@
 
  {:entry/name "Brithon"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The river that flowed into the _Great Sea_ at _Brithombar_."
   :entry/page [186]
   :entry/appears-in [[:chapter/name "Of the Fifth Battle: Nirnaeth Arnoediad"]]}
@@ -154,6 +159,7 @@
 
  {:entry/name "Cabed-en-Aras"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Deep gorge in the river _Teiglin_, where _Túrin_ slew _Glaurung_, and where _Nienor_ leapt to her death."
   :entry/page [211 213 215 218 219]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]
@@ -161,6 +167,7 @@
 
  {:entry/name "Calacirya"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "Cleft of Light; the pass made in the mountains of the _Pelóri_ in which was raised the green hill of _Túna_."
   :entry/page [49 52 62 72 92 237]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -180,12 +187,14 @@
 
  {:entry/name "Calenardhon"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "The Green Province; the great grassy plain that was the northern part of _Gondor_; cf. _Ard-galen_."
   :entry/page [285 291]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
 
  {:entry/name "Caragdûr"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The precipice on the north side of _Amon Gwareth_ (the hill of _Gondolin_) from which _Eöl_ was cast to his death."
   :entry/page [129]
   :entry/appears-in [[:chapter/name "Of Maeglin"]]}
@@ -213,6 +222,7 @@
 
  {:entry/name "Cardolan"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Region in the south of _Eriador_, a part of the Kingdom of _Arnor_."
   :entry/page [278]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -244,6 +254,7 @@
 
  {:entry/name "Celebrant"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/MiddleEarth.webp"
   :entry/description "Silver Lode; river running from Mirrormere through _Lothlórien_ to join the _Anduin_."
   :entry/page [286]
   :entry/appears-in [[:chapter/name "Of the Rings of Power and the Third Age"]]}
@@ -258,6 +269,7 @@
 
  {:entry/name "Celebros"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Silver Foam or Silver Rain; a stream in _Brethil_ falling down to _Teiglin_ near the Crossings."
   :entry/page [209]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
@@ -280,6 +292,7 @@
 
  {:entry/name "Celon"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "River flowing southwest from the Hill of _Himring_, a tributary of _Aros_. The name means stream flowing down from heights."
   :entry/page [86 115 123 126 133 138 147]
   :entry/appears-in [[:chapter/name "Of the Sindar"]
@@ -314,12 +327,14 @@
 
  {:entry/name "Cirith Ninniach"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Rainbow Cleft; by which _Tuor_ came to the _Western Sea_; see _Annon-in-Gelydh_."
   :entry/page [227]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
 
  {:entry/name "Cirith Thoronath"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "_Eagles_’ Cleft; a high pass in the mountains north of _Gondolin_, where _Glorfindel_ fought with a _Balrog_ and fell into the abyss."
   :entry/page [232]
   :entry/appears-in [[:chapter/name "Of Tuor and the Fall of Gondolin"]]}
@@ -339,6 +354,7 @@
 
  {:entry/name "Crissaegrim"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The mountain-peaks south of _Gondolin_, where were the eyries of _Thorondor_."
   :entry/page [112 145 149 172 191 217]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -349,6 +365,7 @@
 
  {:entry/name "Crossings of Teiglin"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "In the southwest of the Forest of _Brethil_, where the old road southward from the _Pass of Sirion_ crossed the _Teiglin_."
   :entry/page [138 195 196 206 209 212 214 218]
   :entry/appears-in [[:chapter/name "Of the Coming of Men into the West"]

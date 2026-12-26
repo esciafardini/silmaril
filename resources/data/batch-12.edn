@@ -1,6 +1,7 @@
 ;; Glossary batch 12 of 12 (Tol Eressëa – Year of Lamentation)
 [{:entry/name "Tol Eressëa"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The isle on which the _Vanyar_ and the _Noldor_ and afterwards the _Teleri_ were drawn across the ocean by _Ulmo_, and which was at last rooted in the Bay of _Eldamar_ near to the coasts of _Aman_. On it the _Teleri_ long remained before they went to _Alqualondë_; and there dwelt many of the _Noldor_ and the _Sindar_ after the ending of the _First Age_."
   :entry/page [39 49 50 51 92 237 239 243 248 250 251 256 266 267 269 274 275 280]
   :entry/appears-in [[:chapter/name "Of the Coming of the Elves and the Captivity of Melkor"]
@@ -12,6 +13,7 @@
 
  {:entry/name "Tol Galen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Green Isle in the river _Adurant_ in _Ossiriand_, where _Beren_ and _Lúthien_ dwelt after their return."
   :entry/page [114 178 223 224]
   :entry/appears-in [[:chapter/name "Of Beleriand and its Realms"]
@@ -26,6 +28,7 @@
 
  {:entry/name "Tol Sirion"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Island in the river in the _Pass of Sirion_ on which _Finrod_ built the tower of _Minas Tirith_."
   :entry/page [104 110 147 162 164]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -48,12 +51,14 @@
 
  {:entry/name "Tumhalad"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "Valley in the land between the rivers _Ginglith_ and _Narog_, where the host of _Nargothrond_ was defeated."
   :entry/page [202 203]
   :entry/appears-in [[:chapter/name "Of Túrin Turambar"]]}
 
  {:entry/name "Tumladen"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The Wide Valley; the hidden vale in the _Encircling Mountains_ in the midst of which stood the city of _Gondolin_. (Tumladen was afterwards the name of a valley in _Gondor_: The Return of the King V 1.)"
   :entry/page [105 116 125 149 172 229 232]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
@@ -65,6 +70,7 @@
 
  {:entry/name "Túna"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The green hill in the _Calacirya_ on which _Tirion_, the city of the _Elves_, was built."
   :entry/page [49 51 52 53 59 62 72 75 76 78 105 116 237 251 266]
   :entry/appears-in [[:chapter/name "Of Eldamar and the Princes of the Eldalië"]
@@ -235,6 +241,7 @@
 
  {:entry/name "Undying Lands"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "_Aman_ and _Eressëa_."
   :entry/page [238 248 251 266 269]
   :entry/appears-in [[:chapter/name "Of the Voyage of Eärendil and the War of Wrath"]
@@ -330,6 +337,7 @@
 
  {:entry/name "Valinor"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The land of the _Valar_ in _Aman_, beyond the mountains of the _Pelóri_."
   :entry/page [26 64 77 92]
   :entry/appears-in [[:chapter/name "Of the Beginning of Days"]
@@ -339,6 +347,7 @@
 
  {:entry/name "Valmar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Aman.gif"
   :entry/description "The city of the _Valar_ in _Valinor_. In _Galadriel_’s lament in _Lórien_ (The Fellowship of the Ring II 8) the name is made equivalent to _Valinor_."
   :entry/page [16 17 26 39 40 45 51 55 56 60 61 62 64 65 66 74 92 177 237 238 239]
   :entry/appears-in [[:chapter/name "Valaquenta"]
@@ -408,6 +417,7 @@
 
  {:entry/name "Vinyamar"
   :entry/type :entry.type/place
+  :entry/map-url "/maps/Beleriand.webp"
   :entry/description "The house of _Turgon_ in _Nevrast_ under _Mount Taras_. The meaning is probably New Dwelling."
   :entry/page [105 110 117 121 228 229]
   :entry/appears-in [[:chapter/name "Of the Return of the Noldor"]
