@@ -6,31 +6,32 @@
             [silmaril.cljs.model :as model]
             [silmaril.cljs.nav :as nav]))
 
-(def fucking-obliterate {:page :chapter-list}) ;; full brain reset
+(defonce page (r/atom nil))
+(defonce chapters (r/atom nil))
 
-(defonce current-page (r/atom fucking-obliterate))
+(defn go-to-chapter! [chapter-number]
+  (nav/set-path (str "/silmarillion/chapter/" chapter-number))
+  (reset! page [:chapter chapter-number]))
 
-(defn load-chapters! [state]
-  (swap! state into (model/get-all-chapters)))
+(defn go-to-page! [page-number]
+  (nav/set-path (str "/silmarillion/page/" page-number))
+  (reset! page [:page page-number]))
 
-(defn go-to-chapter! [{:chapter/keys [position] chapter-name :chapter/name}]
-  (swap! current-page
-         assoc
-         :page :chapter-view
-         :chapter-num position
-         :chapter-name chapter-name))
-
-(defn chapter-item [{:chapter/keys [start-page] chapter-name :chapter/name :as chapter}]
+(defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
   [:li.chapter-item.clickable
-   {:on-click #(go-to-chapter! chapter)}
+   {:on-click #(go-to-chapter! position)}
    [:span chapter-name] [:small " (p " start-page ")"]])
 
-(defn chapter-list [chapters]
+(defn multi-render [items component k]
+  (map
+   (fn [item]
+     ^{:key (get item k (gensym))}
+     [component item])
+   items))
+
+(defn chapter-list []
   [:ol.chapter-list
-   (map
-    (fn [c]
-      ^{:key (:chapter/position c)} [chapter-item c])
-    chapters)])
+   (multi-render @chapters chapter-item :chapter/position)])
 
 (defn make-links [description]
   (->> (str/split description #"_")
@@ -69,69 +70,91 @@
   [:div.linked-entry
    [just-the-display :h3 sub-entry on-select]])
 
-(defn funk [entries entry]
+(defn add-entry-without-duplicates [entries entry]
   (-> (remove (comp #{(:name entry)} :name) entries)
       vec
       (conj entry)))
 
 (defn entry-details [_header _entry]
-  (let [selected (r/atom [])
+  (let [sub-entries (r/atom [])
         on-select (fn [link-text]
-                    (swap! selected funk (model/find-entry link-text)))]
+                    (swap! sub-entries add-entry-without-duplicates (model/find-entry link-text)))]
     (fn [header entry]
       [:<>
        [just-the-display header entry on-select]
-       (for [sub-entry @selected]
+       (for [sub-entry @sub-entries]
          ^{:key (:name sub-entry)} [linked-entry sub-entry on-select])])))
-(defn entries-for-chapter [chapter-number chapter-name]
-  (let [entries (model/find-entries-for-chapter chapter-number chapter-name)]
+
+(defn entries-for-chapter [chapter-number]
+  (let [entries (model/find-entries-for-chapter chapter-number)]
     [:<> (map (fn [entry]
                 [:div.entry {:key (:name entry)}
                  [entry-details :h2 entry]])
               (rest entries))]))
 
-(defn chapter-heading [chapter-number chapter-name]
-  [:h2.chapter-heading (str "Chapter " chapter-number ": " chapter-name)])
+(defn entries-for-page [page-number]
+  (let [entries (model/find-entries-for-page page-number)]
+    [:<> (map (fn [entry]
+                [:div.entry {:key (:name entry)}
+                 [entry-details :h2 entry]])
+              (rest entries))]))
 
-(defn chapter-arrow [symbol label chapter]
+(defn get-chapter [chapters chapter-position]
+  (first (filter (comp #{chapter-position} :chapter/position) chapters)))
+
+(defn chapter-heading [n]
+  (let [chapter (get-chapter @chapters n)]
+    [:h2.chapter-heading (str "Chapter " (:chapter/position chapter) ": " (:chapter/name chapter))]))
+
+(defn nav-arrow [page-or-chapter arrow n]
   [:button.chapter-arrow
-   {:disabled (nil? chapter)
-    :aria-label label
-    :title (:chapter/name chapter)
-    :on-click #(go-to-chapter! chapter)}
-   symbol])
+   {:disabled (if (= page-or-chapter :page)
+                (boolean (#{0 292} n)) ;;first n last page
+                (boolean (#{0 29} n))) ;;first n last chap
+    :on-click (if (= page-or-chapter :page)
+                #(go-to-page! n)
+                #(go-to-chapter! n))}
+   arrow])
 
-(defn chapter-details [chapters chapter-number chapter-name]
+(defn entries-list [chapter-or-page n]
   [:div.entries-list
-   (let [by-position (into {} (map (juxt :chapter/position identity)) chapters)]
-     [:div.chapter-nav
-      [chapter-arrow "←" "Previous chapter" (by-position (dec chapter-number))]
-      [chapter-arrow "→" "Next chapter" (by-position (inc chapter-number))]])
-   [chapter-heading chapter-number chapter-name]
-   [entries-for-chapter chapter-number chapter-name]])
+   [:div.chapter-nav
+    [nav-arrow chapter-or-page "←" (dec n)]
+    [nav-arrow chapter-or-page "→" (inc n)]]
+   (case chapter-or-page
+     :chapter [:<>
+               [chapter-heading n]
+               [entries-for-chapter n]]
+     :page [:<>
+            [:h2.chapter-heading (str "Page " n)]
+            [entries-for-page n]])])
+
+(defn main-page []
+  (let [[page-or-chapter number] @page]
+    (cond
+      (= page-or-chapter :chapter)
+      [entries-list :chapter number]
+
+      (= page-or-chapter :page)
+      [entries-list :page number]
+
+      :else
+      [chapter-list])))
+
+(defn set-up! []
+  (nav/set-url-path!)
+  (reset! page (nav/path->tuple (nav/get-path)))
+  (reset! chapters (model/get-all-chapters)))
 
 (defn app []
-  (let [chapters (r/atom [])]
-    (r/create-class
-     {:display-name "main-app-component"
-      :component-did-mount (fn [_] 
-                             (nav/initialize-page)
-                             (load-chapters! chapters))
-      :reagent-render
-      (fn []
-        [:main
-         [:h1.title "The Silmarillion"]
-         (cond
-           (and (= (:page @current-page) :chapter-list) (seq @chapters))
-           [chapter-list @chapters]
-
-           (= (:page @current-page) :chapter-view)
-           ;; keyed so opened links don't carry over between chapters
-           ^{:key (:chapter-num @current-page)}
-           [chapter-details @chapters (:chapter-num @current-page) (:chapter-name @current-page)]
-
-           :else
-           [:div "HOW DID YOU GET HERE - YOU SHOULD NEVER. Be. HERE...."])])})))
+  (r/create-class
+   {:display-name "main-app-component"
+    :component-did-mount set-up!
+    :reagent-render
+    (fn []
+      [:main
+       [:h1.title "The Silmarillion"]
+       [main-page]])}))
 
 ;;; Shadow-CLJS + Reagent
 (defonce root (delay (rdc/create-root (js/document.getElementById "app"))))

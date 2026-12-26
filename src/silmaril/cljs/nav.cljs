@@ -1,5 +1,6 @@
 (ns silmaril.cljs.nav
-  (:require [clojure.string])
+  (:require
+   [clojure.string :as str])
   (:import goog.history.Html5History))
 
 (defonce history
@@ -10,9 +11,34 @@
 (defn set-path [trail]
   (.setToken history trail))
 
+(defn replace-path [trail]
+  (.replaceToken history trail))
+
 (defn get-path []
   (.getToken history))
 
-(defn initialize-page []
+(defn path->tuple
+  "i.e. [:chapter 3] or [:page 10]"
+  [path]
+  (let [[page-or-chapter number] (drop 2 (str/split path #"/"))]
+    (when (#{"page" "chapter"} page-or-chapter)
+      [(keyword page-or-chapter) (js/parseInt number 10)])))
+
+(def chapter-regex #"^/silmarillion/chapter/(\d+)/?$")
+(def page-regex #"^/silmarillion/page/(\d+)/?$")
+
+(defn reset-path [] (replace-path "/silmarillion"))
+
+(defn set-url-path!
+  "Updates the URL path"
+  []
   (let [path (get-path)]
-    (when (= path "/") (set-path "silmarillion/"))))
+    (cond
+      (re-matches chapter-regex path)
+      (set-path (first (re-matches chapter-regex path)))
+
+      (re-matches page-regex path)
+      (set-path (first (re-matches page-regex path)))
+
+      :else
+      (reset-path))))

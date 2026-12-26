@@ -82,7 +82,7 @@
    {:character/race [:entry/name]} ; forward: character -> race
    {:alias/_of [:alias/name]}]) ; backward: name -> alias  
 
-(defn find-entries-for-chapter [chapter-number chapter-name]
+(defn find-entries-for-chapter [chapter-number]
   (query '{:find [(pull ?e pattern) (min ?page)]
            :in [$ % pattern ?chap-num]
            :where [(entry-type ?e ?entry-type)
@@ -92,7 +92,6 @@
                    [?c :chapter/position ?chap-num]]}
          {:args [entry-rules entry-pattern chapter-number]
           :to [{:context? true
-                :chapter-name chapter-name
                 :chapter-number chapter-number}]
           :xform (map build-entry-map)
           :process-fn #(sort-by :lowest-page %)}))
