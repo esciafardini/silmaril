@@ -96,10 +96,13 @@
 
 (defn entries-for-page [page-number]
   (let [entries (model/find-entries-for-page page-number)]
-    [:<> (map (fn [entry]
-                [:div.entry {:key (:name entry)}
-                 [entry-details :h2 entry]])
-              entries)]))
+    [:<>
+     (if (seq entries)
+       (map (fn [entry]
+              [:div.entry {:key (:name entry)}
+               [entry-details :h2 entry]])
+            entries)
+       [:div.chapter-heading "No entries for this page"])]))
 
 (defn get-chapter [chapters chapter-position]
   (first (filter (comp #{chapter-position} :chapter/position) chapters)))

@@ -28,6 +28,7 @@
 (defn listen!
   "Calls on-change with the path tuple whenever the URL changes, incl. Back/Forward"
   [on-change]
+  ;; what is this lol
   (events/removeAll history EventType.NAVIGATE) ; no duplicates on remount
   (events/listen history EventType.NAVIGATE #(on-change (path->tuple (get-path))))
   (.setEnabled history true))
