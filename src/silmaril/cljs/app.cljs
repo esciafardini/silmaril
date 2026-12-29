@@ -3,16 +3,20 @@
             [reagent.core :as r]
             [reagent.dom.client :as rdc]
             [silmaril.cljs.db :as db]
+            [silmaril.cljs.command-pallete :as command-palette]
             [silmaril.cljs.model :as model]
-            [silmaril.cljs.nav :as nav]))
+            [silmaril.cljs.nav :as nav]
+            [silmaril.cljs.scroll :as scroll]))
 
 (defonce page (r/atom nil))
 (defonce chapters (delay (model/get-all-chapters)))
 
 (defn go-to-chapter! [chapter-number]
+  (scroll/scroll-to-top)
   (nav/set-path (str "/silmarillion/chapter/" chapter-number)))
 
 (defn go-to-page! [page-number]
+  (scroll/scroll-to-top)
   (nav/set-path (str "/silmarillion/page/" page-number)))
 
 (defn chapter-item [{:chapter/keys [start-page position] chapter-name :chapter/name}]
@@ -136,16 +140,18 @@
 
 (defn main-page []
   (let [[page-or-chapter number] @page]
-    (cond
-      (= page-or-chapter :chapter)
-      ;; keyed so opened links don't carry over between chapters/pages
-      ^{:key (str "chapter-" number)} [entries-list :chapter number]
+    [:<>
+     ;; :f> lets us use hooks (functional react, no class)
+     [:f> command-palette/root]
+     (cond
+       (= page-or-chapter :chapter)
+       ^{:key (str "chapter-" number)} [entries-list :chapter number]
 
-      (= page-or-chapter :page)
-      ^{:key (str "page-" number)} [entries-list :page number]
+       (= page-or-chapter :page)
+       ^{:key (str "page-" number)} [entries-list :page number]
 
-      :else
-      [chapter-list])))
+       :else
+       [chapter-list])]))
 
 (defn app []
   [:main
