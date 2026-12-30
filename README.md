@@ -22,7 +22,7 @@ https://www.esciafardini.com/silmarillion
 *Use `Meta+Shift+P` to open the Command Center.*
 
 ## Resources For Learning
-I have been using a local copy (the website seems to have been shut down) of `Learn Datalog Today` to get a grip on Datalog syntax.
+I used a local copy (the website seems to have been shut down) of `Learn Datalog Today` to get a grip on Datalog syntax.
 source: https://github.com/jonase/learndatalogtoday
 
 Datomic/Datascript/Datalog Pull: https://www.cognitect.com/blog/2017/4/21/separation-of-concerns-in-datomic-query-datalog-query-and-pull-expressions
