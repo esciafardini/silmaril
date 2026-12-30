@@ -79,6 +79,40 @@ main { padding: 24px 48px; }
   border-left: 3px solid purple;
 }
 
+/* Command palette: old terminal */
+.command-palette {
+  font-family: "Jacquard 12", monospace;
+  font-size: 40px;
+  color: #2097ff;
+  background: black;
+  border: 0.5px solid rgb(255 255 255 / 40%);
+  box-shadow: 0 0 12px rgb(255 255 255 / 40%); /* glow */
+  padding: 12px;
+  text-align: center;
+}
+/* only while open: a plain display: flex would override the popover's hidden state */
+.command-palette:popover-open {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.command-palette-body {
+  font-family: "VT323", monospace;
+  font-size: 25px;
+  color: white;
+  flex: 1; /* fills the middle, pushes the link to the bottom */
+  overflow-y: auto;
+  /* two columns: description on the left, command on the right */
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  gap: 4px 40px; /* rows, columns */
+  align-content: safe center; /* safe: overflowing items stay scrollable */
+  text-align: left;
+}
+.command-palette-body > :nth-child(even) { text-align: right; }
+.command-palette::backdrop { background: rgb(0 0 0 / 85%); }
+
 /* Phones: text runs the full width, minus a small gutter */
 @media (max-width: 600px) {
   body { margin: 0; }

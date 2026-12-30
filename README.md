@@ -8,8 +8,10 @@ This is my solution.
 
 The data is stored in-browser via Datascript. The source files: `resources/data/*.edn`. Pages and chapters follow the 2022 Tolkien Illustrated Edition of The Silmarillion (ISBN: 9780063280779).
 
+Use `Meta+Shift+P` to open the Command Center.
+
 ## Run the app locally (via shadow-cljs)
-Probably have to run `npm install`
+Probably need to run `npm install`
 
 To get the app up and running:
 `npx shadow-cljs watch app`
@@ -28,16 +30,18 @@ Datomic/Datascript/Datalog Pull: https://www.cognitect.com/blog/2017/4/21/separa
 Here is a cool curated playlist of Datomic content: https://www.youtube.com/playlist?list=PLvWe3cYI5xh1qNiSkE61AGVADenVsNZN2
 
 ## Future Plans
-Replace any graph vertices in entries (i.e. Father of `x`) with proper graph vertices. This justifies the use of a graph model beyond my desire to utilize Datalog syntax.
+Replace any graph vertices in entries (i.e. Father of `x`) with proper graph vertices. This justifies the use of a graph model beyond my desire to learn & utilize Datalog syntax.
 
 ## Manifesto
-The year is 2026 and this could've been made in less than a day with LLMs. It's become clear that writing code for small projects like this is not explicitly necessary- so why am I doing it? The truth is, I love the slow and sometimes painful process of coding in my editor with my REPL. Coding like this is no longer "financially viable". 
+The year is 2026 and this could've been made in less than a day with LLMs. It's become clear that writing code for projects like this is not explicitly necessary- so why am I doing it? The truth is, I love the slow and sometimes painful process of coding in my editor with my REPL. Coding like this is no longer *financially viable* but maybe it's worth pausing and asking yourself why this accursed marketplace holds so much authority in your decision making process.
 
-Maybe you it would be helpful to view this README as an epitaph. Here lies the old way of developing applications. Faint sounds of keyboard clacking down the hallway. For those who seek knowledge and expertise, this way will never die.
+So let this README be an epitaph for my future.
 
-For as long as I'm working on software, I will never fully succumb to vibes. Especially when I'm working on projects for myself.
+Here lies the old way of developing applications. 
+
+((*faint sounds of mechanical keyboard clacking down the hall*))
+
+For those who seek, this way will never die.
 
 ## LLM Usage Disclosure
-The aim of this project is to learn Datalog & build a personal tool for reading the Silmarillion while keeping LLM usage at a minimum. I used Claude to scan the glossary pages of the Silmarillion and convert each entry into EDN & to build the initial project boilerplate. I also used it for CSS stuff because I loathe writing CSS (sorry).
-
-I love the development experience of Clojure, so I've had a great time working on this.
+The aim of this project was to learn Datalog & build a personal tool while keeping LLM usage at a minimum. I used Claude to scan the glossary pages of the Silmarillion and convert each entry into EDN & to build the initial project boilerplate. I also used it for CSS because I f***ing hate writing CSS (sorry).
