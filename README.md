@@ -39,7 +39,7 @@ So let this README be an epitaph for my future.
 
 Here lies the old way of developing applications. 
 
-*(faint sounds of mechanical keyboard clacking down the hall)*
+*(( faint sounds of mechanical keyboard clacking down the hall ))*
 
 For those who seek, this way will never die.
 
