@@ -8,8 +8,6 @@ This is my solution.
 
 The data is stored in-browser via Datascript. The source files: `resources/data/*.edn`. Pages and chapters follow the 2022 Tolkien Illustrated Edition of The Silmarillion (ISBN: 9780063280779).
 
-Use `Meta+Shift+P` to open the Command Center.
-
 ## Run the app locally (via shadow-cljs)
 Probably need to run `npm install`
 
@@ -20,6 +18,8 @@ Everything is in cljs & the entire graph is held in front-end state.
 
 ## See the app live on internet:
 https://www.esciafardini.com/silmarillion
+
+*Use `Meta+Shift+P` to open the Command Center.*
 
 ## Resources For Learning
 I have been using a local copy (the website seems to have been shut down) of `Learn Datalog Today` to get a grip on Datalog syntax.
